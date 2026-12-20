@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "description": "Provenance and licensing registry template. Replace with verified entries after reviewing Muse's licensing research.",
+    "policy": "Do NOT set commercial_rights_verified=true or consent_verified=true without documented proof.",
+    "muse_research_status": "MISSING — AGENTS.md and Muse research files were not present in the repository at setup time."
+  },
+  "records": {
+    "example_recording.wav": {
+      "source": "unknown",
+      "source_url": null,
+      "dataset_name": null,
+      "license": "unknown",
+      "license_url": null,
+      "commercial_rights_verified": false,
+      "consent_verified": false,
+      "redistribution_allowed": false,
+      "contains_pii": null,
+      "language_hint": null,
+      "expected_speakers": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "review_notes": "Pending Muse licensing research review."
+    }
+  }
+}

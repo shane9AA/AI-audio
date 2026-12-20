@@ -1,0 +1,9 @@
+# Optional heavy ML dependencies for local ASR and speaker diarization.
+# Install inside your Python 3.10-3.12 venv only if running real models locally.
+# Note: pyannote.audio gated models require a user-supplied HF_TOKEN environment variable
+# and accepting the model license terms on Hugging Face.
+-r requirements.txt
+faster-whisper>=1.0
+pyannote.audio>=3.1
+torch>=2.1
+torchaudio>=2.1

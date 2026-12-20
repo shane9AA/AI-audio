@@ -1,0 +1,113 @@
+# Default configuration for the Audio Intelligence & Validation Pipeline.
+# All modules run locally. No audio is uploaded to third-party APIs.
+
+paths:
+  raw_audio_dir: "audio/raw"
+  processed_audio_dir: "audio/processed"
+  generated_transcripts_dir: "transcripts/generated"
+  diarized_transcripts_dir: "transcripts/diarized"
+  reference_transcripts_dir: "transcripts/reference"
+  metadata_dir: "metadata"
+  reports_dir: "reports"
+  manifest_file: "metadata/manifest.json"
+  provenance_file: "metadata/provenance.json"
+
+ingestion:
+  supported_extensions: [".wav", ".flac", ".mp3"]
+  copy_to_raw: false
+  set_readonly_on_copy: true
+  use_ffprobe: true
+  default_license: "unknown"
+  require_verified_license_for_accept: false
+
+conversion:
+  enabled: true
+  target_format: "wav"
+  target_codec: "pcm_s16le"
+  target_sample_rate: 16000
+  target_channels: 1
+  overwrite: false
+  preserve_originals: true
+
+quality:
+  min_sample_rate_hz: 16000
+  preferred_sample_rate_hz: 16000
+  allowed_bit_depths: [16, 24, 32]
+  allow_unknown_bit_depth_for_lossy: true
+  allowed_channels: [1, 2]
+  allowed_codecs:
+    - "pcm_s16le"
+    - "pcm_s24le"
+    - "pcm_s32le"
+    - "pcm_f32le"
+    - "flac"
+    - "mp3"
+  min_duration_sec: 1.0
+  max_duration_sec: 7200.0
+  clipping_threshold: 0.999
+  max_clipping_ratio_warn: 0.0005
+  max_clipping_ratio_fail: 0.01
+  silence_db_threshold: -40.0
+  min_silence_duration_sec: 0.5
+  max_silence_ratio_warn: 0.60
+  max_silence_ratio_fail: 0.90
+  min_snr_db_warn: 10.0
+  min_snr_db_fail: 3.0
+  analysis_frame_ms: 25.0
+  analysis_hop_ms: 10.0
+
+asr:
+  enabled: true
+  backend: "faster-whisper"
+  model_size: "base"
+  device: "auto"           # auto | cpu | cuda
+  compute_type: "int8"     # int8 | float16 | float32
+  language: null           # null enables multilingual auto-detection
+  beam_size: 5
+  vad_filter: true
+  word_timestamps: true
+  local_files_only: false
+  export_srt: true
+  export_txt: true
+
+diarization:
+  enabled: true
+  backend: "pyannote.audio"
+  model_name: "pyannote/speaker-diarization-3.1"
+  local_model_path: null
+  hf_token_env: "HF_TOKEN"
+  device: "auto"           # auto | cpu | cuda
+  min_speakers: null
+  max_speakers: null
+  overlap_min_duration_sec: 0.05
+  export_rttm: true
+
+evaluation:
+  enabled: true
+  lowercase: true
+  strip_punctuation: true
+  collapse_whitespace: true
+  speaker_collar_sec: 0.25
+  timestamp_frame_ms: 100.0
+  max_wer_warn: 0.25
+  max_wer_fail: 0.50
+
+duplicates:
+  enabled: true
+  exact_sha256: true
+  audio_fingerprint: true
+  similarity_check: true
+  sample_rate_hz: 16000
+  fingerprint_n_fft: 1024
+  fingerprint_hop_length: 512
+  fingerprint_top_peaks_per_frame: 3
+  fingerprint_fan_value: 5
+  fingerprint_jaccard_threshold: 0.25
+  embedding_cosine_threshold: 0.95
+  min_duration_diff_ratio: 0.20
+
+reporting:
+  write_json: true
+  write_csv: true
+  report_basename: "pipeline_report"
+  dataset_target_hours: 2.0

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets / tokens (never commit)
+.env
+.env.*
+*.token
+
+# Large audio binaries & local model caches
+audio/raw/*
+!audio/raw/.gitkeep
+audio/processed/*
+!audio/processed/.gitkeep
+models/
+.cache/
+
+# Generated runtime outputs (keep templates & .gitkeep)
+transcripts/generated/*
+!transcripts/generated/.gitkeep
+transcripts/diarized/*
+!transcripts/diarized/.gitkeep
+reports/*
+!reports/.gitkeep
