@@ -105,6 +105,35 @@ def build_record_reports(
         if cfg.ingestion.require_verified_license_for_accept and not meta.provenance.commercial_rights_verified:
             rejection_reasons.append("Commercial licensing rights not yet verified.")
 
+        # Strictly separate technical eligibility from commercial licensing eligibility
+        if meta.error or (qual and qual.status == "error"):
+            technical_status = "error"
+        elif qual and qual.status == "rejected":
+            technical_status = "ineligible"
+        elif qual and qual.status == "warning":
+            technical_status = "warning"
+        elif qual and qual.status == "accepted":
+            technical_status = "eligible"
+        else:
+            technical_status = "unknown"
+
+        prov = meta.provenance
+        has_doc_evidence = bool(prov.evidence_url or prov.license_url)
+        license_lower = (prov.license or "").strip().lower()
+        if any(tok in license_lower for tok in ("noncommercial", "non-commercial", "restricted", "prohibited", "nc")):
+            commercial_licensing_status = "restricted"
+        elif (
+            prov.commercial_rights_verified
+            and prov.consent_verified
+            and license_lower not in {"", "unknown", "unverified"}
+            and has_doc_evidence
+        ):
+            commercial_licensing_status = "approved"
+        elif prov.commercial_rights_verified or (license_lower not in {"", "unknown", "unverified"}):
+            commercial_licensing_status = "pending_verification"
+        else:
+            commercial_licensing_status = "unverified"
+
         # Determine overall status
         if meta.error or (qual and qual.status == "error"):
             overall_status = "technical_failure"
@@ -115,7 +144,7 @@ def build_record_reports(
             or technical_failures
             or (eval_res and eval_res.wer is not None and eval_res.wer > cfg.evaluation.max_wer_warn)
             or dup_types
-            or not meta.provenance.commercial_rights_verified
+            or commercial_licensing_status != "approved"
         ):
             overall_status = "needs_review"
         else:
@@ -128,6 +157,9 @@ def build_record_reports(
                 original_path=meta.original_path,
                 preserved_path=meta.preserved_path,
                 overall_status=overall_status,
+                technical_status=technical_status,
+                commercial_licensing_status=commercial_licensing_status,
+                is_benchmark_eval_split=prov.is_benchmark_eval_split,
                 rejection_reasons=rejection_reasons,
                 missing_annotations=sorted(set(missing_annotations)),
                 technical_failures=technical_failures,
@@ -152,10 +184,12 @@ def build_summary(
 ) -> dict[str, Any]:
     """Compute dataset-level summary statistics."""
     status_counts = Counter(r.overall_status for r in record_reports)
+    technical_counts = Counter(r.technical_status for r in record_reports)
+    licensing_counts = Counter(r.commercial_licensing_status for r in record_reports)
     quality_counts = Counter(r.quality.status if r.quality else "not_run" for r in record_reports)
     license_counts = Counter(r.metadata.provenance.license if r.metadata else "unknown" for r in record_reports)
     commercial_verified_count = sum(
-        1 for r in record_reports if r.metadata and r.metadata.provenance.commercial_rights_verified
+        1 for r in record_reports if r.commercial_licensing_status == "approved"
     )
 
     total_duration_sec = sum(
@@ -166,10 +200,19 @@ def build_summary(
     accepted_duration_sec = sum(
         float(r.metadata.duration_sec)
         for r in record_reports
-        if r.overall_status in {"accepted", "needs_review"}
+        if r.technical_status in {"eligible", "warning"}
+        and "exact_sha256" not in r.duplicate_types
         and r.metadata
         and r.metadata.duration_sec is not None
-        and not (r.quality and r.quality.status == "rejected")
+    )
+    commercially_approved_duration_sec = sum(
+        float(r.metadata.duration_sec)
+        for r in record_reports
+        if r.technical_status in {"eligible", "warning"}
+        and r.commercial_licensing_status == "approved"
+        and "exact_sha256" not in r.duplicate_types
+        and r.metadata
+        and r.metadata.duration_sec is not None
     )
 
     missing_annotation_files = [r.file_id for r in record_reports if r.missing_annotations]
@@ -183,13 +226,20 @@ def build_summary(
         "needs_review": status_counts.get("needs_review", 0),
         "rejected": status_counts.get("rejected", 0),
         "technical_failure": status_counts.get("technical_failure", 0),
+        "technical_eligibility_breakdown": dict(technical_counts),
+        "commercial_licensing_breakdown": dict(licensing_counts),
         "quality_status_breakdown": dict(quality_counts),
         "total_duration_sec": round(total_duration_sec, 2),
         "total_duration_hours": round(total_duration_sec / 3600.0, 4),
         "usable_duration_sec": round(accepted_duration_sec, 2),
         "usable_duration_hours": round(accepted_duration_sec / 3600.0, 4),
+        "commercially_approved_duration_sec": round(commercially_approved_duration_sec, 2),
+        "commercially_approved_duration_hours": round(commercially_approved_duration_sec / 3600.0, 4),
         "target_duration_hours": target_hours,
+        "meets_target_duration_technical": accepted_duration_sec >= target_sec and target_sec > 0,
+        "meets_target_duration_commercial": commercially_approved_duration_sec >= target_sec and target_sec > 0,
         "target_progress_pct": round((total_duration_sec / target_sec * 100.0) if target_sec > 0 else 0.0, 2),
+        "benchmark_eval_split_count": sum(1 for r in record_reports if r.is_benchmark_eval_split),
         "mean_wer": round(sum(wer_values) / len(wer_values), 4) if wer_values else None,
         "files_with_missing_annotations": len(missing_annotation_files),
         "files_with_technical_failures": len(technical_failure_files),
@@ -234,7 +284,11 @@ def write_reports(
         fieldnames = [
             "file_id",
             "file_name",
+            "source",
             "overall_status",
+            "technical_status",
+            "commercial_licensing_status",
+            "is_benchmark_eval_split",
             "quality_status",
             "duration_sec",
             "sample_rate_hz",
@@ -275,7 +329,11 @@ def write_reports(
                     {
                         "file_id": r.file_id,
                         "file_name": r.file_name,
+                        "source": m.provenance.source if m else "unknown",
                         "overall_status": r.overall_status,
+                        "technical_status": r.technical_status,
+                        "commercial_licensing_status": r.commercial_licensing_status,
+                        "is_benchmark_eval_split": r.is_benchmark_eval_split,
                         "quality_status": r.quality.status if r.quality else "",
                         "duration_sec": q.duration_sec if q and q.duration_sec is not None else (m.duration_sec if m else ""),
                         "sample_rate_hz": q.sample_rate_hz if q and q.sample_rate_hz is not None else (m.sample_rate_hz if m else ""),

@@ -148,6 +148,13 @@ def validate_audio_quality(record: AudioMetadata, cfg: QualityConfig) -> Quality
     duration_sec = record.duration_sec if record.duration_sec is not None else num_samples / sr
     mono = np.mean(audio_2d, axis=1)
 
+    # Audio integrity check: NaN/Inf samples and header-vs-decoded duration mismatch
+    non_finite_count = int(np.sum(~np.isfinite(audio_2d)))
+    decoded_duration_sec = num_samples / sr if sr > 0 else 0.0
+    header_dur_diff = (
+        abs(record.duration_sec - decoded_duration_sec) if record.duration_sec is not None else 0.0
+    )
+
     abs_audio = np.abs(audio_2d)
     peak_amp = float(np.max(abs_audio))
     rms_val = float(np.sqrt(np.mean(np.square(audio_2d))))
@@ -194,6 +201,21 @@ def validate_audio_quality(record: AudioMetadata, cfg: QualityConfig) -> Quality
 
     checks: list[QualityCheck] = []
     issues: list[str] = []
+
+    # Audio integrity
+    if non_finite_count > 0:
+        msg = f"Audio contains {non_finite_count} non-finite (NaN/Inf) samples."
+        checks.append(QualityCheck("integrity", "fail", non_finite_count, 0, msg))
+        issues.append(msg)
+    elif header_dur_diff > 0.5:
+        msg = (
+            f"Decoded duration ({decoded_duration_sec:.2f}s) differs from header duration "
+            f"({record.duration_sec:.2f}s) by {header_dur_diff:.2f}s."
+        )
+        checks.append(QualityCheck("integrity", "warn", round(header_dur_diff, 3), 0.5, msg))
+        issues.append(msg)
+    else:
+        checks.append(QualityCheck("integrity", "pass", round(header_dur_diff, 3), 0.5, "OK"))
 
     # Sample rate
     if metrics.sample_rate_hz >= cfg.min_sample_rate_hz:

@@ -32,6 +32,9 @@ class ProvenanceInfo:
     contains_pii: bool | None = None
     language_hint: str | None = None
     expected_speakers: int | None = None
+    is_benchmark_eval_split: bool = False
+    contamination_notes: str | None = None
+    evidence_url: str | None = None
     reviewer: str | None = None
     reviewed_at: str | None = None
     review_notes: str = "Unverified — pending Muse licensing research review."
@@ -293,6 +296,9 @@ class RecordReport:
     original_path: str
     preserved_path: str
     overall_status: str  # accepted | rejected | needs_review | technical_failure
+    technical_status: str = "unknown"  # eligible | warning | ineligible | error
+    commercial_licensing_status: str = "unverified"  # approved | pending_verification | unverified | restricted
+    is_benchmark_eval_split: bool = False
     rejection_reasons: list[str] = field(default_factory=list)
     missing_annotations: list[str] = field(default_factory=list)
     technical_failures: list[str] = field(default_factory=list)

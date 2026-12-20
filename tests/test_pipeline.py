@@ -444,5 +444,10 @@ def test_end_to_end_pipeline_and_reports(tmp_path: Path):
     assert len(rows) == 3
     by_name = {r["file_name"]: r for r in rows}
     assert by_name["sample_clipped.wav"]["overall_status"] == "rejected"
+    assert by_name["sample_clipped.wav"]["technical_status"] == "ineligible"
     assert by_name["sample_dup.wav"]["overall_status"] == "rejected"
+    assert by_name["sample_clean.wav"]["technical_status"] == "eligible"
+    assert by_name["sample_clean.wav"]["commercial_licensing_status"] == "unverified"
     assert by_name["sample_clean.wav"]["commercial_rights_verified"] == "False"
+    assert summary["meets_target_duration_technical"] is False
+    assert summary["meets_target_duration_commercial"] is False
