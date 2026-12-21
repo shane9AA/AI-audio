@@ -1,0 +1,888 @@
+{
+  "sample_id": "hindi_058",
+  "recording_id": "hindi_ff_008",
+  "language": "Hindi",
+  "dataset_type": "Far field",
+  "num_speakers": 3,
+  "duration_seconds": 599.72,
+  "annotated_transcript": [
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सरकार गाँव में कुछ नहीं कर रही है। सिर्फ बातें आती है। साउ...[stutters] सब  सिर्फ अलग-अलग कायदे आते हैं। बट (but) सरकार फॉलो (follow) नहीं कर रही है।",
+      "start_time": 0.0,
+      "end_time": 6.39
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं ऐसा नहीं है। सरकार तो कर रही है पर कुछ गाँव के लोग है वो फॉलो (follow) नहीं कर रहे हैं। आप सरकार को दोषी मत दो। सरकार ने बहुत अच्छा-अच्छा काम करवाया है।",
+      "start_time": 6.08,
+      "end_time": 13.74
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "ऐसा नहीं हैं",
+      "start_time": 6.68,
+      "end_time": 8.268
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ अभी सरकार तो बहुत कुछ कर रही है। कितना डेवलपमेंट (development) किया है सरकार ने अभी अभी।",
+      "start_time": 9.72,
+      "end_time": 15.321
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "नहीं सरका [stutters] सरकार कुछ डेवेलोप (develop) नहीं कर रही है यार देखो बच्चे अच्छा आप ये बताओ कौन सी कहाँ पे ग [stutters] गाँव के अंदर सरकार ने कॉलेजें खड़ी करदीं हैं? कोई गाँव में",
+      "start_time": 12.868,
+      "end_time": 26.55
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "आप ऐसे कैसे बोल सकते हो? सीधे सरकार के ऊपर इलज़ाम कैसे लगा सकते हो?",
+      "start_time": 17.718,
+      "end_time": 20.905
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "ऐसा नहीं हैं",
+      "start_time": 18.787,
+      "end_time": 20.014
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कॉलेजें नहीं पर स्कूल (school) अरे कॉलेजें गाँव।",
+      "start_time": 25.504,
+      "end_time": 28.301
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "गाँव कित्ता छोटा रहता है? गाँव में अगर कॉलेज (college) खड़ी होगी तो स्कूल (school) कहाँ बनेंगे?",
+      "start_time": 26.709,
+      "end_time": 30.656
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ स्कूल (school) से ही शुरुआत होती है ना? स्कूल (school) में बनेंगे फिर जाके वहाँ के लोग कुछ करेंगे तब जाके न यार सपोर्ट (support) ही नहीं करते तो गाँव कैसे हो गा [Unintelligible]?",
+      "start_time": 30.57,
+      "end_time": 38.33
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे तो ग [stutters] अगर",
+      "start_time": 35.401,
+      "end_time": 36.701
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अगर गाँव में ही सब बनेगा तो ल [stutters] मतलब जो वहाँ के जो लड़का लड़की है वो आगे कैसे जाएँगे?",
+      "start_time": 36.42,
+      "end_time": 42.205
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ।",
+      "start_time": 42.092,
+      "end_time": 42.482
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "देखो पहली बात तो हाँ, हाँ तो शहर में [stutters] शहर में जाने चाहिए। पर सब प्रॉब्लम (problem) इधर सरकार की है। अगर सरकार ग [stutters] हर जगह पे गाँव हो की शहर हो कुछ भी ध्यान नहीं रखे और हर जगह अलग अलग",
+      "start_time": 42.43,
+      "end_time": 54.24
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "शहर में भी नहीं जाएँगे तो फिर आगे कैसे बढ़ेंगे?",
+      "start_time": 42.962,
+      "end_time": 45.652
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "ऐसा नहीं है। सरकार ने अभी अभी सड़के बनायी है। बेरोज़गार से रोज़गार में लायी है और क्या चाहिए? पहले कितने बेरोज़गार थे?",
+      "start_time": 53.35,
+      "end_time": 60.616
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ सरकार रोज़गार दे रही है।",
+      "start_time": 57.574,
+      "end_time": 59.382
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "नहीं।",
+      "start_time": 58.192,
+      "end_time": 58.841
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ सरकार कित्ते थोड़ा [stutters] थोड़ा आगे स [stutters] पाँच-सौ (500) पाँच-सौ (500) रूपए (rupee) भी दे रही है तो सरकार से कितने ब [stutters] आजकल लोग कितने बेरोज़गार हैं? दुनिया में बहुत से [Unintelligible] ऐसा तो है नहीं सरकार कोई पैसे छापने की मशीन (machine) है!",
+      "start_time": 60.44,
+      "end_time": 71.025
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "पता है?",
+      "start_time": 61.269,
+      "end_time": 61.738
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ अभी अगर कोई अरे इसमें ऐसा भी रहता है कि कोई लड़का इच्छुक है फिर भी वो आगे नहीं बढ़ पा रहा है तो वो उसकी कमी है ना?",
+      "start_time": 67.33,
+      "end_time": 75.81
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ उसमें आप",
+      "start_time": 75.734,
+      "end_time": 76.803
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "लड़के की कमी नहीं होती है। देखो सरकार अगर उसको कोई गरीब घर का बच्चा है उसको पढ़ाई करनी है तो सरकार उसको कहाँ उसको सहाय दे रही है? सर [stutters] सरकारी स्कूल (school) हैं सरकारी सब है बट (but) वहाँ पे अच्छी फैसिलिटी (facility) नहीं होती ना यार कोई बेचारा गाँव से आएगा तो उसको कितनी प्रॉब्लम (problem) पड़ेगी? देखो सबसे पहले नहीं नहीं नहीं सबसे....",
+      "start_time": 76.11,
+      "end_time": 98.55
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तो उसके लिए सरकारी स्कूलें (school) बनवा रखी हैं ना। उसके लिए कहाँ पैसे लगते हैं??",
+      "start_time": 82.443,
+      "end_time": 86.063
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ सरकारी स्कूलें (school) सरकारी कॉलेज (college) हैं सब कुछ तो है ये सरकारी [Unintelligible]",
+      "start_time": 83.593,
+      "end_time": 88.434
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "ऐसा नहीं है।",
+      "start_time": 93.874,
+      "end_time": 94.764
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अरे यार तो वो थोड़ा बहुत तो एडजस्ट (adjust) करना पड़ता है। बेरोजगारी को [Unintelligible] थोड़ा एडजस्ट (adjust) करना। फाइव (5) स्टार (star) जैसी तो स्कूलें देंगी नहीं क्या यार गवर्नमेंट (government)?",
+      "start_time": 94.08,
+      "end_time": 100.51
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे आपकी बात सही है। अभी सबसे पहले तो है ना सरकार को विकास ज़रूरी है।अगर विकास होगा गाँव वाले लोग यहाँ पे आना उनके लिए ट्रैवलिंग (travelling) ईज़ी (easy) हो जाएगा तो वो लोगों का आगे से आगे विका",
+      "start_time": 100.471,
+      "end_time": 110.78
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सरकार तो सोच रही है ना एक (1) ही थोड़ी ना है। बेरोज़गारी [Unintelligible] सरकार के पास हज़ारों काम होते हैं ना?",
+      "start_time": 110.6,
+      "end_time": 116.76
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "[Unintelligible]",
+      "start_time": 111.689,
+      "end_time": 112.704
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "तो रोज़गार [stutters] तो रोज़गार कम होगा ना तो बेरोजगार कम होगा और लोगों को रोजगार मिलेगा।",
+      "start_time": 111.76,
+      "end_time": 117.44
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अरे सरकार जैसे तैसे आगे कर रही है।",
+      "start_time": 117.59,
+      "end_time": 120.15
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अरे आपकी बात सही है।",
+      "start_time": 117.605,
+      "end_time": 118.975
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ सरकार के पास क्या एक (1) ही काम थोड़ी ना है कि सि... [stutters] सिर्फ एक्सहिबीशन-एक्सहिबीशन (exhibition-exhibition) उसके पास हजारों काम होते हैं यार बेरोज़गारी को ठीक है अपन समझते हैं बेरोज़गारी ठीक है बट (but) लोग",
+      "start_time": 120.34,
+      "end_time": 129.02
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अगर लड़का खुद इच्छुक होगा पढ़ने में अगर लड़की भी होगी तो वैसे भी वो आगे बढ़ेंगे। सरकार ने अच्छी...",
+      "start_time": 127.903,
+      "end_time": 134.214
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ बढ़ेंगे। वो थोड़ा तो खुद को पढ़ना पड़ेगा। भाई लोग पहले देखो के दिये के अगरबत्ती में पढ़ लेते थे।",
+      "start_time": 131.783,
+      "end_time": 137.99
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "लोग नौकरी।",
+      "start_time": 135.935,
+      "end_time": 136.545
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अब क्या है?",
+      "start_time": 138.992,
+      "end_time": 139.55
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे यार दिये की अगरबत्ती वाली बात ही अलग थी। अभी देखो सब लोगों को सब जगह से",
+      "start_time": 139.607,
+      "end_time": 145.23
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "लेकिन फिर भी अभी की जनरेशन (generation) में देखो लोग कितने रोज़गार हुए है। अगर सत्तर (70) परसेंट (percent) रोज़गार है तो कहीं न कहीं तीस (30) परसेंट (percent) तो बेरोज़गार है ना?",
+      "start_time": 144.51,
+      "end_time": 154.709
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बट (but) सरकार भी तो साथ दे रही है ना यार ऐसा कौन बोलता है? सरकार साथ नहीं दे रही है। हाँ बेरोज़गार है न।",
+      "start_time": 148.786,
+      "end_time": 155.066
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ तीस (30) परसेंट (percent) बेरोज़गार रहेंगे तो इ [stutters] तीस (30) परसेंट (percent) भी बेरोज़गार नहीं रहना चाहिए ना आज महंगाई इतनी बढ़ रही है तो रोज़गार तो सबको मिलना चाहिए।",
+      "start_time": 155.15,
+      "end_time": 161.68
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "महंगाई की सबसे सही बात है हाँ महंगाई को थोड़ा कम करना चाहिए। अपने सरकार को ऐसा है कि महंगाई को थोड़ा कंट्रोल (control) में रखना चाहिए और बेरोज़गार को थोड़ा रोज़गार",
+      "start_time": 161.255,
+      "end_time": 170.93
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "महंगाई बड़ रही है इसलिए तो रोज़गार नहीं मिल पा रहा है।",
+      "start_time": 161.999,
+      "end_time": 164.599
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अरे लेकिन महंगाई नहीं बढ़ेगी तो फिर पता कैसे चलेगा? आगे भी तो",
+      "start_time": 169.754,
+      "end_time": 173.43
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तो ये बड़े-बड़े इंडस्ट्रियल (industrial) बैठे अ [stutters] ब लोग बैठे हुए थोड़ा बहुत तो वो उनको सोचना चाहिए ना की यार अपने देश के लोगों को थोड़ा आगे लेके जाए थोड़ा पढ़ाए उनको",
+      "start_time": 172.948,
+      "end_time": 180.46
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे देखो सबसे पहले तो है ना विकास मैंने आपको आगे भी ये बात बोली मैं वापस ये बात बोल रही हूँ विकास ज़रूरी है। विकास होगा तो गाँव वाले लोग थोड़ा आगे बढ़ेंगे। गाँव वाले....सरकार कहाँ विकास कर रही है? इत्ता रोजगार लोगों को मिल नहीं रहा है। बेरोजगार इतना बढ़ रहा है। लोगों के हर जगह जाओ तो अ [stutters] ट्रैवलिंग (travelling) में गाँव वाले लोगों को",
+      "start_time": 179.512,
+      "end_time": 201.389
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "विकास तो सरकार कर रही है।",
+      "start_time": 189.884,
+      "end_time": 191.97
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "विकास किस टाइप (type) में विकास होना चाहिए? किस टाइप (type) में विकास होना...",
+      "start_time": 190.033,
+      "end_time": 193.008
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सरकार देखो सरकार कितना कुछ कर...",
+      "start_time": 200.318,
+      "end_time": 202.298
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अगर नागरिक चाहेंगे आगे पढ़ेंगे तो रोज़गार मिलेगा ना उसको।",
+      "start_time": 200.784,
+      "end_time": 204.06
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं उसके अलावा भी सरकार कितना कर रही है। आज घर-घर शिक्षा दे रही है। पढ़ाई कर रही है स्कूलें फ्री (free) कर दिया है। टेंथ (10th) तक तो उसको कुछ नहीं लगता है।",
+      "start_time": 203.404,
+      "end_time": 210.62
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ और क्या चाहिए?",
+      "start_time": 207.049,
+      "end_time": 208.119
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे ये सब कानून वानून है पर ये गाँव वाले लोगों तक इतने कानून हो की सरकार इतनी सहाय के लिए गाँव वाले लोगों तक नहीं पहुँचता है। तो सरकार को पहले गाँव वाले लोगों तक ये सब चीज़ें पहुँचानी बहुत ज़रूरी है तो उसके बाद उ [stutters] देखो गाँव वाले लोग हैं वही ज़्यादा रो [stutters] बेरोजगार हैं। सिटी (city) वाले लोग तो अपना-अपना जगह...",
+      "start_time": 209.522,
+      "end_time": 228.2
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अरे वो बस...",
+      "start_time": 225.647,
+      "end_time": 226.481
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं सरकार सिटी (city) वाले तो देखो पैसे कमा रहे सब करा लेते हैं प्राइवेट (private) स्कूल (school) में पढ़ाते हैं। पर प्राइवेट (private) स्कूल (school) में",
+      "start_time": 226.91,
+      "end_time": 232.582
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "लेकिन ये सब ठीक है अगर गाँव वालें भी करें तो आगे बढ़ सकते हैं ना?",
+      "start_time": 230.199,
+      "end_time": 233.979
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "गाँव वाले तो चाह रहे है ना, कर भी रहे है यार। गाँव गाँव में बहुत सारे ऐसे [Unintelligible]",
+      "start_time": 234.258,
+      "end_time": 239.99
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "नहीं और सिटी (city) सब [stutters] सब गलती सब स... [stutters] सब गलत",
+      "start_time": 237.959,
+      "end_time": 242.34
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "जब [Unintelligible] ही आगे नहीं बढ़ेगा तो फिर कैसे क्या?",
+      "start_time": 239.07,
+      "end_time": 242.47
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "आज हमारे प्रधानमंत्री को ले दो वो भी कभी चाय बनाया करते थे। आज प्रधानमंत्री हैं। अगर चाहेंगे तो सब आगे बढ़ सकते हैं बेरोज़गार [Unintelligible] हो सकती है।",
+      "start_time": 241.91,
+      "end_time": 249.27
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "आपकी बात बहुत सही है। सब गलती फिलहाल तो सरकार की जै। अगर देखो नहीं नहीं नहीं शहर में देखने जाओ तो शहर में भी पढ़े लिखे लोग भी बेरोजगार मिल रहे है। अगर सरकार बेरो [stutters] जो पढ़े लिखा है उसको भी अगर तुम रोजगार नहीं दे पा रहे",
+      "start_time": 247.835,
+      "end_time": 262.992
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सरकार की कोई गलती नहीं है।",
+      "start_time": 251.663,
+      "end_time": 253.735
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ तो शै...",
+      "start_time": 258.547,
+      "end_time": 260.44
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तो सबको नौकरी कहाँ से देगी लोग कमाने वाले भी तो चाहिए सारे सबको हाँ हाँ आप क्यों नहीं समझ रहे हो? वो सरकार कर रही है। ऐसा भी नहीं की नहीं कर रही है। सरकार क्या सबको, सबको पोस्ट (post) देके तो नहीं बिठा सकती है ना। ठीक है रोजगार दे रही है सबको। एजुकेशन (education) ज़रूरी है। लोगों, लोगों को सोचना चाहिए की पढ़ना जरूरी है। सब बिना पढ़े कैसे तो मैडम (madam) बिठा देंगे आपको सीट (seat) पे? कहाँ हैं पढ़े लिखे कौन है बताओ?",
+      "start_time": 261.7,
+      "end_time": 285.9
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "शहर में होने के बाद भी लोग बेरोज़गार [Unintelligible] हैं।",
+      "start_time": 262.967,
+      "end_time": 267.491
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "और गाँव में रहने के बाद भी लोग रोज़गार में जीत रहे हैं।",
+      "start_time": 270.461,
+      "end_time": 273.991
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "वा यार थाणें तो समझाणों बहुत भारी है। पर...",
+      "start_time": 274.364,
+      "end_time": 277.371
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "[Unintelligible] समझो तो सही",
+      "start_time": 277.022,
+      "end_time": 278.951
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "तो पढ़े, पढ़े लिखे लोग हैं ना शहर में? शहर में पढ़े लिखे लोग भी बेरोज़गार हैं तो अगर सरकार उनको रोज़गार",
+      "start_time": 281.1,
+      "end_time": 289.23
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तो वो, वो अपने हुनर के हिसाब से पीछे हैं। हुनर के हिसाब से पीछे बैठे हैं। वो ऐसा नहीं है। उनको आगे",
+      "start_time": 287.59,
+      "end_time": 292.259
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सरकार घर-घर जाकर रोज़गार नहीं दे सकती है। रोज़गार के लिए उनको आगे बढ़ना पड़ेगा।",
+      "start_time": 291.16,
+      "end_time": 295.87
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ तो आगे बढ़ने के लिए बिचारे जाते हैं कहीं पे भी कोई कंपनी (company) में इंटरव्यू (interview) देते हैं ये है वो तो हर जगह पे उनके आते थे। सरकार का रूल (rule) छै तो ऐसे",
+      "start_time": 295.86,
+      "end_time": 304.87
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ तो उसके लिए गवर्नमेंट (government) सरकारी पोस्टें भी तो उतनी निकालती है। हर साल पोस्टें निकालती है ना? हाँ पढ़ो",
+      "start_time": 301.987,
+      "end_time": 307.438
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो सरकार ने तो पढ़ाई का भी ऑप्शन (option) रखा है ना। आगे पढ़ो और कमाओ। सरकार यूँ तो कहती नहीं की हम फ्री (free) तुम्हें इंटरव्यू (interview) पास (pass) कराएँगे।",
+      "start_time": 303.562,
+      "end_time": 311.181
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "देखो",
+      "start_time": 307.717,
+      "end_time": 308.157
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब अब आरक्षण, आरक्षण कितना चल रहा है। देखो सरकार की वजह जो अच्छे बिचारे चलो हर कोई हर जगह पैसे वाला नहीं होता। अब कोई ऊँची कास्ट (caste) वाला ब्राह्मण है, तो उसने ज़्यादा भी पढ़ाई कर ली। बट (but) उसको ब्राह्मण है तो उसको तो गवर्नमेंट (government) जॉब (job) लग ही नहीं रही है। तो ये सरकार की गलती है ना।",
+      "start_time": 309.611,
+      "end_time": 326.151
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सरकार की गलती नहीं है।",
+      "start_time": 325.627,
+      "end_time": 327.241
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तो वो बड़े लोगों के हिसाब से पैसों के हिसाब से होता है ना यार लोगों को एजुकेशन (education) किसको देनी चाहिए? जो गरीब घर के लोग हैं उनको पैसे [Unintelligible] उनको देनी चाहिए ना। सरकार दे रही है ना कौन मना कर",
+      "start_time": 325.68,
+      "end_time": 335.732
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "तो यार वो मतों [stutters]",
+      "start_time": 332.567,
+      "end_time": 334.465
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "लेकिन [Unintelligible] के लोगों को प्राइवेट (private) लोगों को आगे बढ़ाएंगे तब जाकर डेवलपमेंट (development) होगा पिछड़े वर्ग वाले ही पीछे रह जाएंगे तो डेवलपमेंट (development) होगा कैसे? वो बताओ तुम।",
+      "start_time": 333.107,
+      "end_time": 342.754
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अच्छा तुम ऐसा, तुम ऐसा चाहते हो।",
+      "start_time": 336.123,
+      "end_time": 338.687
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ जब जाके",
+      "start_time": 336.965,
+      "end_time": 337.994
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ तो आगे कौन बढ़ेगा? वो बात सही है।",
+      "start_time": 340.164,
+      "end_time": 342.894
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "तुम अच्छा तुम ये जान रहे हो। अपन अभी रोज़गार पे बात करें डेवलपमेंट (development) पे नहीं कर रहे, ठीक है? तो सबसे पहले तो मुझे ये बताओ ऐसा जरूरी है की जो जो अच्छे घर से है उसको पढ़ाई करनी ही नहीं है। तो अच्छे अ [stutters] हाँ तो जो अ [stutters] जो जो में यही बोली आपको आरक्षण, ये सब सरकार, ये सब सरकार की वजह से चल रहा है।",
+      "start_time": 342.069,
+      "end_time": 361.142
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "जी जी जी जी",
+      "start_time": 345.52,
+      "end_time": 347.334
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं ऐसा कुछ नहीं है। वो पढाई खुद नहीं करते हैं।",
+      "start_time": 352.933,
+      "end_time": 355.564
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "पर ऐसा नहीं है।",
+      "start_time": 353.068,
+      "end_time": 354.079
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं एक (1) मिनट (minute) रुक जाइये आप मेरी बात सुनिए। एक (1) पॉइंट (point) पे जवाब दीजिये। आज कल सरकार कितने मतलब अ [stutters] वैकेंसी (vacancy) निकाल रही हैं। कितना कुछ करे रहे हैं। लोगों से फॉर्म (form) भी नहीं भरेंगे तो कहाँ से उनका होगा?",
+      "start_time": 358.5,
+      "end_time": 367.48
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ",
+      "start_time": 365.405,
+      "end_time": 365.603
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ तो सरकार वैकेंसी (vacancy) निकाल रही है तो जो ब्राह्मण का लड़का है जिसने अच्छी पढ़ाई करी है उसकी तो गवर्नमेंट (government) जॉब (job) नहीं लग रही है तो उसकी पढ़ाई का क्या तो वो रोज़गार",
+      "start_time": 367.22,
+      "end_time": 375.3
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अरे तो ब्राह्मण का लड़का तो दूसरे रोज़गार भी कर सकता है लेकिन अन्य पिछड़े वर्ग वाले नहीं कर सकते दूसरा रोज़गार",
+      "start_time": 372.04,
+      "end_time": 378.14
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "उनके... हाँ उनका वो इतना नहीं ज़्यादा [Unintelligible] हो सकते। इसीलिए तो उनको ड [stutters] वो इतना डेवलपमेंट (development) नहीं है उनके पास पता है इसीलिए तो वो डेवलप (develop) होने चाहते हैं ना। आप आप ऐसे डायरेक्टली (directly) कैसे इलज़ाम लगा सकते हो ये बताओ मुझे।",
+      "start_time": 375.304,
+      "end_time": 387.71
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "तो अ [Vocalization]",
+      "start_time": 380.605,
+      "end_time": 381.405
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे तो",
+      "start_time": 384.62,
+      "end_time": 385.195
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अरे बस",
+      "start_time": 384.925,
+      "end_time": 385.735
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "पर गलती सब सरकार की है आप समझो सरकार",
+      "start_time": 387.766,
+      "end_time": 391.233
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सरकार को कैसे बोल सकते हो? सरकार की गलती नहीं है। हाँ सरकार की गलती नहीं है गलती सिर्फ वहाँ के लोगों की है।",
+      "start_time": 389.428,
+      "end_time": 397.16
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "आप सरकार को दोष देना बंद कीजिए मैडम (madam)। सरकार की कोई गलती नहीं है इसमें।",
+      "start_time": 389.62,
+      "end_time": 394.182
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सरकार की वजह से ही सब हो रहा है। अगर सरकार सबको एक (1) जैसा रखे जनरल (general) वाला हो ए [stutters] ये सब जनरल (general), एस-टी (ST), एस-सी (SC), ओ-बी-सी (OBC) ये सब अपने यहाँ है। फॉरेन (foreign) में ये सब नहीं चलता है। क्यों फॉरेन (foreign) में तो सब कास्ट (caste) के लोग सब एक (1) जैसा काम कर रहे हैं ना।",
+      "start_time": 397.427,
+      "end_time": 410.515
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कौन कहता है?",
+      "start_time": 399.926,
+      "end_time": 400.409
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अरे पर सब [Unintelligible] नहीं सकता।",
+      "start_time": 405.926,
+      "end_time": 407.326
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "फॉरेन (foreign) में सब सरकार की बात मानते हैं। सब एक (1) स्टेप (step) बाई (by) स्टेप (step) चलते हैं। इंडिया (India) में कहाँ चलते हैं यूँ बताओ? सरकार बोलेगी ये काम नहीं करना वो आधे से ज्यादा जनसँख्या उसी काम में पड़ी रहेगी।",
+      "start_time": 410.44,
+      "end_time": 420.18
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "फॉरेन (foreign) में डेवेलोप (develop)...",
+      "start_time": 410.443,
+      "end_time": 411.815
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ...",
+      "start_time": 414.088,
+      "end_time": 414.424
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "इंडिया (India) में अगर जो अन्य पिछड़ा वर्ग है एस-टी (ST) , एस-सी (SC) को अगर आरक्षण नहीं देंगे तो आगे कैसे बढ़ेंगे?",
+      "start_time": 415.74,
+      "end_time": 422.005
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "क्यूंकि अपनी।",
+      "start_time": 417.339,
+      "end_time": 418.117
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ कैसे ब [stutters] कैसे बढ़ेगा?",
+      "start_time": 421.069,
+      "end_time": 422.355
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "तो तो अपनी इंडिया (India) की सरकार ही गलत है ना।",
+      "start_time": 422.23,
+      "end_time": 424.74
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सरकार गलत कैसे हो? वापस आप सरकार को दोषी कैसे सरकार [Unintelligible] आप? हाँ वो कैसे हो सकता है? वो बताओ ना।",
+      "start_time": 424.747,
+      "end_time": 430.857
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "गलत नहीं है सरकार अपने हिसाब से डेवलपमेंट (development) ला रही है। बेरोज़जगा [stutters] बेरोज़गार से रोज़गार में ला रही है सरकार उनको",
+      "start_time": 424.93,
+      "end_time": 432.65
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "नहीं यार आप समझो कु..सी बात को",
+      "start_time": 432.74,
+      "end_time": 435.21
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अरे समझो तो आप समझो। कुछ समझो।",
+      "start_time": 434.89,
+      "end_time": 437.27
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ आप हमें क्यों समझा रही हो? सरकार को कैसे आप गलत कह सकते हो? आप इस देश में रह के आप सरकार को गलत बोल रहे हो।",
+      "start_time": 436.673,
+      "end_time": 441.69
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे यार देखो सरकार को गलत बोलूंगी तो मैं देश को गलत नहीं बोल रही हूँ ना। मैं देश के नागरिक हूँ मेरा हक बनता है सरकार अगर गलत है..",
+      "start_time": 441.45,
+      "end_time": 448.31
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ [Unintelligible] है किसी जगह किस...[stutters] किसी बेरोज़गार के लिए रोटी कपडा भी मुश्किल हो जाता है।",
+      "start_time": 446.857,
+      "end_time": 452.72
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "आपके बोलने का पूरा हक बनता है बट (but)",
+      "start_time": 447.91,
+      "end_time": 449.85
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "क्यों?",
+      "start_time": 449.178,
+      "end_time": 449.51
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ बिल्कुल। आपकी बात बिल्कुल सही है।",
+      "start_time": 452.409,
+      "end_time": 454.768
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ तो अभी मैंने आपको क्या बोला? कोई अच्छे घर से होगा कुछ होगा तो उसको तो सरकार नौकरी नहीं दे रही है। उसको बेचारे को सरकारी नौकरी चाहिए तो उसको मिल नहीं रही है।",
+      "start_time": 453.01,
+      "end_time": 462.55
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कौन कह रहा है? सरकार नौकरी नहीं दे रही है इतनी सारी वैकेंसी (vacancy) निकाली सब के लिए बराबर की वैकेंसी (vacancy) है। आप सारे फॉर्म (form) भरो।",
+      "start_time": 461.22,
+      "end_time": 466.86
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "स [stutters] लेकिन मैडम (madam) सरकारी नौकरी के लिए हाँ पढ़ाई भी करनी पड़ती है। लोग बिना पढ़ाई अगर अपन रोज़गार लेने जाएंगे तो कैसे होगा?",
+      "start_time": 462.088,
+      "end_time": 470.509
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे अ [stutters] हाँ आपकी बात सही है बिना पढ़ाई के पर वो सब बात छोड़ो यार जो अच्छे से पढ़ रहा है उसको तो आरक्षण के चक्कर में उसकी उसकी सरकारी नौकरी तो मिल नहीं रही है।",
+      "start_time": 470.73,
+      "end_time": 479.471
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अरे नहीं यार [Unintelligible]",
+      "start_time": 476.597,
+      "end_time": 479.629
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "आरक्षण आरक्षण का मतलब क्या होता है? बिछड़े वर्ग को आगे लाने का होता है। आरक्षण का मतलब ये नहीं होता की बड़े लोगों को प [stutters] आरक्षण दे दिया वो स [stutters] वैकेंसी (vacancy) में आ जाए नहीं जो बिछड़ा वर्ग है जिनके पास नौकरियाँ नहीं है, जिनके पास कमाने का साधन नहीं है, कुछ पैसे नहीं है की वो कुछ उस साधन से कमा सके तो उसके लिए वो कर रहे हैं।",
+      "start_time": 477.61,
+      "end_time": 494.766
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे",
+      "start_time": 486.939,
+      "end_time": 487.37
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ तो उनके, उनके लिए आरक्षण उनके लिए सिर्फ ऐसा तो नहीं है, सरकारी नौकरी प्राइवेट (private) सेक्टर (sector) में कहाँ नौकरियों की कमी है।",
+      "start_time": 494.792,
+      "end_time": 501.49
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "देखो आख़िरकार दोनों की दोनों की बातों से मैं सहमत हूँ। कुछ समझ ही नहीं आ रहा है की क्या करना है? सरकार, सरकार रोज़गार से बेरोज़गार भी तो कर रही है ऐसी बेरोजगार भी कर रही है।",
+      "start_time": 500.12,
+      "end_time": 508.31
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "करना कुछ नहीं है। सरकार, अच्छा रोज़गा [stutters] हाँ हाँ र [stutters] सरकार दे रही है वो बात सही है आपकी बात (but)",
+      "start_time": 505.242,
+      "end_time": 512.08
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "रोज़गार बेरोज़गार वो सब बात अलग हो जाती है। सब गलती सरकार की है। तुम लोगों को मानना पड़ेगा ये चीज़ अब तुम्हारे उ [Vocalization] हाँ",
+      "start_time": 511.12,
+      "end_time": 518.71
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "क्यों क्यों मानना पड़ेगा? सरकार किसने बोल दिया सरकार की गलती है। सरकार इतना करे इतना विकास करे। लोगों के घर घर जाके बोले कि पढ़ाओ पढ़ाओ पढ़ाओ अगर लोग नहीं पढ़ाना चाहते तो वो गाँव की प्रॉब्लम (problem) है। सरकार की प्रॉब्लम (problem) नहीं है। आप कैसे बोल सकते हो?",
+      "start_time": 516.131,
+      "end_time": 528.99
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "कोई गलत [Unintelligible]",
+      "start_time": 516.811,
+      "end_time": 517.541
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "इनकी बात भी सही है।सरकार बहुत कुछ कर रही है।",
+      "start_time": 521.321,
+      "end_time": 523.451
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "लेकिन",
+      "start_time": 528.051,
+      "end_time": 528.721
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "देखो अगर सरकार गाँव वाले लोगो को मैंने क्या आपको स्टार्टिंग (starting) से ही बोला ना कि गाँव वाले लोगौं तक सब सब ज्यादा।",
+      "start_time": 529.0,
+      "end_time": 535.6
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ देखो अब [Unintelligible] लोगों के पास उतना भी नहीं रहता हैं कि वो आगे बढ़ सके",
+      "start_time": 532.751,
+      "end_time": 536.611
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ, ऐसी बात सही है। आपकी बात सही है।",
+      "start_time": 536.84,
+      "end_time": 538.52
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "गाँव वाले लोगों तक अगर पूरी खबर जाएगी सरकार इतने इतने उ [stutters] सबसे पहले तो गाँव में सरकार ने बिजली नहीं पहुँचाई। लोगों के पास बिजली नहीं जाएगी तो लोगों के घर में टी-वी (TV) भी होगा तो वो तो ऐसा का ऐसा एक (1)  शो (show) पीस (piece) के जैसा पड़ा रहेगा तो उसके पास न्यूज़ (news) कैसे जाएगी?",
+      "start_time": 539.15,
+      "end_time": 554.349
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तो न्यूज़ पेपर (newspaper) तो जाएगा ना? घर पे तीन (3) रुपये लगते हैं घर पे न्यूज़ पेपर (newspaper) आ रहा है। इतना तो गाँव वाले कर ही सकते हैं।",
+      "start_time": 552.24,
+      "end_time": 557.7
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "देखो अक्सर ऐसा होता है सर [stutters] गाँव में सूचना इसीलिए भी नहीं पहुँचती है क्यूँकि वहाँ के जो भी सरपंच वगैरह रहते हैं वो नहीं जाने देते जनता तक कुछ भी तो उसमें सरकार का क्या दोष है? दोष तो उनके ही लोगों का है ना।",
+      "start_time": 554.68,
+      "end_time": 568.325
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ वो... हाँ वो आप गाँव के लोगों को समझना चाहिए। अपना इंडिया (India) कैसा है? अपना इंडिया (India) मैं बताऊँ सच बताऊँ ना इंडिया (India) ऐसा है की एक (1) केकड़े की तरह है केकड़ा नहीं होता है, बाहर निकालने की कोशिश करो उसको वापस खींच के अंदर डालते हैं। सर [stutters] सरकार पूरी कोशिश करती है। मैं बोल रहा हूँ ना आप समझ नहीं रहे हो। मेरी बात समझ नहीं रहे हो। लोग आगे बढ़ने की कोशिश करते हैं उनको टांग खींच के वापस अंदर दाल दिया जाता है।",
+      "start_time": 564.41,
+      "end_time": 585.37
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे तो दोष तो अरे तो सरकार",
+      "start_time": 566.153,
+      "end_time": 569.382
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "तो ये सब इंडिया (India) में क्यूँ हो रहा है? क्यूँकी यार सरकार ध्यान नहीं दे रही है। पार्शियलिटी (partiality) तो सरकार कर रही है।",
+      "start_time": 585.22,
+      "end_time": 590.13
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अगर धीरे धीरे सारे बेरोज़गार रोज़गार में आएँगे तो पूरा हमारा भारत सही हो जाएगा।",
+      "start_time": 589.63,
+      "end_time": 594.6
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ अग [stutters] लोग अगर आवाज उठाना सीख जाएँगे तो सब कुछ सही होगा।",
+      "start_time": 592.81,
+      "end_time": 596.73
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "नहीं नहीं एंड (end) ऑफ (of) एंड  (end) ऑफ (of) द (the) यही बात है की आप... सरकार की गलती है और ये आपको मान",
+      "start_time": 594.88,
+      "end_time": 599.74
+    }
+  ],
+  "source": "sarvamai/indic-diarbench Hindi test split",
+  "license": "CC BY 4.0"
+}

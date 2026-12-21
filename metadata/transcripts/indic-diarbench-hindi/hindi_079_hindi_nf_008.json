@@ -1,0 +1,726 @@
+{
+  "sample_id": "hindi_079",
+  "recording_id": "hindi_nf_008",
+  "language": "Hindi",
+  "dataset_type": "Near field",
+  "num_speakers": 3,
+  "duration_seconds": 600.44,
+  "annotated_transcript": [
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "किन के कोडिंग (coding) सीखे के पड़त बा। देस के साइंटिस्ट (scientist) चाहीं तभी त चाँद पे पहुँचल जाई !",
+      "start_time": 0.0,
+      "end_time": 5.36
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "इंजीनियर (engineer) गली-गली घूमत बाड़न!",
+      "start_time": 2.912,
+      "end_time": 5.21
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "इंजीनियरिंग (engineering) गली गली घुमत बाड़न। कल एक (1) लइका आईल रहुवे घर पे न... [stutters] नल बनावे उ बी.टेक (B.tech) राहा। हम ओसे पूछ ली की न.. [stutters] इंजीनियरिंग (engineering) करके हइ नल टोटी बनावत हउवा?",
+      "start_time": 6.436,
+      "end_time": 15.908
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "जिया हो। अब त, अब तक हाथ का काम नाही , अब त सब कागजी वि.. [stutters] विकास बा डिग्री (degree) के का करे कोई जब जब खाली रही?",
+      "start_time": 17.484,
+      "end_time": 27.282
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "स्टार्ट-अप (start-up) भी त खुलत बा।",
+      "start_time": 25.826,
+      "end_time": 27.308
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "नया नया स्टार्ट-अप (start-up) खुलत बा, डिजिटल (digital) दुनिया में केतना नौकरी बा! अब लोग उ बस बदलाव के स्वीकार करला जा।",
+      "start_time": 29.266,
+      "end_time": 36.1
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सुकून हेरा गइल बा।",
+      "start_time": 33.961,
+      "end_time": 35.011
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अब ई नया विकास देखा हो, गर्मी एतना पड़त बा कि दिमाग उबलत बा। पेड़ पौधा से अ... [Vocalization] ठंडक मिलत बा नाही। हर जगह खाली सीमेंट (cement) और शरीर  दिखत बा।",
+      "start_time": 37.14,
+      "end_time": 47.128
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सीमेंट (cement) का जंगल (jungle) खड़ा बा।",
+      "start_time": 44.77,
+      "end_time": 46.306
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सही कहला भाई। विकास का नाम पर स.. [stutters] सारा पुराना पेड़ काट देहलन स। अब अइसे लगावा कि कि बिजली का बिल बढ़त बा। ई विकास का बा?",
+      "start_time": 48.192,
+      "end_time": 58.28
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बिजली त चौबीस (24) घंटा आवत बा।",
+      "start_time": 57.859,
+      "end_time": 59.561
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "पर जे..बिजलियाँ त तभी त दुकान रात भर खुलत बा! विकास से तो बनारस रात में जगमगात बा। पहीले त साँझे होत सन्नाटा हो जात रहे।",
+      "start_time": 61.572,
+      "end_time": 71.068
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ढिबरी जरत रहे त सुकून रहे।",
+      "start_time": 68.85,
+      "end_time": 70.836
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सन्नाटा अच्छा रहे भाई। अब त रात के दू (2) बजे तक हार्न (horn) बजावत बड़े शांति, शोरशराबा सब हेरा गईल बा हर कोई बस भागे में लागल बा।",
+      "start_time": 71.992,
+      "end_time": 80.234
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "नया बनारस में भागत बा, औरी देखा। नाली नाला त सब साफ होत बा पर गंगा (Ganga) जी में अभी भी कचरा जात बा। विकास सब मानल जाए तब गंगा (Ganga) मैया एकदम काच नियन चमकिहन।",
+      "start_time": 80.226,
+      "end_time": 92.63
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "एस-टी-पी (STP) प्लांट (plant) लाग गइल बा।",
+      "start_time": 90.235,
+      "end_time": 92.021
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "एस-टी-पी (STP) प्लांट (plant) लग गईल बा, काम होत बा अब हर घाट पर डस्टबिन (dustbin) रखल बा लोग अब थोड़ा जागरूक होत बाड़न।",
+      "start_time": 94.308,
+      "end_time": 101.052
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "डस्टबिन (dustbin) के बाहर फेंकत बाड़न।",
+      "start_time": 99.411,
+      "end_time": 100.941
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "जागरूकता खाली फोटो (photo) तक बा, डस्टबिन (dustbin) के बगल में कचरा फेंक के लोग स.. [stutters] सेल्फी (selfie) लेबत बाड़न। ई दिखावा के विकास हमार समाज के खा जात बा।",
+      "start_time": 102.17,
+      "end_time": 110.522
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "दिल से साफाई चाहीं।",
+      "start_time": 108.828,
+      "end_time": 110.398
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अच्छा इ बतावा अब तक लइकिन लोग रात में भी घूमत बानी सो घाट पे। इ त नीक विकास बा ना कि रात भर लईकी कुल बाहर निकल के घूम सकत बानी सो।",
+      "start_time": 111.782,
+      "end_time": 121.68
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "पिंक (pink) बूथ (booth) खुलल बा।",
+      "start_time": 122.784,
+      "end_time": 123.91
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ भाई अब पिंक (pink) बूथ (booth) [Unintelligible] बा, महिला हेल्पलाइन (helpline) बा। अब लोग पाहिले से जड़ा सुरक्षित महसूर करात बाड़ी।",
+      "start_time": 125.476,
+      "end_time": 131.97
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "डर अभी भी लागत बा।",
+      "start_time": 126.812,
+      "end_time": 127.854
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सुरक्षा कानून से नाहीं, सोच से आई बिटिया। जब तक राह चलत बिटिया के लोग पतंग कसना बंद न करिए तब तक विकास खाली कागजी पे मानल जाई।",
+      "start_time": 133.398,
+      "end_time": 141.47
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "विकास अधूरा रही।",
+      "start_time": 139.476,
+      "end_time": 140.631
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सही बात। और इ नया नशा देखा हो, ब्लॉग (blog) बनावत बाड़न सो। गली में कोई गिर जाए तो उठावे से पाहिले फोन (phone) निकाल के ब्लॉग (blog) लेवे लगत रहन सो।",
+      "start_time": 142.126,
+      "end_time": 150.974
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "वीडियो (video) पहिले बनावत बाड़ा।",
+      "start_time": 151.31,
+      "end_time": 152.978
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वायरल (viral) होवे से पेट नहीं भरत। पहले लोग गिरेवाला के हाथ देवत रहन अब लाइक (like) देवत बाड़न। इ डिजिटल (digital) विकास हमनी के अपना पन से दूर करत।",
+      "start_time": 154.28,
+      "end_time": 162.756
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "दिमाग खोखला करत बा।",
+      "start_time": 161.349,
+      "end_time": 162.687
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "और महंगाई ?अरे दादा! पहिले सौ (100) रुपया में थैला भर के सब्जी आवत रहे। अब सौ (100) रुपया में खाली दू (2) किलो टमाटर आवत बा।",
+      "start_time": 164.312,
+      "end_time": 172.174
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "क्वालिटी (quality) बढ़ गइल बा।",
+      "start_time": 169.981,
+      "end_time": 171.272
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "किसान के सही दाम मिलत बा! अब हर चीज़ ऑर्गेनिक (organic) होत बा। विकास ज..फायदा किसानन तक पहुँचत बा।",
+      "start_time": 174.11,
+      "end_time": 181.128
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ऑर्गेनिक (organic) खाली नाम के बा।",
+      "start_time": 178.55,
+      "end_time": 179.912
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ऑर्गेनिक (organic) ऑर्गेनिक (organic) कुछ नाही बा सब लूट बा। गोबर के खेत वाली सब्जी हम लोगन के अ... [Vocalization] खियावत रहन अब अब ओपर अंग अंग .. [stutters] अंग्रेजी नाम के चिपका करके वही के देवत बड़े सब्जिया।",
+      "start_time": 182.362,
+      "end_time": 193.74
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब उसीपे ठप्पा लाग गइल बा।",
+      "start_time": 188.974,
+      "end_time": 190.64
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "भाई विकास क मतलब बा की चीज़ आसान होवे, महंगाये ना।",
+      "start_time": 194.33,
+      "end_time": 199.016
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अब गैस (gas) सिलेंडर (cylinder) का दाम देखा त?",
+      "start_time": 199.968,
+      "end_time": 201.992
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सब्सिडी (subsidy) आवत बा ना।",
+      "start_time": 202.106,
+      "end_time": 203.73
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ।",
+      "start_time": 205.618,
+      "end_time": 206.074
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बच गईनी पर",
+      "start_time": 207.604,
+      "end_time": 208.596
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सब्सिडी (subsidy) सीधी खाता में आवत बा।",
+      "start_time": 208.044,
+      "end_time": 210.156
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब चूल्हा फूँके क ज़रूरत नाहीं। ई विकास न ह..ह [stutters] हर कहानी बा।",
+      "start_time": 211.286,
+      "end_time": 215.92
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सिलेंडर (cylinder) भरावे के पइसे नाहीं बा।",
+      "start_time": 214.159,
+      "end_time": 215.929
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सिलेंडर (cylinder) भरावे के पइसे नहीं रहता ह चुल्हत ना जरी। विकास तब तब सही बा, जब हर घर में खुशहाली होई।",
+      "start_time": 216.884,
+      "end_time": 223.174
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "गरीब का चूल्हा हमेशा जरे।",
+      "start_time": 221.415,
+      "end_time": 223.177
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "गुरु अब आईल ना लाइन पे। विकास तबे विकास बा जब मन में चैन हो। अब मेट्रो (metro) आई त लोग और तेज़ी से भागत लगिह। और जाना त सबके मणिकर्णिका ही बा।",
+      "start_time": 224.586,
+      "end_time": 236.434
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "जाये के त मणिकर्णिका ही बा।",
+      "start_time": 234.416,
+      "end_time": 236.066
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "मान गायिनी आप लोगों के। विकास और संस्कृति क लड़ाई लड़ाई हमेशा रही। पर अब चल चला जा विकास वाली रोड (road) पे। थोड़ी कचौड़ी खा ली जाए।",
+      "start_time": 237.76,
+      "end_time": 246.432
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ चला पर सुना, पैसा तोहर मोबाइल (mobile) से कटी टून से।",
+      "start_time": 247.874,
+      "end_time": 251.448
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ।",
+      "start_time": 253.88,
+      "end_time": 254.424
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अ... [Vocalization] धुआ से फेफड़ा जलत ह। सांस लेने में मुश्किल हो गईल ह।",
+      "start_time": 256.4,
+      "end_time": 260.24
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अब तक खाद..खाद भी अइसा आवत ह कि मिट्टी का जान निकल जात है। जहर वाला अनाज खा के सब बीमार पडत हउवन सो।",
+      "start_time": 262.494,
+      "end_time": 269.888
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "पैदावार बढ़ गईल ह पर बुआ अगर ट्रैक्टर (tractor) नहीं खाद न हो त इतनी बड़ी दुनिया का पेट कइसे भरत? विकास से ही त हम लोग [Unintelligible]।",
+      "start_time": 271.82,
+      "end_time": 280.833
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पहले लोग कम खा के खुश रहे।",
+      "start_time": 279.457,
+      "end_time": 281.312
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अनाज से आत्मनिर्भर ब... [stutters] बने हैं।",
+      "start_time": 282.037,
+      "end_time": 284.201
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "खुशी पेट, पेट भरे से नाही सुकून रही बिटिया। अब खेत खलिहान सब बिक रहल बा। हर जगह खाली कॉलोनी (colony) बसत ता।",
+      "start_time": 285.824,
+      "end_time": 292.436
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "प्लॉट (plot) कट रहा है।",
+      "start_time": 291.177,
+      "end_time": 292.435
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "और त्यौहार देखा पहिले होली, दिवाली पे पूरा मोहल्ला एकजूट होत रहें। अब तो लोग मोबाइल (mobile) पे ही मैसेज (message) भेज के हैपी (happy) होली बोले ना सो।",
+      "start_time": 294.552,
+      "end_time": 304.214
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "डिजिटल (digital) विश (wish) भेजत हैं।",
+      "start_time": 302.018,
+      "end_time": 303.484
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "दीदी आप लोग दूर रहत हैं तो डिजिटल (digital) से ही जुड़े... [stutters] जुड़ियाह न। विकास ने तो विका [stutters] विदेश में बैठे लल्ला को भी [Unintelligible]",
+      "start_time": 306.368,
+      "end_time": 314.188
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "इ स्क्रीन (screen) पर देख के मन न भरता।",
+      "start_time": 314.72,
+      "end_time": 316.652
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "आंगन से जोड़ दिया है।",
+      "start_time": 315.501,
+      "end_time": 316.969
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "स्क्रीन (screen) पे अ... [Vocalization] लल्ला दिखता है पर उसकी खुश [stutters] ...खुशबू नहीं आती बिटिया वि.. [stutters] विकास...",
+      "start_time": 318.574,
+      "end_time": 324.515
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "दिलों में दूरी त बढ़ गईल ह न।",
+      "start_time": 322.062,
+      "end_time": 324.518
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "विकास की दुरियाँ मिटाई पर अपनापन छीन लिया गया है।",
+      "start_time": 325.5,
+      "end_time": 328.926
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अरे भाई, अब त बनारस की गलियों में इतना भीड़ है की रिक्सा से तेज़ त आदमी पैदल पहुँच जा। पर हर मोड़ पे जाम लगत रहत ह।",
+      "start_time": 330.178,
+      "end_time": 339.148
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "टूरिस्ट (tourist) बढ़ गए हैं।",
+      "start_time": 337.235,
+      "end_time": 338.445
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बुआ, टूरिस्ट (tourist) अईहाँ ह तभी त बनारस का कमाई हुई। होटल (hotel) दुकान सब त विकास की वजह से ही चल रहा है।",
+      "start_time": 342.208,
+      "end_time": 349.568
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कमाई खाली बड़.. [stutters] बड़ लोगन के होत है।",
+      "start_time": 347.155,
+      "end_time": 349.557
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कमाई होत त रही पर हमर चैन खो गईल बा। पहले घाट पे सुकून से बइठत रही अब हर जागा देखा ता भिड़े बा।",
+      "start_time": 350.208,
+      "end_time": 357.278
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "पैर रखे क जगा नहीं है अब।",
+      "start_time": 354.979,
+      "end_time": 356.638
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सही बात ह। अब ई नया लोग क देखा, रास्ता चलत लईकी क देख के रील्स (reels) बनावे लगत हउवन सो।",
+      "start_time": 358.41,
+      "end_time": 366.25
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सब एक (1) जैसे न होत है।",
+      "start_time": 366.73,
+      "end_time": 368.29
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बुआ रील (reel) बनान, बनावत त ठीक है। आजकल लोग इस, ऐसे लाखों कमावत हु अभी विकास हर हाथ में ह। एक (1) प्लेटफॉर्म (platform) मिल गईल बा।",
+      "start_time": 369.868,
+      "end_time": 379.608
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हुनर नहीं तमाशा ह।",
+      "start_time": 377.968,
+      "end_time": 379.281
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तमाशा ही ह बिटिया पाहिले हुनर सीखे के बरसों लागत रहले। अब तक दो (2) मिनट वीडियो बनावे के और अपने आप के तेजू खान स..स.. [stutters] सब समझत बाड़े।",
+      "start_time": 380.386,
+      "end_time": 388.83
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "रात-ओ-रात स्टार (star) बनत हव्वा।",
+      "start_time": 388.436,
+      "end_time": 390.263
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "जी हाँ। विकास का मतलब होना चाहिए की लोग मेहनत करा, सोसा बाजी नाही। अब तक घर-घर में खाली दिखावा बढ़ गईल है।",
+      "start_time": 390.698,
+      "end_time": 398.706
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सपने बड़े, बड़े हो गईल ह न।",
+      "start_time": 397.85,
+      "end_time": 400.746
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बुआ अब विकास ही त ह गरीब बच्चे क एगो बड़े शहर तक पहुँचात रहत है।",
+      "start_time": 402.414,
+      "end_time": 407.806
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सपने और हैसियत में फर्क होखे ला।",
+      "start_time": 408.55,
+      "end_time": 410.438
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सपना वही नीक है जो नींद ना उड़ाये बिटिया। विकास हो, पर हमार पुराना संस्कार ना छूटे के चाही।",
+      "start_time": 412.642,
+      "end_time": 418.388
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ई देखा, इंटर..(inter) [stutters] इंटरनेट (Internet) का नया रोग लागलबा। पहिले लोग बइठत रहन त सुख दुःख होत रहे। अब त एक (1) ही चौ.. [stutters] चौकी पर चार लोग बैठत बाड़न बाकि केहू नाही करात है।",
+      "start_time": 419.46,
+      "end_time": 430.444
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सब मोबाइल (mobile) में मुँह धसाइले बाड़न सो।",
+      "start_time": 429.184,
+      "end_time": 431.288
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सही कहलू ह। अब त लड़का हो चाहे बुढ़वा सब खाली ये रील (reel) स्कॉल..स्क्रॉल (scroll) करत बाड़न सो। ऊँगली घिसत बाड़न दिमाग लगावत रहना सो।",
+      "start_time": 433.29,
+      "end_time": 443.894
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "दुनिया से जुड़ल बड़स जा ना।",
+      "start_time": 441.27,
+      "end_time": 443.544
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे बुआ, इंटरनेट (internet) से ही त आज सब जानकारी मिलत बा। अब केहू ठगे के हिम्मत नहीं बा।",
+      "start_time": 446.036,
+      "end_time": 451.178
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ठगी डिजिटल (digital) हो गइल बा।",
+      "start_time": 452.407,
+      "end_time": 453.649
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "मोबाइल (mobile) पे ही दिखत बा।",
+      "start_time": 452.434,
+      "end_time": 454.646
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ठगी बंद नाहीं होइ भइल [stutters] भइल रे बिटिया,अब तरीका गईल बा। पहले जेब कतरा घूमत रहला अब सीधे बैंक (bank) से पैसा उड़ावत बना इ कइसन विकास बा।",
+      "start_time": 455.756,
+      "end_time": 463.85
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "खाता साफ होत बा।",
+      "start_time": 461.895,
+      "end_time": 463.129
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "औरी देखा अब शादी बियाह में पहिले जितना मि... [stutters] मिठास नाही रहे, पहिले पूरा मोहल्ला मिल के काम कर लेत रहना। अब तो सब कॉन्ट्रैक्ट (contract) पे होत बा।",
+      "start_time": 465.644,
+      "end_time": 476.904
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब इवें.. अब मैनेजर (manager) आवत बाड़न।",
+      "start_time": 474.471,
+      "end_time": 476.753
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बुआ, अब लोगन के पास टाइम (time) नाहीं बा। इवेंट (event) मैनेजर (manager) आई त सुविधा रही। अब शादी में सब चकचक दिखत बा।",
+      "start_time": 478.72,
+      "end_time": 486.67
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अपनापन हेरा गइल बा! चक..चकचका दिखे से रिश्ता न जुड़ेला बेटिया। पहले नौ... [stutters] नौका नौकी मिल के गीत गावत रहेन अब तो खाली शोर होत बा।",
+      "start_time": 487.36,
+      "end_time": 498.548
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "शोर होत बा।",
+      "start_time": 497.679,
+      "end_time": 498.546
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सही बात बा। पहिले बनारसी कचौड़ी और निमोना बनत रहे। अब शादी में इटेलियन (Italian), चाउमीन (chowmein) कौन कौन डिश (dish) बनत बा।",
+      "start_time": 499.596,
+      "end_time": 509.14
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "इटेलियन (Italian), चाउमीन (chowmein)आवत बा।",
+      "start_time": 509.282,
+      "end_time": 511.074
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अरे बुआ दुनिया बदलत बा त स्वाद बदली न अब लक... [stutters] लड़कन के वही सब चाहि निक लागत बा।",
+      "start_time": 512.726,
+      "end_time": 520.596
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिमार करे वाला खाना भाई सब।",
+      "start_time": 518.833,
+      "end_time": 520.579
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिमार.. बिमार त",
+      "start_time": 521.649,
+      "end_time": 523.595
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "ज़हर मिलत बा दुकान पे।",
+      "start_time": 521.658,
+      "end_time": 523.602
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "और इ शहर में भी भीड़ देखा।",
+      "start_time": 525.648,
+      "end_time": 527.685
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिमार ता होईबे करिहें। पहले खेत में असली अनाज रहे ,अब",
+      "start_time": 525.657,
+      "end_time": 528.763
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "पहिले खाली अब शहर में भी भीड़ देखा। पहिले सस्ता खाली रहत रहे अब त पैदल चले।",
+      "start_time": 532.16,
+      "end_time": 539.11
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "गाड़ी बढ़ गइल बा।",
+      "start_time": 538.944,
+      "end_time": 540.484
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "चल",
+      "start_time": 544.638,
+      "end_time": 544.882
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "गाड़ी बढ़ गईल बा मतलब लोगों में हैसियत बदलत बा अब हर घर में एगो..एगो [Unintelligible] गाड़ी बा।",
+      "start_time": 544.87,
+      "end_time": 552.132
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "शांति घटल बा।",
+      "start_time": 550.978,
+      "end_time": 552.132
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हैसियत बढ़ल बा पर दिमाग छोट रह गईल बा। पहले एक-दूसरे के रस्ता देवत रहन अब त जल्दी बाजी बा सबके।",
+      "start_time": 553.164,
+      "end_time": 559.52
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "खाली हॉर्न (horn) बजत बा।",
+      "start_time": 558.162,
+      "end_time": 559.516
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "गुरु पाहिले घाट पे बैठ के गंगा जी का धार देखले पे सुकून मिलत रहे।अब त घाट पे खाली हल्ला गुल्ला सुनाई देला।",
+      "start_time": 560.876,
+      "end_time": 569.06
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सेल्फी (selfie) लियल",
+      "start_time": 569.306,
+      "end_time": 570.404
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "लिए के बांते",
+      "start_time": 572.096,
+      "end_time": 573.186
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "पूरा विकास बा तभी ता सब लोग दूर-दूर से आवत बाड़ा। बनारस अब दुनिया के नक्शे पे बा।",
+      "start_time": 581.578,
+      "end_time": 587.446
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तमाशा बन गइल बा।",
+      "start_time": 586.267,
+      "end_time": 587.453
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तमाशा नाही ई विकास, सुकून के कीम [stutters] कीमत.. कीमत ना बा। पहिले घाट पे असली बनारस राहत रहन।",
+      "start_time": 588.662,
+      "end_time": 595.488
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सही कहला ह। अब त लोग विकास के चक्कर में अपना",
+      "start_time": 596.508,
+      "end_time": 600.468
+    }
+  ],
+  "source": "sarvamai/indic-diarbench Hindi test split",
+  "license": "CC BY 4.0"
+}
