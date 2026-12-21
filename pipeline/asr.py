@@ -119,8 +119,18 @@ def transcribe_audio(
             )
 
     try:
+        # Load locally to 16 kHz mono float32 so faster-whisper bypasses PyAV version quirks
+        # (e.g. av>=19 removing `metadata_errors` from av.open).
+        import librosa
+        import numpy as np
+
+        audio_input: Any = audio_str
+        if hasattr(model, "transcribe") and type(model).__module__.startswith("faster_whisper"):
+            wav_16k, _ = librosa.load(audio_str, sr=16000, mono=True)
+            audio_input = np.asarray(wav_16k, dtype=np.float32)
+
         raw_segments, info = model.transcribe(
-            audio_str,
+            audio_input,
             language=cfg.language,
             beam_size=cfg.beam_size,
             vad_filter=cfg.vad_filter,
