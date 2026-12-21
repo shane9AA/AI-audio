@@ -1,0 +1,1458 @@
+{
+  "sample_id": "hindi_059",
+  "recording_id": "hindi_ff_009",
+  "language": "Hindi",
+  "dataset_type": "Far field",
+  "num_speakers": 3,
+  "duration_seconds": 600.4,
+  "annotated_transcript": [
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "ये तो बात भी नहीं हो रही है।",
+      "start_time": 0.0,
+      "end_time": 1.382
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अच्छा प्राप्ति भी [Unintelligible]",
+      "start_time": 1.285,
+      "end_time": 2.42
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "वही तो बात है।",
+      "start_time": 1.817,
+      "end_time": 2.85
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "मिली भी",
+      "start_time": 4.24,
+      "end_time": 4.756
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बात तो वही हो रही है ना कि जब अगर बच्चे ही नहीं पड़ेंगे, मैडम (madam) ही नहीं पढ़ाएँगे, बच्चे कहाँ से पड़ेंगे?",
+      "start_time": 5.248,
+      "end_time": 9.809
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "कर क्या रही हैं ये सब? ये तो बताओ। फिर, फिर अगर अपन देखते हैं तो सरकार सरकारी नौकरियाँ निकाल दी। जैसे मान लो कि रेलवे (railway) की पोस्ट (post) निकल रही है। रेलवे (railway) की पाँच-हज़ार (5000) पोस्ट (post) निकल रही है, उसमें बच्चे अंड-संड मतलब इतने बच्चे की गिनती भी नहीं है। सरकार फॉर्म (form) का पैसा भी ले रही है उनसे। बच्चे इतने देर से सेंटरों से आ भी रहे हैं।",
+      "start_time": 7.154,
+      "end_time": 23.441
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब फॉर्म (form) फॉर्म (form) कब भरा रहे हैं।",
+      "start_time": 18.574,
+      "end_time": 20.368
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "उम्मीद लगा के रहता है, बच्चा हो जाएगा, बट (but) होने का चांस (chance) है ही नहीं उसमें।",
+      "start_time": 23.07,
+      "end_time": 26.09
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ, तो फिर",
+      "start_time": 24.932,
+      "end_time": 26.044
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "है ही नहीं ना उसमें, क्योंकि फॉर्म (form) में ही इतने भरा रहे हैं, चालीस (40), पचास-हज़ार (50000) फॉर्म (form) भरा रहे हैं।",
+      "start_time": 26.08,
+      "end_time": 30.22
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "खाली पाँच-हज़ार (5000), जहाँ और उसके बच्चे दो (2) दो-लाख (200000), तीन (3) तीन-लाख (300000) पॉसिबल (possible) ही नहीं हैं, ना। तो फिर और फिर कॉम्पिटिशन (competition) इतना।",
+      "start_time": 28.28,
+      "end_time": 35.826
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सेलेक्शन (selection) हो रहे चार (4), चार (4) से पाँच-लाख (500000) जनों का।",
+      "start_time": 31.61,
+      "end_time": 34.216
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ....",
+      "start_time": 34.12,
+      "end_time": 34.46
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "और चार-सौ (400), पाँच-सौ (500) पदों पे एक (1) जने का हो, सेलेक्शन (selection) हो रहा है, कैसे होगा यार ये।",
+      "start_time": 35.543,
+      "end_time": 39.398
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "कॉम्पिटिशन (competition) बहुत हाई (high) [Unintelligible]।",
+      "start_time": 36.178,
+      "end_time": 37.334
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हो ही नहीं सकता, ना। पॉसिबल (possible) ही नहीं। फिर खेती-बाड़ी की तरफ।",
+      "start_time": 39.297,
+      "end_time": 41.791
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "पॉसिबल (possible) ही नहीं है।",
+      "start_time": 40.811,
+      "end_time": 41.759
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "खेती-बाड़ी को समझ लो, अब कुछ है क्या खेती-बाड़ी में आजकल? अना...[stutters] अनाज उगाना या अ [Vocalization] नॉलेज (knowledge) नहीं है आजकल के [Unintelligible] बच्चों को।",
+      "start_time": 41.92,
+      "end_time": 47.757
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "खेती-बाड़ी करके भी अगर सरकार को देते हैं, तो सरकार उन फिर फार्मरों को भी मतलब इतनी लो (low) प्राइस (price) मिलती है, जो वो उगाते हैं, गेहूं वगैरह की।",
+      "start_time": 46.63,
+      "end_time": 54.517
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ....",
+      "start_time": 53.59,
+      "end_time": 53.8
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "और आजकल के ज़माने को, ये बच्चों को अ... [Vocalization] इतना नॉलेज (knowledge) भी नहीं है खेती-बाड़ी का, तो वो आगे जाके करेंगे क्या वो?",
+      "start_time": 54.72,
+      "end_time": 59.5
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "खेती-बाड़ी करके फिर वो बच्चे जाते हैं सरकारी नौकरी की तरफ़। सरकारी नौकरी की तरफ जाते हैं, तो पोस्ट (post) इतनी निकल रही है, वो बच्चे इतने हैं कि मिल पॉसिबल (possible) ही नहीं सबको होए।",
+      "start_time": 57.77,
+      "end_time": 67.716
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वहाँ पे भी जस्टिस (justice) मत करो।",
+      "start_time": 62.877,
+      "end_time": 64.036
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "पोस्ट (post) इतनी निकल रही हैं।",
+      "start_time": 64.26,
+      "end_time": 65.436
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब अ....[stutters] आजकल लोगों को क्या चाहिए कि हम छोटी-मोटी नौकरी नहीं करें, हमें तो बड़ी ही नौकरी चाहिए।",
+      "start_time": 67.222,
+      "end_time": 71.937
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बस सरकारी लो। सब सरकारी नौकरी की तरफ भाग रहे हैं। किसी को प्राइवेट (private) जॉब (job) में कोई इंटरेस्ट (interest) नहीं है। फार्मिंग (farming) भी [Unintelligible], फार्मिंग (farming) भी आजकल दिखती नहीं है। जो पुराने लोग करते आ रहे हैं, वो करते आ रहे हैं।",
+      "start_time": 70.45,
+      "end_time": 80.084
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "एक (1) बार प्राइवेट (private) ही।",
+      "start_time": 75.594,
+      "end_time": 76.467
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "प्राइवेट (private)",
+      "start_time": 78.71,
+      "end_time": 79.156
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "प्राइवेट (private) जॉब (job) करो, साथ-साथ स्टडी (study) भी करो, ये... [stutters] यही सही रहेगा।",
+      "start_time": 79.987,
+      "end_time": 82.97
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "स्टडी (study) भी रहेगा।",
+      "start_time": 81.84,
+      "end_time": 82.714
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Unintelligible] चाहिए। दोनों अगर चीज़ें साथ-साथ में चलेंगी, तो आगे [Unintelligible] काम में रहेगा।",
+      "start_time": 81.874,
+      "end_time": 87.301
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "वही के बच्चा, बच्चा इतना पैसा बिगाड़ रहा है, सब कुछ कर रहा है। बच्चा गवर्नमेंट (government) जॉब (job) क्रैक (crack) करने के लिए को... [stutters] कोचिंगें (coaching) कर रहा है, ये कर रहा है, वो कर रहा है।",
+      "start_time": 83.149,
+      "end_time": 92.39
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अगर बिना प्राइवेट (private) जॉब (job) बिना, बिना प्राइवेट (private) जॉब (job) लगे, अगर वो अ... [Vocalization] सरकारी जॉब (job) की तैयारी कर रहा है।",
+      "start_time": 89.68,
+      "end_time": 95.27
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "फिर सेंटर (center) आते हैं, सेंटर (center) आते हैं तो डूंगरपुर (Dungarpur), कानोर (Kanaur), भिंडर (Bhinder), झाड़ोल (Jhadol), फलासिया (Phalasiya) सब इधर-इधर आते हैं। फिर बच्चे इतने दूर-दूर जाते हैं।",
+      "start_time": 94.59,
+      "end_time": 102.084
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "ये तो अ... [stutters] अबे [Unintelligible], सरकारी तो अण में सेंटर (center) दूर आएगा, तो वण में सरकार री तो कोई गलती ही नहीं है।",
+      "start_time": 99.577,
+      "end_time": 104.68
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बच्चा सरकारी सर",
+      "start_time": 104.31,
+      "end_time": 105.29
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो फिर पैसा भी तो लग रहा है, ना। बच्चे का, बच्चे का इतना पैसा लग रहा, फिर इतना पैसा पढ़ाई पे, इतना पैसा इन्वेस्ट (invest) किया। ट्रैवल (travel) में इतना पैसा इन्वेस्ट (invest) किया, फिर जाके पेपर (paper) दिया। फिर उसमें सेलेक्शन (selection) नहीं हुआ, तो सरकार को ये तो सोचना चाहिए कि हम पाँच-हज़ार (5000) की जगह थोड़ी पोस्ट (post) ज़्यादा निकाले और लिमिटेड (limited) रखे कि इतने बच्चे ही भर पाए।",
+      "start_time": 104.617,
+      "end_time": 119.697
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "पैसा? पैसा तो लागरो लागरो, पर वंडे फॉर्म (form) भरियो, तो वंडे खुद ने भी तो खबर पड़ै।",
+      "start_time": 106.15,
+      "end_time": 110.37
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "और बत...",
+      "start_time": 117.708,
+      "end_time": 118.053
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "और बच्चा चार (4), चार (4) साल, पाँच (5), पाँच (5) साल सरकारी जॉब (job) की तैयारी कर रहा है, तो और उसके बाद भी अगर, हाँ, अगर उसके बाद भी अगर नहीं हुआ, तो वो तो उसका टाइम (time) वेस्ट (west) ही होगा, ना फिर।",
+      "start_time": 119.55,
+      "end_time": 127.19
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "मेहनत करता है, यू-पी-एस-सी (UPSC) की तैयारी छः (6), छः (6), सात (7), सात (7) साल। लोग यू-पी-एस-सी (UPSC) की तैयारी करते हैं।",
+      "start_time": 121.66,
+      "end_time": 125.949
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब जैसे कि अगर अ.... [Vocalization] सिटी (city) साइड (side) में अगर देख लो। गाँव के रास्ते और ज़्यादा बे़टर (better) हैं, सिटी (city) साइड (side) से। सिटी (city) में डेवलपमेंट (development) नहीं हो रहा है, गांव में डेवलपमेंट (development) हो रहा है।",
+      "start_time": 128.442,
+      "end_time": 137.32
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "रोड (road) की तरफ़ आओ।",
+      "start_time": 128.47,
+      "end_time": 129.42
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ, गांव के रास्ते, गांव के रास्तों में देखो [Unintelligible], रोडे कितनी कच्ची पड़ी हैं। सिटी (city) में भी रोड (road) आधे से ज़्यादा कच्चे हैं। जहाँ देखो वहाँ खड्डे, सीवरेज (sewerage) की पाइपें टूटी पड़ी हैं। पहले सीवरेज (sewerage) खोद देंगे, पाइप (pipe) डाल देंगे, फिर वापस रोड (road) को खोदेंगे, फिर वापस उसको करेंगे। यही चलता रहता है। पानी देखो तो जगह-जगह। पेड़ खतम हो रहे हैं। किसी को कोई चिंता नहीं है। आए दिन पेड़ कटते रहते हैं। पूरे के पूरे जंगल गायब कर देते हैं। अभी वो अरावली (Aravalli) हिल्स (Hills) को गायब करने की बात चल रही है कि उसको साफ करके वहाँ पे इंडस्ट्रीज़ (industries) खोलेंगे।",
+      "start_time": 132.92,
+      "end_time": 159.65
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म...[Vocalization]",
+      "start_time": 133.93,
+      "end_time": 134.33
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "डेवलपमेंट (development) नाम की चीज़ ही नहीं है।",
+      "start_time": 139.589,
+      "end_time": 141.059
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "नी हैं।",
+      "start_time": 141.109,
+      "end_time": 141.359
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "गाँवो में, गाँवो में",
+      "start_time": 141.589,
+      "end_time": 143.09
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म...[Vocalization]",
+      "start_time": 147.179,
+      "end_time": 147.539
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ..",
+      "start_time": 147.199,
+      "end_time": 147.539
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "ना [stutters], नालियाँ बह रही हैं तो बह रही हैं, मतलब ही नहीं हैं।",
+      "start_time": 148.939,
+      "end_time": 151.817
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 153.509,
+      "end_time": 153.769
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ...हाँ...",
+      "start_time": 157.02,
+      "end_time": 157.387
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "डेवलपमेंट (development) नाम की चीज़ ही खत्म हो गई है।",
+      "start_time": 159.041,
+      "end_time": 161.05
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "कोई है ही नहीं।",
+      "start_time": 160.701,
+      "end_time": 161.582
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "गाँवों में डेवलपमेंट (development) इसे ज़्यादा हो रहा है, सिटी (city) क्या है?",
+      "start_time": 160.817,
+      "end_time": 163.468
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिल्कुल बिल्कुल बिल्कुल",
+      "start_time": 162.239,
+      "end_time": 164.25
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "वही तो।",
+      "start_time": 162.679,
+      "end_time": 163.467
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सिटी (city) बस देखो तो हर चीज़ का...[stutters], हर चीज़ पे टैक्स (tax) बढ़ा दिया। हर चीज़ बढ़ा दी, पर डेवलपमेंट (development) कहाँ है? और सरकार काम क्या?",
+      "start_time": 164.903,
+      "end_time": 170.79
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पॉल्यूशन (pollution)",
+      "start_time": 169.679,
+      "end_time": 170.115
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Unintelligible] ट्रैफिक (traffic) जाम, उ... [stutters] , सिटी (city) साइड (side) ट्रैफिक (traffic) जाम कितना रहता है।",
+      "start_time": 170.219,
+      "end_time": 173.237
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "जगदीश (Jagadish) चौक (Chawk) साइड (side) जाओ, आप। इतना ट्रैफिक (traffic), इतना जिसकी हद ही नहीं।",
+      "start_time": 172.69,
+      "end_time": 175.781
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "इतना ट्रैफिक (traffic) जाम, इतना ट्रैफिक (traffic) जाम।",
+      "start_time": 174.329,
+      "end_time": 176.069
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पॉल्यूशन (pollution) ही पॉल्यूशन (pollution)।",
+      "start_time": 175.612,
+      "end_time": 176.519
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "पॉल्यूशन (pollution) ही पॉल्यूशन (pollution)। फैक्ट्रीज़ (factories) का धुंआ, गाय... [stutters] ये क्या बोलते हैं? फैक्ट्रीज़ (factories) का धुंआ इतना धुंआ होता है कि एयर (air) में जाता है। एयर (air) की तो क्वालिटी (quality) ही बिगाड़ दी। वो दिल्ली (Delhi) का हाल देख लो आज। वहाँ पे एयर (air) बेच रहे हैं, मतलब लिटरली (literally) लोगों को, मतलब पंद्रह (15), पंद्रह (15),बीस (20) बीस-हज़ार (20000)।",
+      "start_time": 176.499,
+      "end_time": 190.683
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "पॉल्यूशन (pollution) ही पॉल्यूशन (pollution)।",
+      "start_time": 176.719,
+      "end_time": 177.687
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 183.535,
+      "end_time": 183.864
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 186.218,
+      "end_time": 186.511
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ये लोगों के ही।",
+      "start_time": 188.337,
+      "end_time": 189.23
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Unintelligible] अगर सरकार ने आगे बढ़ेगा कि कोई नहीं बढ़ने वाली।",
+      "start_time": 190.23,
+      "end_time": 193.04
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "या (ya), आई (I) एग्री (agree) विद (with) यू (you)।",
+      "start_time": 193.046,
+      "end_time": 194.86
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "कुछ नहीं होना है।",
+      "start_time": 193.154,
+      "end_time": 193.951
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "येस (yes) अ......[Vocalization] आई (I)",
+      "start_time": 195.074,
+      "end_time": 196.492
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "वही",
+      "start_time": 196.889,
+      "end_time": 197.129
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "जो वनडेै केणी थी, अगर ये सब नी चालेगा, अगर ढंग वो के अगर सिस्टम (system) नी चालेगा, एक (1) लारे है।",
+      "start_time": 197.28,
+      "end_time": 201.54
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पछै कई, मतलब सरकार रो, पछै सरकार डेवलपमेंट (development) कर ही नहीं रही, तो पछै कई वैई रियो। अतरो पैसो आई रियो, सरकार अतरो टैक्स (tax) लेरी।",
+      "start_time": 200.63,
+      "end_time": 207.52
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ....",
+      "start_time": 202.007,
+      "end_time": 202.345
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Unintelligible]",
+      "start_time": 202.019,
+      "end_time": 202.839
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अने नेता लोगा ने आपा वोट (vote) दा।",
+      "start_time": 204.359,
+      "end_time": 206.629
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अटे अना आपा बणावा अणाने आगे तो व...[stutters] वनडेै कई मतलब ही नहीं निकल रियो नी।",
+      "start_time": 207.21,
+      "end_time": 211.875
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "मतलब ही नी निकल रियो के।",
+      "start_time": 210.999,
+      "end_time": 212.329
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "ये रोड (road) तो…",
+      "start_time": 212.819,
+      "end_time": 213.429
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो फिर सरकार को ये सोचना चाहिए कि डेवलपमेंट (development) हो कहाँ रहा है? इतनी सीवरेज (sewerage) की लाइनें खुदी पड़ी हैं। सरकार एक (1) रोड (road) कंप्लीट (complete) करती नहीं है, दूसरी रोड (road) पे चली जाएगी। दूसरी रोड (road) कंप्लीट (complete) होगी नहीं कि तीसरी रोड (road) ऐसे कर-कर के पूरा उदयपुर (Udaipur) तो इन्होंने खोद ही दिया है। पाइप (pipe), पाइप (pipe) में।",
+      "start_time": 213.6,
+      "end_time": 226.722
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ...",
+      "start_time": 216.169,
+      "end_time": 216.469
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Unintelligible]",
+      "start_time": 218.438,
+      "end_time": 218.916
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अणा लोगा ने वोट (vote) मत दो।",
+      "start_time": 219.369,
+      "end_time": 220.727
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 221.529,
+      "end_time": 221.893
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "आजकल की ये सरकार भी पया पे चाल रही।",
+      "start_time": 226.67,
+      "end_time": 228.605
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ब्रिज (bridge) बना रहे हैं, ब्रिज (bridge) बन रहा है, पता नहीं कितने पच्चीस (25), एक (1) साल से प्राइवेट (private) जॉब (job) में आते हैं।",
+      "start_time": 228.632,
+      "end_time": 233.534
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अबार ही जो नई पीढ़ी आई री है।",
+      "start_time": 233.72,
+      "end_time": 235.24
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वै प्राइवेट (private) जॉब (job) में जाई नीं री।",
+      "start_time": 235.338,
+      "end_time": 236.97
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "प्राइवेट (private) जॉब (job) में जा ही नहीं री। उनको ये है कि सिर्फ सरकारी नौकरी ही चाहिए।",
+      "start_time": 235.669,
+      "end_time": 239.249
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "प्राइवेट (private) जॉब (job) में जाई नीं री।",
+      "start_time": 236.309,
+      "end_time": 237.249
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सरकारी जॉब (job) [Unintelligible]",
+      "start_time": 238.739,
+      "end_time": 239.929
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हमें सरकारी नौकरी ही चाहिए।",
+      "start_time": 239.65,
+      "end_time": 241.054
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "या फिर हम तो पढ़ाई ही नहीं कर रहे हैं। कई नी करें हम तो।",
+      "start_time": 240.358,
+      "end_time": 242.988
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "मतलब जितने बच्चे हैं, मतलब सबको यूँ है कि हमें तो सरकारी नौकरी ही चाहिए। प्राइवेट (private) जॉब (job) से किसी को दिक्कत नहीं।",
+      "start_time": 241.55,
+      "end_time": 247.96
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बुराई नहीं, सिक्योर (secure) जॉब (job) होना कोई बुरी बात नहीं है, बट (but) अ [Vocalization], अगर नहीं हो तो फिर वो…",
+      "start_time": 245.799,
+      "end_time": 250.049
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "नहीं हो तो प्राइवेट (private) जॉब (job) करो ना। प्राइवेट (private) जॉब (job) में भी है, भाई, प्राइवेट (private) जॉब (job) में भी। बहुत सारी हैं, क्या आप आगे फ्यूचर (future) देख सकते हो।",
+      "start_time": 249.679,
+      "end_time": 255.759
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "नहीं है तो [Unintelligible]",
+      "start_time": 250.694,
+      "end_time": 251.993
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ....",
+      "start_time": 251.983,
+      "end_time": 252.193
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ....",
+      "start_time": 253.949,
+      "end_time": 254.249
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अगर आपकी कॉलेज (college) ख़त्म हो गई है, उसके बाद में अगर आप जॉब (job) पे जा रहे हो, तो आपको जाना चाहिए।",
+      "start_time": 254.07,
+      "end_time": 259.25
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिल्कुल",
+      "start_time": 255.539,
+      "end_time": 255.914
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो फिर",
+      "start_time": 256.979,
+      "end_time": 257.369
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म....[Vocalization]",
+      "start_time": 257.869,
+      "end_time": 258.219
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिल्कुल",
+      "start_time": 259.379,
+      "end_time": 259.659
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ... जाना चाहिए। बिल्कुल जाना चाहिए। हम भी जा रहे हैं। आपको भी जाना चाहिए। आगे बढ़ना चाहिए। धीरे-धीरे, एक (1), एक (1) स्टेप (step) ही तो बढ़ेंगे। आप यूँ सोचोगे कि डायरेक्ट (direct) आप सरकारी नौकरी पे जम्प (jump) मारो, तो वो पॉसिबल (possible) नहीं है।",
+      "start_time": 259.57,
+      "end_time": 269.079
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "या (ya)",
+      "start_time": 262.797,
+      "end_time": 263.029
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "आगे बढ़ना चाहिए अगर आगे आप नहीं बढ़ोगे...",
+      "start_time": 263.839,
+      "end_time": 266.009
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पर प्राइवेट (private) जॉब (job) करना भी कोई बुरी बात नहीं है। अगर इसमें प्रमोशन (promotion) हो जाए, तो अच्छा अच्छा-खासा पैसा कमा सकते हैं।",
+      "start_time": 268.8,
+      "end_time": 273.939
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "एक्सपीरियंस (experience) मिलता है इंसान को। बिल्कुल अच्छे-अच्छे प्रमोशन (promotion), एच-आर (HR) की पोस्ट (post) हो गई।",
+      "start_time": 270.549,
+      "end_time": 274.949
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हम्म...[Vocalization]",
+      "start_time": 271.921,
+      "end_time": 272.18
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अच्छा-खासा पैसा कमाया जा सकता है।",
+      "start_time": 274.969,
+      "end_time": 276.419
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "मैनेजर (manager) की पोस्ट (post) हो गई [Unintelligible], लेकिन तभी तो पता चलेगा ना।",
+      "start_time": 275.4,
+      "end_time": 279.781
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "आदमी कमाना सीखेगा, तभी तो आगे बढ़ेगा।",
+      "start_time": 275.599,
+      "end_time": 278.199
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "प्राइवेट (private) जॉब (job), प्रा...[stutters], प्राइवेट (private) जॉब (job) में भी अच्छा-खासा पैसा कमाया जा सकता है। ऐसा नहीं है कि बिल्कुल नहीं है। हाँ, कमा ही रहे हैं, ला...[stutters] लाख (lakh), लाख (lakh), डेढ़ (1.5), डेढ़-लाख (150000) तक भी कमा रहे हैं।",
+      "start_time": 278.192,
+      "end_time": 286.54
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बिल्कुल कमाया जा सकता। लोग बड़ी-बड़ी पोस्टें लेके बैठे हैं।",
+      "start_time": 281.839,
+      "end_time": 284.649
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Unintelligible] फ़ोन (phone) लई रा, गाड़ी लई रा [Unintelligible] लई रा सब कुछ लई रा है।",
+      "start_time": 285.268,
+      "end_time": 289.059
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ....",
+      "start_time": 287.629,
+      "end_time": 287.889
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सब प्राइवेट (private) जॉब (job) से ही आ रहा है। ज़रूरी नहीं कि सरकारी नौकरी ही सब कुछ देंगी। प्राइवेट (private) जॉब (job) भी बहुत कुछ दे सकती है इंसान को।",
+      "start_time": 288.289,
+      "end_time": 294.233
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "एक (1) एक-लाख (100000), डेढ़ (1.5), डेढ़-लाख (150000) तक सैलरी (salary) उठा रहे हैं, प्रा... [stutters] प्राइवेट (private) जॉब (job)।",
+      "start_time": 289.387,
+      "end_time": 292.087
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "वणा में अबे अणारे कई है नई पीढ़ी ने के लागे की अगर माँ अगर जॉब (job) करागा प्राइवेट (private) जॉब (job) में तो एक (1) हड्डी भी नहीं निकाल सके।",
+      "start_time": 292.13,
+      "end_time": 297.81
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिल्कुल",
+      "start_time": 294.929,
+      "end_time": 295.229
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बस फँस जाएँगे, ऐसा कुछ नहीं है। ऐसा कुछ नहीं होता यहाँ।",
+      "start_time": 297.439,
+      "end_time": 300.269
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "ऐसा कई होता है। वहाँ भी करी रिया।",
+      "start_time": 299.219,
+      "end_time": 301.209
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 300.259,
+      "end_time": 300.529
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "फ्यूचर (future) बिल्कुल है, फ्यूचर (future) है, क्यों नहीं है? प्राइवेट (private) जॉब (job) में भी बहुत फ्यूचर (future) है, पर लोगों को भागना उसी के पीछे है कि उनको तो सरकारी नौकरी चाहिए।",
+      "start_time": 300.97,
+      "end_time": 308.24
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बस",
+      "start_time": 304.799,
+      "end_time": 305.165
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बस",
+      "start_time": 308.039,
+      "end_time": 308.299
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बस.....",
+      "start_time": 308.219,
+      "end_time": 308.589
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "घर वाले बोलते थे कि भाई, मेरा बच्चा सरकारी जॉब (job) करे अपन।",
+      "start_time": 308.6,
+      "end_time": 311.218
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बस। शुरू से पेरेंट्स (parents) दिमाग में वही डाल देते हैं, ना। दिमाग में वही डाल देते हैं।।",
+      "start_time": 310.968,
+      "end_time": 315.3
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "प्राइवेट (private) में, प्राइवेट (private) में खुश रहो, ना। पहले आप, अ... [Vocalization] फिर उसके बाद में आगे का देखो, धीरे-धीरे बढ़ो।",
+      "start_time": 312.939,
+      "end_time": 318.269
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बच्चे वोट डालते थे।",
+      "start_time": 313.289,
+      "end_time": 314.039
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "धीरे-धीरे, एक (1), एक (1) स्टेप (step) चढ़ो, ना आप। प्राइवेट (private) में करो, फिर आप कोचिंग (coaching) करो, फिर आप, फिर वो देखो कि सरकार कितनी पोस्ट (post) निकाल रही है, अपन किस टाइप (type) के क्राइटेरिया (criteria) में भर सकते हैं।-",
+      "start_time": 316.68,
+      "end_time": 324.86
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "यूँ नहीं है कि जॉब (job) रे लारे जॉब (job) हिस करो, जॉब (job) रे लारे पढ़ाई भी इम्पोर्टेंट (important) है।",
+      "start_time": 323.631,
+      "end_time": 327.209
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "पढ़ाई भी ज़रूरी है।",
+      "start_time": 326.626,
+      "end_time": 327.504
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ और प्राइवेट (private) जॉब (job) में क्या है अगर प्राइवेट (private) जॉब (job) में क्या है की कम ऐज (age) में अगर प्रमोशन (promotion) हो गया तो अच्छा-खासा पैसा कमा सकते हैं, भाई।",
+      "start_time": 327.094,
+      "end_time": 332.299
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बिल्कुल, लोग कई दिक्कत वाली बात तो है ही नी, बिल्कुल समझती। बस उनको यू है कि सरकारी नौकरी, सरकारी, शुरू से घर वालों ने दिमाग में ये डाला।",
+      "start_time": 331.5,
+      "end_time": 342.34
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बिलकुल [Unintelligible] नवरी पीढ़ी ये समझ क्यों नहीं रही है ये बात?",
+      "start_time": 331.639,
+      "end_time": 337.499
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिल्कुल नहीं समझते लोग यार, हाँ....",
+      "start_time": 333.709,
+      "end_time": 335.352
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वही",
+      "start_time": 337.739,
+      "end_time": 338.209
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "जो गाँव के जो बच्चे यहाँ पे सिटी (city) में अगर पढ़ने के लिए और जॉब (job) के हिसाब से आते हैं, तो वो सबसे पहले छोटी-मोटी जॉब (job) ही देखते हैं, वो [Unintelligible]।",
+      "start_time": 342.464,
+      "end_time": 350.43
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ, और सरकार को उन्हें घर अवेलेबल (available) करना चाहिए। फिर बच्चे गाँव से आते हैं पढ़ने के लिए, इतना पैसा भरते हैं। फिर उनके रेंट (rent), रेंट (rent) देखो तो यहाँ उदयपुर (Udaipur) में इतने देखो हैं कि तीन (3), तीन (3), चार (4), चार-हज़ार (4000)।",
+      "start_time": 349.192,
+      "end_time": 359.09
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ..",
+      "start_time": 353.569,
+      "end_time": 353.839
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "फिर फैसिलिटी (facility) अगर मिल जाए, तो [Unintelligible]।",
+      "start_time": 353.709,
+      "end_time": 355.859
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "ऐसी बात नहीं है, उनको पैसे [Unintelligible] मिलते हैं। अगर छोटी-मोटी दुकानों पे, अगर रेस्टोरेंट (restaurant) पे कई काम कर रहे हैं, तो उन छोरों को अगर मिलती है रहने के लिए, खाना-पीना दोनों चीज़ें मिलती हैं।",
+      "start_time": 357.359,
+      "end_time": 366.269
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म....[Vocalization]",
+      "start_time": 362.269,
+      "end_time": 362.429
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 363.809,
+      "end_time": 364.029
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बस....",
+      "start_time": 365.809,
+      "end_time": 366.149
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "फिर, फिर वो इतने स्ट्रगल (struggle) कर रहा है। फिर सरकार सरकारी नौकरियाँ निकालती थी। फिर दो (2), दो (2), तीन (3), तीन-हज़ार (3000) नौकरियाँ निकलती हैं, बच्चे दो (2), दो-लाख (200000) भरते हैं।",
+      "start_time": 365.879,
+      "end_time": 372.605
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Unintelligible]",
+      "start_time": 367.659,
+      "end_time": 368.509
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "ऐसों का सेलेक्शन (selection) हो जाता है, गलती से।",
+      "start_time": 371.659,
+      "end_time": 373.44
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिल्कुल।",
+      "start_time": 373.078,
+      "end_time": 373.609
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "कोई मतलब नहीं है, ना, उस चीज़ का? बच्चे कितने हैं? आप ये भी तो देखो कि गाँव से कितने बच्चे आ रहे हैं?",
+      "start_time": 373.8,
+      "end_time": 377.922
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म....[Vocalization]",
+      "start_time": 377.876,
+      "end_time": 378.279
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "वो मेहनती बच्चे हैं। अपने यहाँ सिटी (city) के बच्चे ऐसे नहीं करते। सिटी (city) के बच्चों को क्या है पा...",
+      "start_time": 378.497,
+      "end_time": 382.73
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "गाँव से कितने बच्चे आरे...[stutters] रे हैं? वो…",
+      "start_time": 378.57,
+      "end_time": 380.879
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "फिर गाँव से बच्चे आते हैं कि यहाँ पे हमें जॉब (job) करनी है, ये करनी है। जॉब (job) भी करते हैं, वो। जॉब (job) के साथ वो उनकी पढ़ाई भी हैंडल (handle) कर रहे हैं। कॉलेज (college) वगैरह भी जाते हैं, और फिर सरकारी नौकरियों के लिए वो अलग से ट्यूशन (tuition) क्लासेस (classes) भी जाते हैं। तो इतना खर्चा मैनेज (manage) करना एक (1) गाँव के बच्चे के लिए बहुत बड़ी बात है।",
+      "start_time": 383.01,
+      "end_time": 396.72
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "गाँव...",
+      "start_time": 383.229,
+      "end_time": 383.628
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "पढ़ाई भी करते हैं।",
+      "start_time": 388.72,
+      "end_time": 389.589
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सरकारी जॉब (job) को अगर लेके तुम अ....[Vocalization] ये सोचोगे कि भाई मेरी जॉब (job) लग जाए, जॉब (job) लग जाए। अ...[Vocalization] अगर नहीं लगी, तो तुम्हारा पर्सनल (personal) खर्चा कैसे निकालोगे? वो तो [Unintelligible] प्राइवेट जॉब लेकर भी करेंगे ।",
+      "start_time": 396.735,
+      "end_time": 405.557
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "[Unintelligible] वो ही तो बात है, ना। सरकार को उनके लिए हेल्प (help), हेल्प (help) करनी चाहिए, ना? बच्चों को कहीं तो यूँ लगना चाहिए हाँ, सरकार थोड़ी हमारी मदद कर रही है, तो हमें कहीं तो वो मिले। फिर उनके पेरेंट्स (parents) दिन-रात खेती-बाड़ी करके वो…",
+      "start_time": 402.247,
+      "end_time": 413.27
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Unintelligible] ना।",
+      "start_time": 403.163,
+      "end_time": 404.408
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म...[Vocalization]",
+      "start_time": 405.951,
+      "end_time": 406.262
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 410.66,
+      "end_time": 410.949
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 413.343,
+      "end_time": 413.896
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "गाँव के बच्चों में क्या है, एक (1) अ...[Vocalization] उत्साह रहता है कि हमको आगे कुछ करना है। सिटी (city) के बच्चों में वो नहीं रहता है। सिटी (city) के बच्चे आते, न।",
+      "start_time": 413.877,
+      "end_time": 420.339
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म...[Vocalization]",
+      "start_time": 417.563,
+      "end_time": 417.892
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "भाई, खुद… भाई खुद का खर्चा निकालने के लिए प्राइवेट (private) जॉब (job) तो करनी पड़ेगी, ना। सीधी बात।",
+      "start_time": 419.568,
+      "end_time": 423.618
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "करनी पड़ेगी, ना? कब तक आप अपने माँ-बाप के टुकड़ों पर पलोगे?",
+      "start_time": 422.31,
+      "end_time": 425.83
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "करते हैं बच्चे, कर ही रहे हैं। कब तक माँ-बाप पर प्रेज़ेंट (present) रहेंगे? कब तक डिपेंड (depend) रहेंगे? माँ-बाप के ऊपर।",
+      "start_time": 423.61,
+      "end_time": 428.372
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "करते हैं। पाँच (5), पाँच-हज़ार (5000) में कर रहे हैं, दस (10), दस-हज़ार (10000) में कर रहे हैं। बच्चे तो खुद का खर्चा निकलने तो…",
+      "start_time": 424.6,
+      "end_time": 429.704
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ, अब उनको भी क्या चाहिए कि हम तो दस-हज़ार (10000) में नौकरी नहीं करेंगे। हमको तो पंद्रह (15), बीस-हज़ार (20000) की नौकरी चाहिए। [Unintelligible]",
+      "start_time": 427.95,
+      "end_time": 435.86
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 432.117,
+      "end_time": 432.468
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "वो पॉसिबल (possible) नहीं है, सीढ़ी एक (1), एक (1) ही चढ़नी पड़ती है, ना। सरकारी नौकरी में डायरेक्ट (direct) जाते ही थोड़ी बीस (20), पच्चीस-हज़ार (25000) कोई सैलरी (salary) मिल जाएगी।",
+      "start_time": 433.878,
+      "end_time": 439.958
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सरकारी",
+      "start_time": 435.238,
+      "end_time": 435.708
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "गांव रा छोरा आते हीन [Unintelligible], सात (7), सात-हज़ार (7000), आठ (8), आठ-हज़ार (8000) में नौकरियाँ कर रिया [Unintelligible]। घर रो रेंट (rent) भी भर रिया है [Unintelligible],",
+      "start_time": 439.058,
+      "end_time": 451.278
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म....[Vocalization]",
+      "start_time": 440.758,
+      "end_time": 440.878
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो फिर, बिल्कुल [Unintelligible] चार (4), चार-हज़ार (4000) में कर रहे हैं। लोग चार (4), चार-हज़ार (4000)। फिर घर का रेंट (rent), फिर उनका खर्चा अलग, पेरेंट्स (parents) को अलग पैसे भेजना। सरकारी नौकरी के लिए तैयारियाँ कर रहे हैं, वो अलग।",
+      "start_time": 440.89,
+      "end_time": 452.642
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सरकारी सर",
+      "start_time": 444.558,
+      "end_time": 445.268
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सरकारी, सरकारी जॉब (job) का सोचेंगे, भई तीस (30) साल तक खुद का खर्चा नहीं निकाल पाएगा, वो।",
+      "start_time": 449.79,
+      "end_time": 455.052
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अबे मैं...[stutters] मरे कई है कि जिस तर अ [Vocalization] पढ़ाई में अतरी आस ही नी, तो आपा कई है कि वणी बिज़नेस (business) लाइन (line) में घुस गया स..[stutters] सत्रह (17), अठारह (18) साल में ही घुस गया।",
+      "start_time": 456.27,
+      "end_time": 467.416
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 463.698,
+      "end_time": 463.918
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बिल्कुल, सब बिज़नेस (business) लाइन (line) और ये तो देखते ही हैं नहीं कि आजकल के यूथ (youth) के बिज़नेस (business) में कितनी चीज़ें हैं।",
+      "start_time": 463.98,
+      "end_time": 469.17
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बिज़नेस (business) में भी तो कमाई है [Unintelligible]। सरकारी नौकरी में ज़्यादा कमाई रहा है, बिज़नेस (business) मैन (man) [Unintelligible] [Laughter] ।",
+      "start_time": 469.19,
+      "end_time": 479.37
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म...[Vocalization]",
+      "start_time": 469.338,
+      "end_time": 469.488
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "सबको यूँ है कि सरकारी नौकरी, सरकारी नौकरी। स्ट्रगल (struggle) तो हर जगह करनी ही है। बिल्कुल बिज़नेस (business) में बहुत पैसा  है।",
+      "start_time": 469.838,
+      "end_time": 478.318
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "स्ट्र... [stutters] स्ट्रगल (struggle) हर जगह है भाई।",
+      "start_time": 471.606,
+      "end_time": 473.816
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "जी...",
+      "start_time": 479.521,
+      "end_time": 479.978
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो बिज़नेस (business) है, बिज़नेस (business) भी कर रहे हैं लोग। आज आप देखोगे तो बड़े-बड़े इंस्टीट्यूशन (institution), जिनकी [Unintelligible]।",
+      "start_time": 480.066,
+      "end_time": 484.838
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बट (but) उसमें घाटा होने की संभावना भी बहुत ज़्यादा है।",
+      "start_time": 484.19,
+      "end_time": 486.19
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "पर वो देखो ना, आप बिज़नेस (business) कितने लोगों को एम्प्लॉयमेंट (employment) देगा। आज एक (1) अपनी कंपनी (company) की बात ले लो। आज अपनी कंपनी (company) कितने लोगों को एम्प्लॉयमेंट (employment) दे रही है। यहाँ से कितने जने अपना खर्चा निकाल रहे हैं। गाँव के बच्चे आ रहे हैं, वो अपना खर्चा निकाल रहे हैं। उनकी एजुकेशन (education) का खर्चा निकाल रहे हैं।",
+      "start_time": 486.063,
+      "end_time": 498.92
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "तो हर एक (1) चीज़ में तो नहीं [Unintelligible]।",
+      "start_time": 487.751,
+      "end_time": 492.194
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ..",
+      "start_time": 496.835,
+      "end_time": 497.101
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ, और बिज़नेस (business) स्टार्टअप (startup) करने वाले भी अपना धंधा बंद करके बैठ गए, वापस।",
+      "start_time": 498.269,
+      "end_time": 501.19
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "चाय, कचोरी, समोसा वाला रेस्टोरेंट (restaurant) वाला अणा में कई घाटो वैई रियो है, कई घाटो नी वैई रियो है। खाली जगह चेंज (change) करवा री है, जगह चई री है बस।",
+      "start_time": 501.14,
+      "end_time": 506.97
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बिल्कुल, क्या घाटा है? ये भी क्या कर रहे हैं [Unintelligible]? जगह चाहिए, करना है।",
+      "start_time": 502.578,
+      "end_time": 507.698
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ, [Unintelligible] मक्खी मार रहे है।",
+      "start_time": 505.358,
+      "end_time": 507.418
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "करने की आस होनी चाहिए, इंसान में लगन होनी चाहिए करने की। फिर सरकारी स्कूल (school) की तरफ़ आते हैं, तो सरकारी स्कूल (school) में क्या चल रहा है? फिर वही बात आ जाती है कि सरकारी स्कूल (school) में चल क्या रहा है? सरकार क्या कर रही है? सरकार क्या करती है? सिर्फ स्कूल (school) बना के दे देती है। टीचर्स (teachers) के अते-पते नहीं हैं। अच्छी एजुकेशन (education), बच्चों को बुक्स (books) प्रोवाइड (provide) कराना, फंड (fund) प्रोवाइड (provide) करना।",
+      "start_time": 507.81,
+      "end_time": 525.376
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अनेै थोड़ो दिमाग चाई रियो है बस।",
+      "start_time": 507.918,
+      "end_time": 509.398
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म...Vocalization]",
+      "start_time": 510.368,
+      "end_time": 510.578
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ बाकि इंसान-इंसान कई भी कर सकेै करवा वालो कई भी कर सकेै।",
+      "start_time": 510.578,
+      "end_time": 514.708
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म...[Vocalization]",
+      "start_time": 514.748,
+      "end_time": 515.078
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "स्कूल (school) भी तो पछै ठंगरा है कि, स्कूल (school) भी तो पछैच टूटा न फूटा न, माथे पंखा पड़ी रिया है न।",
+      "start_time": 522.634,
+      "end_time": 527.868
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 524.238,
+      "end_time": 524.518
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "मैं इक्कीस (21) साल से [Unintelligible]",
+      "start_time": 525.55,
+      "end_time": 528.47
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "स्कूल (school) में अवेलेबिलिटी (availability) ही नहीं है। कभी स्कूल (school) में साँप आ रहे हैं, कभी…",
+      "start_time": 526.75,
+      "end_time": 530.25
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Laughter]",
+      "start_time": 529.853,
+      "end_time": 530.214
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वही। मैं इक्कीस (21) साल का था, तब से प्राइवेट (private) जॉब (job) कर रहा हूँ मैं और खुद का खर्चा निकाल रहा हूँ।",
+      "start_time": 530.268,
+      "end_time": 533.598
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बहुत अच्छी बात है आपकी।",
+      "start_time": 533.638,
+      "end_time": 534.827
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "वो ही तो बात है, अब आप सरकारी नौकरी की तरफ़ भी जा रहे हो, सरकारी नौकरी की इधर भी कर रहे हो।",
+      "start_time": 533.853,
+      "end_time": 538.718
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिल्कुल",
+      "start_time": 535.038,
+      "end_time": 535.418
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब ऐसा अगर हर कोई सोचेगा, तो आगे भी सोच पाएगा।",
+      "start_time": 536.259,
+      "end_time": 540.297
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो ही तो आगे बढ़ेंगे अपन। धीरे-धीरे सरकारी नौकरी डायरेक्ट (direct) नहीं मिलेगी।",
+      "start_time": 539.228,
+      "end_time": 543.018
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ..",
+      "start_time": 540.271,
+      "end_time": 540.635
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "लोग-बाग [Unintelligible] अट्ठाइस (28), अट्ठाइस (28), उनतीस (29), उनतीस (29) साल रा वाग्या है ने, अट्ठे दस (10), दस-हज़ार (10000) में नौकरी कर रिया है। शर्म नी आ री अणा ने यार।",
+      "start_time": 542.2,
+      "end_time": 548.14
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिल्कुल",
+      "start_time": 544.288,
+      "end_time": 544.808
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बिल्कुल",
+      "start_time": 544.828,
+      "end_time": 545.348
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अरे आप बात मानोगे कॉ..[stutters] कॉर्पोरेट (corporate) में लोग, कॉर्पोरेट (corporate) में लोगों को इतना अच्छा अमाउंट (amount) मिलता है कि उन्हें देखने की ज़रूरत नहीं पड़ती।",
+      "start_time": 546.631,
+      "end_time": 553.027
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 548.028,
+      "end_time": 548.248
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कोई धंधा छोटा या बड़ा नहीं होता। धंधा करो बढ़िया। व... [stutters] वही मैं कह रहा हूँ कि भाई बढ़िया, अच्छी जॉब (job) एक बार करो, सो... [stutters] भले ही उसमें कम पैसा हो, कम पैसा हो, कोई बात नहीं। खुद का खर्चा तो निकाल रहे हैं, ना आप?",
+      "start_time": 551.939,
+      "end_time": 563.47
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ, सही बात है।",
+      "start_time": 561.968,
+      "end_time": 564.008
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "निकलता है। करनी चाहिए जॉब (job), करनी चाहिए। जॉब (job) एक (1) ऐसी चीज़ है कि आप इन कॉर्पोरेट (corporate) इंडस्ट्री (industry) में घुसोगे, तो आपको दस (10) चीज़ें पता चलेंगी कि कहाँ क्या होता है। कॉर्पोरेट (corporate) लाइफ (life) कैसे चल रही है।",
+      "start_time": 563.65,
+      "end_time": 573.412
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बिल्कुल",
+      "start_time": 564.208,
+      "end_time": 564.578
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बहुत सही बात बोली है आपने।",
+      "start_time": 572.607,
+      "end_time": 573.93
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "आपकी ये बातों से मैं, आप दोनों की बातों से बहुत ज्यादा सहमत हूँ।",
+      "start_time": 572.935,
+      "end_time": 575.954
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बिल्कुल, वो ही बात है कि आप कॉर्पोरेट (corporate) लाइन (line) में जब तक घुसोगे नहीं, आपको पता नहीं चलेगा कि, कि चीज़ें कैसे चलती हैं। कॉर्पोरेट (corporate) लाइफ (life) में ऐसा नहीं है कि फ्यूचर (future) नहीं है। कॉर्पोरेट (corporate) लाइफ (life) में बहुत फ्यूचर (future) है। आप एच-आर (HR) को देख लो, मैनेजर (manager) को देख लो।",
+      "start_time": 575.89,
+      "end_time": 586.31
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बहुत सही।",
+      "start_time": 576.21,
+      "end_time": 576.725
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "या (ya) एकदम सही बात और...",
+      "start_time": 581.178,
+      "end_time": 582.555
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हर प्रकार की प्राइवेट (private) जॉब (job) करने से अपना नॉलेज (knowledge) भी बढ़ेगा, भई।",
+      "start_time": 584.815,
+      "end_time": 587.406
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बिल्कुल, नॉलेज (knowledge) बढ़ता है, ना। आप ग्रो (grow) करते हो, पर्सनली (personally) भी ग्रो (grow) करते हो, और आपके साथ-साथ आपकी चीज़ें भी ग्रो (grow) करती हैं।",
+      "start_time": 587.31,
+      "end_time": 592.183
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "येस (yes)",
+      "start_time": 587.838,
+      "end_time": 588.088
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ, किसी भी कंपनी (company) में जाएँगे।",
+      "start_time": 591.128,
+      "end_time": 593.006
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "आपकी मैच्योरिटी (maturity) भी आपकी दिखती है कि आप कितने मैच्योर (mature) हो?",
+      "start_time": 591.82,
+      "end_time": 594.54
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बिल्कुल, कि आप कितने मैच्योर (mature) हुए? आपको पता चलता है कि आपकी एबिलिटीज़ (abilities) क्या हैं, डिसएबिलिटीज़ (disabilities) क्या हैं। एडवांटेजेस (advantages) क्या हैं, डिसएडवांटेज (disadvantage)…",
+      "start_time": 593.99,
+      "end_time": 600.38
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "एक्सपीरियंस (experience) लेटर (letter) [Unintelligible]।",
+      "start_time": 594.328,
+      "end_time": 595.494
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "या (ya)",
+      "start_time": 599.288,
+      "end_time": 599.488
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "येस (yes) येस (yes)",
+      "start_time": 599.428,
+      "end_time": 600.018
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हर...",
+      "start_time": 600.128,
+      "end_time": 600.388
+    }
+  ],
+  "source": "sarvamai/indic-diarbench Hindi test split",
+  "license": "CC BY 4.0"
+}

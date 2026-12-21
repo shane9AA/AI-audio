@@ -1,0 +1,948 @@
+{
+  "sample_id": "hindi_081",
+  "recording_id": "hindi_nf_010",
+  "language": "Hindi",
+  "dataset_type": "Near field",
+  "num_speakers": 2,
+  "duration_seconds": 600.42,
+  "annotated_transcript": [
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "क्या हैं?",
+      "start_time": 0.0,
+      "end_time": 0.426
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "क्या ही कर सकते हैं बताओ?",
+      "start_time": 1.975,
+      "end_time": 3.374
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कब एग्ज़ाम (exam) है?",
+      "start_time": 2.208,
+      "end_time": 2.882
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "इतना ज़्यादा सरकार को कुछ समझ में नहीं आ रहा है। भोट (vote) माँगने के लिए [Unintelligible] चले आते हैं सब।",
+      "start_time": 5.071,
+      "end_time": 10.678
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अरे… क्या करेंगे [Unintelligible] हम लोग?",
+      "start_time": 5.416,
+      "end_time": 6.794
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बताओ?",
+      "start_time": 7.192,
+      "end_time": 7.634
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "यह समझ नहीं आ रहा।",
+      "start_time": 9.28,
+      "end_time": 10.114
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अभी हाल में इलेक्शन (election) हुआ। वोट (vote) मांगने के लिए हर एक (1) घर में, जिसका घर नहीं जाना चाहिए वहाँ भी लोग जाते थे लोग, भैया लोग।",
+      "start_time": 11.567,
+      "end_time": 17.924
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाथ जोड़कर मांगते थे। बस चाची हमरा के जितावा [Unintelligible] ।",
+      "start_time": 18.351,
+      "end_time": 21.473
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "दुनिया भर का वादा कर दे रहे हैं लोग एक (1) दुसरे को भाई। ये करेंगे वो करेंगे कहाँ कोई हो रहा है।",
+      "start_time": 19.854,
+      "end_time": 26.516
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अ... [Vocalization] जइसे जीत गइल लोग, सब केहू अपना-अपना चुनने लगी।",
+      "start_time": 23.201,
+      "end_time": 26.003
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब समझ लो कि अब...अब मेरा खेती-गिरस्ती से ही बिजनेस (business) धंधा चलता था। पेट-पानी कैसे भी करके, और समझ लो की इतना महंगाई हो गई है कि अब खेती में भी कुछ नहीं बच रहा है। खाद और ये सब का इतना लग जा रहा है।",
+      "start_time": 27.738,
+      "end_time": 41.038
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बताओ न भाई?",
+      "start_time": 28.545,
+      "end_time": 29.031
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "उ तुम्हारा अपना [Unintelligible]।",
+      "start_time": 35.361,
+      "end_time": 36.411
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अब हमनी के बनी ता।",
+      "start_time": 38.265,
+      "end_time": 39.571
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हमनी के बानी स गरीब आदमी।",
+      "start_time": 40.561,
+      "end_time": 42.443
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अब हमनी के दू (2) रुपिया खाने स दू (2) रुपिया के चल, तीन (3) रुपिया के तो महंगाईये बढ़ गइल, बतावा भाई का खाईं सो, का बचाईं सो?",
+      "start_time": 42.761,
+      "end_time": 49.501
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ।...",
+      "start_time": 44.027,
+      "end_time": 44.323
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Unintelligible]",
+      "start_time": 46.296,
+      "end_time": 46.712
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "इतना महं...इतना महंगाई बढ़ गया है की स्कूल (school) का खर्चा, फीस (fees) बाल बच्चा दुनिया भर का पूछो मत एकदम हालत ख़राब हो गया है।",
+      "start_time": 48.783,
+      "end_time": 56.774
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कुछ नइखे रह गईल।",
+      "start_time": 55.56,
+      "end_time": 56.776
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "गरीब लोग मर जा तड़ा। अमीर लोग और अमीर होतक...[stutters] होकत चल जा तड़ा। [Unintelligible]",
+      "start_time": 57.582,
+      "end_time": 64.434
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अमीर हम हम।",
+      "start_time": 62.502,
+      "end_time": 64.414
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "आजकल देख रहे हो ये सब जितना नेता का लड़का लोग है, सब पढ़ लिख रहा है सब भ्रष्टाचारी करके राजनीति करके सब आगे है। और गरीब का बच्चा कुचा है ये सब कैसे।",
+      "start_time": 65.407,
+      "end_time": 75.973
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 67.622,
+      "end_time": 68.086
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पढ़ लिख रहा।",
+      "start_time": 70.846,
+      "end_time": 71.638
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ बाकी सब गरीब घर का लड़का...",
+      "start_time": 74.12,
+      "end_time": 75.955
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सरकारी स्कूल (school) में पढ़ रहा है गरीब का बच्चा।",
+      "start_time": 77.661,
+      "end_time": 80.398
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "गरीब का लड़का पढ़ लिख कर भी कोई फायदा नहीं हैं।",
+      "start_time": 77.802,
+      "end_time": 80.857
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "वही कह रहे हैं। गरीब का बच्चा सरकारी स्कूल (school) में पढ़ रहा है। जितना नेता म... [Vocalization] नेता लोग है, जितना राजनीति लोग है वो सब देख रहा है। विदेश में पढ़ रहा है किसी का बच्चा कहाँ पढ़ रहा है। हम लोग इस गरीबी में मर रहे है इस भ्रष्टाचार की दुनिया में।",
+      "start_time": 82.378,
+      "end_time": 96.439
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 82.663,
+      "end_time": 83.07
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ.....",
+      "start_time": 89.207,
+      "end_time": 89.578
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ..",
+      "start_time": 94.507,
+      "end_time": 94.831
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ.. हम लोग अपना एक (1) वोट (vote) देकर सरकार को जिताते है, कि सरकार हम लोग का मदद करेगा लेकिन सरकार जइसे ही बन जाता है, सरकार अपना मदद करने लगता है। फिन हम लोग का मुड़ कर भी नहीं पूछता है की हाँ चाची चाहे...",
+      "start_time": 96.498,
+      "end_time": 111.335
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[clears throat]",
+      "start_time": 97.139,
+      "end_time": 97.301
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अभी बताओ?",
+      "start_time": 109.856,
+      "end_time": 110.676
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "भैया क्या केह कैसे है? आपका क्या चाहिए क्या जरूरत है?",
+      "start_time": 112.027,
+      "end_time": 115.182
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अभी..अभी..अभी..",
+      "start_time": 114.223,
+      "end_time": 115.401
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "ये देखो कौन कौन योजना ला रहा है की सबको देंगे म.. [Vocalization] पड़.. [stutters] पढ़ने का तो बूढ़ा पेंशन (pension) तो पता नहीं क्या क्या। कॉम्पिटिशन (competition) में महंगाई बढ़ रहा है और ये सब पे कोई ध्यान नहीं दे रहा है।",
+      "start_time": 116.693,
+      "end_time": 128.941
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कॉम्पिटिशन (competition) हाँ.. कॉम्पिटिशन (competition) बस वोट (vote) जीतने के लिए हाँ।",
+      "start_time": 125.447,
+      "end_time": 129.6
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "नाम पे सरकार है। भ्रष्टाचारी इतना बढ़ गया है की आम आदमी परेशान है भाई।",
+      "start_time": 130.428,
+      "end_time": 135.806
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "लेकिन कुछ नहीं है....लेकिन कुछ नहीं है.. हाँ...।",
+      "start_time": 131.378,
+      "end_time": 137.159
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "भाई हम बात समझ रहे हैं बाकी हम क्या करे?",
+      "start_time": 137.93,
+      "end_time": 140.538
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "किसानी किस।",
+      "start_time": 138.703,
+      "end_time": 139.884
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "किसान लोग इस बीच में मर रहा है। क्या ही कर सकते है हम लोग बताओ? पानी का सुविधा नहीं है। सरकार के तरफ से बताओ पानी का सुविधा नहीं है।",
+      "start_time": 140.975,
+      "end_time": 149.974
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "किसान लोग पलट। गरीब लोगा मर रहा है।",
+      "start_time": 144.677,
+      "end_time": 147.651
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "खेत वेत पटाना होता है। कितना दुख दिक्कत होता है। सब लोग मोटर (motor) लगा के पटा रहा है बताओ।",
+      "start_time": 150.277,
+      "end_time": 155.591
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पानी का [Unintelligible] हाँ...।",
+      "start_time": 150.294,
+      "end_time": 151.582
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "ऐसा होता है, सरकार को ध्यान में।",
+      "start_time": 156.117,
+      "end_time": 158.134
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "जिसके प.. [stutters] पैसा है वो तो पटा ले रहा है, जिस जो जिसके पास पैसा नहीं है वो क्या करेगा? वो तो उसका खेत ऐसी ही रहा जाएगा।",
+      "start_time": 158.122,
+      "end_time": 165.102
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "भाई नेता नेता लोग ध्यान ही नहीं दे रहा है ये सब चीज पे। रोड (road) सब तरफ़ खराब हुआ पड़ा है। कहीं कहीं बनाया है कहीं कहीं नहीं बनाया है सब।",
+      "start_time": 164.496,
+      "end_time": 173.64
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 165.46,
+      "end_time": 165.886
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]  ये लोग ब्याज़ लेगा।",
+      "start_time": 170.406,
+      "end_time": 173.614
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ब... [Vocalization] जब",
+      "start_time": 175.389,
+      "end_time": 176.047
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "मेन (main) रोड (road) जो है सो वो बना दिया है और बाकी जो गाँव का वो सब रोड (road) है वो सब बताओ बनइबे नहीं किया है। का कहा जाए?",
+      "start_time": 175.938,
+      "end_time": 183.294
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वो सब तो रोड (road) ऐसे ही हैं। हम खुद गाँव के आदमी है तो क्या करे हम लोग बताइए।",
+      "start_time": 181.618,
+      "end_time": 186.32
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "धान बीज लागा सब खतम हो गया। पानी बिना गेहूँ सुख के सब खतम हो गया।",
+      "start_time": 187.758,
+      "end_time": 193.898
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 187.948,
+      "end_time": 188.723
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पानी बिना हाँ...",
+      "start_time": 191.819,
+      "end_time": 192.743
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सुख के सब खतम हो गया। हाँ... बात सही बा भाई इ सब।",
+      "start_time": 193.597,
+      "end_time": 196.906
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "महंगा इतना हो गया है सब कुछ भाई। बच्चा सब का स्कूल (school) का फीस (fees), कुर्ता पजामा जो भी है सब खरीद कपड़ा लत्ता कुछ नहीं खरीद सक रहे है, इतना महंगाई हो गया है। और [Unintelligible] दुकानदार भी बोल रहा है की सरकार भी ऊपर से ये सब समान महंगा कर दिया है, बताओ क्या क्या हम लोग मैनेज (manage) करे भाई?",
+      "start_time": 197.735,
+      "end_time": 216.08
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "महंगाई होख गइल बा की का कहीं [Unintelligible] ?",
+      "start_time": 208.119,
+      "end_time": 210.675
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ..साले जवना दुकान से [Unintelligible] उधारी ले आवत रहना सो उहो नईखन देत। उ कहत है पहले पइसा द, ओकरा बाद देहन सब, का कइल जाओ?",
+      "start_time": 216.745,
+      "end_time": 225.431
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सब लोग इसी में।",
+      "start_time": 218.063,
+      "end_time": 219.281
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "उहे.. उहे कहत हई भाई हम..उहे कहत हई हम। इतना बड़ा भ्रष्टाचारी चल रहल बा ओपर कोई के सरकार के ध्यान नाही है, और जो है सो..",
+      "start_time": 223.909,
+      "end_time": 233.386
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सरकार के ध्यान नइखे ना आवत।",
+      "start_time": 232.577,
+      "end_time": 234.017
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "जब वोट (vote) पड़े रहे तो सब कोई के ध्यान आवत रहे कि चला भाई वोट (vote) मांगे के बा।",
+      "start_time": 234.654,
+      "end_time": 239.739
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सब किसान का फसल बर्बाद हो जा रहा है। किसान हाय हाय करते रह जा रहा है। इन सब चीज पे कोई ध्यान नहीं है। किसी भी पार्टी (party) का ध्यान नहीं है। जो जीता है वो भी और जो हारा है वो तो झूठिया अनाउंसमेंट (announcement) कर रहा है की ये दे देंगे वो दे देंगे ये योजना करेंगे वो योजना करेंगे।",
+      "start_time": 238.465,
+      "end_time": 254.516
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं है [Unintelligible]",
+      "start_time": 246.112,
+      "end_time": 246.633
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ वो दे देंगे हाँ ..",
+      "start_time": 251.986,
+      "end_time": 253.84
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "लेकिन कोई करने वाला नहीं है। बताओ भाई?",
+      "start_time": 255.5,
+      "end_time": 257.873
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "लेकिन जो जीत गया",
+      "start_time": 255.87,
+      "end_time": 256.912
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कोई करने वाला नहीं है। जो जीत गया वो भी नहीं। जो हार गया वो भी नहीं। क्या करे हम लोग गरीब आदमी है।",
+      "start_time": 257.33,
+      "end_time": 264.85
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ....",
+      "start_time": 263.552,
+      "end_time": 264.165
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "झूठ मुठ का वादा कर रहा है भाई।",
+      "start_time": 264.98,
+      "end_time": 267.452
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible] क्या करे?",
+      "start_time": 265.835,
+      "end_time": 266.834
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब कल्हे मार्केट (market) में सब समान का रेट (rate) बढ़ गया है। और जो सब..",
+      "start_time": 268.682,
+      "end_time": 273.45
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सब समान का रेट (rate) बढ़ गया है।",
+      "start_time": 272.868,
+      "end_time": 274.686
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "यहाँ तक अभी तक हरा सब्ज़ी भी इतना महंगा हो गया है की लोगों को खरीदने में दो (2) बार सोचना पड़ता है की हम लोग ले के नहीं ले?",
+      "start_time": 275.874,
+      "end_time": 284.168
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ...",
+      "start_time": 276.07,
+      "end_time": 276.516
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ...",
+      "start_time": 281.624,
+      "end_time": 281.994
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "लाख जनता भ्रष्टाचार पे आवाज उठा रहा है, लेकिन कोई तो कोई सुनवाई नहीं है। इसमें गलती सारा नेता लोग का भी है कोई कोई पार्टी (party) काम किया है बी-जे-पी (BJP) का पार्टी (party) कुछ, काम किया है कुछ, लेकिन हर जगह नहीं है ऐसा कुछ। अब क्या ही बता सकते हैं बताओ?",
+      "start_time": 283.536,
+      "end_time": 299.926
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "लेकिन..",
+      "start_time": 300.78,
+      "end_time": 301.62
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ऐसा नहीं सरकार को भी आवाज उठाना चाहिए की हाँ, जब गरीब लोग इतना किया है हम लोग के लिए हम ही लोगों के लिए जिताया है। तो कहना चाहिए, करना चाहिए हम लोगों के लिए बाकी सरकार हम लोगों का आवाज़ नहीं सुनेगा ना। क्योंकि हम लोग का आवाज जाते जाते वहाँ तक दब जाएगा।",
+      "start_time": 302.156,
+      "end_time": 317.93
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सही बात [Unintelligible] ।",
+      "start_time": 321.52,
+      "end_time": 322.35
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "वही मैं कह रहा हूँ की मतलब इतना सारा नेता लोग जो है, इस सब पे आवाज हम लोग उठाएँगे। सबको मम.. [Vocalization] जो है सो किसान के बारे में भी समझना चाहिए की कैसे वो लोग यही हम लोग के अनाज से पूरा दुनिया देश चल रहा है । सबका पेट पल रहा है।",
+      "start_time": 322.858,
+      "end_time": 340.13
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म... [Vocalization]",
+      "start_time": 326.35,
+      "end_time": 326.718
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...हाँ।",
+      "start_time": 330.607,
+      "end_time": 331.16
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ",
+      "start_time": 335.889,
+      "end_time": 336.099
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "एक (1) आहार से [Unintelligible] पूरा दुनिया चालत हउवे।",
+      "start_time": 338.36,
+      "end_time": 340.56
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "जितना अमीर आदमी बाड़े उ सब इहे अनाज खा के आज उ लोग ड्यूटी (duty) करा ता कुछो करा ता नेता चाहे विधायक होका चाहे कौनो होकस।",
+      "start_time": 341.346,
+      "end_time": 350.08
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "एगो गरीब मजदूर चलावतताड़े तब उ चालत हस।",
+      "start_time": 350.73,
+      "end_time": 354.697
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "यही चल रहा है भाई लेकिन [Unintelligible] किसान का [Unintelligible]",
+      "start_time": 350.799,
+      "end_time": 354.608
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अब उहे आदमी न रही जब ख.. [stutters] हमनी के किसान बानी सब हमनी के खेती न करी त हमनी प खाई का।",
+      "start_time": 355.292,
+      "end_time": 361.98
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "गरीब के बारे में कहाँ भाई कोई सोच रहा है , एह बारे में कोई सोचा ता?",
+      "start_time": 360.904,
+      "end_time": 365.203
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हमनी के बतावा हमनी के खेतिया जब न करिहन सन उ लोग खाई लोग का।",
+      "start_time": 364.62,
+      "end_time": 368.83
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "मार्केट (market) में, मार्केट (market) में निकलला के बाद न पता चला ता भाई की का बड़ुए सब अ.. [Vocalization] खाली रेट (rate) ग्रेट (great) घटत नइखे पेट्रोल के दाम उहे हो गइल बा अ.. [Vocalization] खाद के दाम उहे हो गइल बा।  सब कुछ के दाम ता बढ़ गइल बड़ुए रेट (rate)।",
+      "start_time": 368.98,
+      "end_time": 383.55
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 373.366,
+      "end_time": 373.721
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 378.851,
+      "end_time": 379.261
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 382.331,
+      "end_time": 382.664
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पहिले बारिशो हो जात रहला तानी खेत पाट जात रहला बाकी अभी के डेट (date) में तो बारिशो नइखे होखत। मशीने (machine) से खेत पटावे के पड़त ह।",
+      "start_time": 384.634,
+      "end_time": 391.996
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "[Unintelligible]",
+      "start_time": 391.262,
+      "end_time": 392.037
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अ.. सर.. [stutters] सरकार इसमें ध्याने नइखे देत न सिंचाई विभाग कुछ खुलते नइखे। खाली बस वादा झूठिया वोट (vote) के टाइम (time) बस बड़ बोल रहत।",
+      "start_time": 392.456,
+      "end_time": 401.0
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कहाँ से होई?",
+      "start_time": 393.372,
+      "end_time": 394.126
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बस वादा कर लेत हीं वोट (vote) के टाइम (time) और बस हो गइल जीत गइल वोट (vote) अपना घर हूँ चल गइल और गरीब लोग मारा लोग।",
+      "start_time": 399.266,
+      "end_time": 405.63
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "एगो तो कल केतना मिलल, सरकार केतना घर उजाड़ देलाह कबकी। अबकी इलेक्शन (election) होने के बाद। ए पर ता का कहल जाओ, केकरा के का कहल जओ।",
+      "start_time": 407.368,
+      "end_time": 417.301
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "इतना है न।",
+      "start_time": 407.412,
+      "end_time": 408.072
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "हाँ...",
+      "start_time": 413.842,
+      "end_time": 414.183
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब.. अब.. अब.. अब.. अब.. अब.. [stutters] मान लो.. मान लो की पानी ल.. [stutters] लगेगा तभी न भाई गेहूँ एहुँ थोड़ा लह लहाएगा हरा भरा एकदम। अब पानी के चलते अब सिंचाई वाला को सोचना चाहिए कम से कम इतना सरकार को की गेहूँ का टाइम (time) हो गया पानी देना चाहिए था।",
+      "start_time": 417.342,
+      "end_time": 434.418
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 424.437,
+      "end_time": 424.943
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अरे.. उ कहत रहल ह की...",
+      "start_time": 425.869,
+      "end_time": 427.311
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ....",
+      "start_time": 429.749,
+      "end_time": 430.007
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "न न उ सोचेगा?",
+      "start_time": 431.653,
+      "end_time": 432.985
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "लेकिन पानी दे नहीं रहा है।",
+      "start_time": 434.855,
+      "end_time": 436.929
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ हाँ..",
+      "start_time": 434.863,
+      "end_time": 435.263
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 436.301,
+      "end_time": 436.679
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बाकि पानी न दे नु , पानियो खातिर पइसा माँगा ताड़े।",
+      "start_time": 437.163,
+      "end_time": 440.003
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "और जो और जो गरीब आदमी है , वो वो गरीब आदमी है उसका गेंहूँ मर जा रहा है। ऐसे ही बताओ पानी बिना।",
+      "start_time": 438.906,
+      "end_time": 445.37
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "मर जा रहा है ता।",
+      "start_time": 444.843,
+      "end_time": 445.813
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कहाँ से देगा? कहाँ से उ सब दिहन सन पइसा माँगा ताड़न सन। अब पानियो खातिर पइसा माँगा ता इहाँ जल फ्री (free) बावे जल देव।",
+      "start_time": 446.31,
+      "end_time": 455.36
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "वही वही तो महंगाई इतना बढ़ गया है भाई, की अब गरीब आदमी मर जा रहा है। सरकार से एकदम अपील (appeal) है।",
+      "start_time": 455.88,
+      "end_time": 464.596
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "लेकिन पनियो खातिर पइसा माँगा ता।",
+      "start_time": 456.564,
+      "end_time": 458.498
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 461.95,
+      "end_time": 462.272
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सही नहीं कर रहा है। भ्रष्टाचारी एकदम च..अर..म..चरम सीमा पे है एकदम कहो मत।",
+      "start_time": 465.992,
+      "end_time": 472.12
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म...हम्म.. [Vocalization]",
+      "start_time": 468.534,
+      "end_time": 469.154
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "चरम सीमा..उ ता एकदम [Unintelligible] जब गरीब किसान मर जइहन स।",
+      "start_time": 471.411,
+      "end_time": 477.716
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "नहीं न... इतना।",
+      "start_time": 476.47,
+      "end_time": 478.456
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सब एकदम आम आदमी परेशान बाड़न ए..[stutters] एक (1) दुःख से ए भ्रष्टाचारी से महंगाई से महंगाई के कोई सीमा नइखे कोई चीज।",
+      "start_time": 480.28,
+      "end_time": 491.3
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ...",
+      "start_time": 480.284,
+      "end_time": 480.694
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ..",
+      "start_time": 483.644,
+      "end_time": 483.935
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "महंगाई इंसाने मार देगी बा",
+      "start_time": 485.065,
+      "end_time": 487.261
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "आमिर आदमी खाय यहाँ तक सरकारों जोन खात है, रोटी खात है ,भात खाता है, चावल खाता है गजबे इंसान कइले बाड़े",
+      "start_time": 488.0,
+      "end_time": 496.5
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "सरकार ऐसा कर रहा है, सरकार... सरकार ऐसा कर रहा है की समझ लो की सरकार का ये हो गया है सिस्टम (system) की मतलब गरीब मरे मरे कोई फ़र्क नहीं पड़ता। कोई चीज का दाम देख रहे हो एक (1) बढ़ जा रहा है, उ घटने का नाम नहीं ले रहा है, उ बढ़ते हे चले जा रहा हैं।",
+      "start_time": 493.62,
+      "end_time": 511.328
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ।",
+      "start_time": 502.015,
+      "end_time": 502.294
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं पड़ता है।",
+      "start_time": 503.935,
+      "end_time": 504.675
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ।",
+      "start_time": 505.855,
+      "end_time": 506.135
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "लेकिन घट नहीं रहा है। नहीं ले रहा है, बढ़ते चल जा रहा है।",
+      "start_time": 507.385,
+      "end_time": 510.928
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ..",
+      "start_time": 512.235,
+      "end_time": 512.765
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "बढ़ते ही चल जा रहा है। पहले पेट्रोल (petrol) का दाम कहाँ था अस्सी (80) नब्बे (90) रूपया आज कहाँ एक सौ आठ (108) नौ (9) रूपया पेट्रोल (petrol) का दाम हो गया है।",
+      "start_time": 512.874,
+      "end_time": 520.53
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अभी गरीब इंसान से",
+      "start_time": 515.865,
+      "end_time": 517.818
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ-हाँ....",
+      "start_time": 519.496,
+      "end_time": 520.098
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "गरीब इंसान से, क..इ.. [stutters] चाउर गेहूं कम दाम में खरीद के दस (10) रुपया क्विंटल (quintal)। और जाके मार्केट (market) में दे ताड़न सन (100) रुपया क्विंटल (quintal)।",
+      "start_time": 521.237,
+      "end_time": 529.51
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "दे दे.. [stutters] देख रहे हो भाई राशन जो मिलता है गरीब गरीब के जे जो राशन मिल रहा है, उस राशन में से भी कटौती कर रहा है सरकार। एक (1) किलो दो (2) किलो एक (1) आदमी पे ऐसे करके दे रहा है। बताओ गरीब आदमी तो खाये बिना मर ही जाएगा। उस राशन से उस गरीब का घर चलेगा?",
+      "start_time": 529.618,
+      "end_time": 548.56
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नब्बे (90) गुना पइसा कमाता है लोग।",
+      "start_time": 530.724,
+      "end_time": 532.446
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ-हाँ।",
+      "start_time": 536.306,
+      "end_time": 536.646
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कटौती कर रहल हाँ...।",
+      "start_time": 538.851,
+      "end_time": 540.366
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पाँच (5) आदमी [Unintelligible] ता पाँच (5) किलो , पाँच (5) किलो चावल मिलत आवे त बतावा पाँच (5) किलो चावल एक (1) महीना चली?",
+      "start_time": 546.3,
+      "end_time": 553.178
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अन्नोउंस (announce).. [stutters] अनोउसमेंट (announcement) है की।",
+      "start_time": 554.283,
+      "end_time": 556.863
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "फिर तो गरीब आदमी मरबे पड़ी।",
+      "start_time": 554.556,
+      "end_time": 556.136
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अब इतना राशन मिलेगा फिर उतना लेकिन कहाँ मिल रहा है? सब जगह भ्रष्टाचारी है नेता लोग एक (1) दूसरे से सेटिंग (setting) है , कनेक्शन (connection) है।",
+      "start_time": 557.8,
+      "end_time": 565.88
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 558.25,
+      "end_time": 559.03
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सब जगह भाई।  कही नइखे।",
+      "start_time": 563.127,
+      "end_time": 565.596
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "पूरा अपन देश में भरा.. [stutters] भ्रष्टाचार [Unintelligible] का कहल जाओ?",
+      "start_time": 566.05,
+      "end_time": 570.3
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "उहे बात हम भी कह रहे हैं भाई की ये लोग कुछ समझ नहीं रहा है। बताओ कितना भ्रष्टाचारी बढ़ा दिया है।",
+      "start_time": 570.83,
+      "end_time": 578.513
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सरकार के इ सब सरकार के सुने के चाही की हाँ.. जोवन जनता हमरा खातिर वोट (vote) देकर जीतैलेह हमरा के चुनला। ओकरा के जीताओ ओ.. [stutters] ओकर कोशिश [Unintelligible], लेकिन इ सब [Unintelligible] सरकार बस अपन पेट और पैंट (pant) भरा तानी।",
+      "start_time": 576.95,
+      "end_time": 596.208
+    },
+    {
+      "speaker_id": "Speaker 0",
+      "transcript": "अभी कलहे हम देखे भाई की हाय हाय न्यूज (news) में न्यूज (news) में देख रहा हो कितना किसान लोग रो रहा है सब मीडिया (media) वाला बीच में एकदम क्राई (cry) व्राई कर रहा।",
+      "start_time": 590.27,
+      "end_time": 600.44
+    }
+  ],
+  "source": "sarvamai/indic-diarbench Hindi test split",
+  "license": "CC BY 4.0"
+}

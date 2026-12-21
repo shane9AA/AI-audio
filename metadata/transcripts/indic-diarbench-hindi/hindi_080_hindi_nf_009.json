@@ -1,0 +1,810 @@
+{
+  "sample_id": "hindi_080",
+  "recording_id": "hindi_nf_009",
+  "language": "Hindi",
+  "dataset_type": "Near field",
+  "num_speakers": 3,
+  "duration_seconds": 600.22,
+  "annotated_transcript": [
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "और बताओ भाई लोग क्या हाल चाल हैं? कहा हो आजकल तुम लोग?",
+      "start_time": 0.504,
+      "end_time": 3.807
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "बढ़िया बढ़िया। मैं तो अपने होम (home) टाउन (town) में हूँ।",
+      "start_time": 4.873,
+      "end_time": 7.637
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "यार मैं तो बैंगलोर (Bangalore) में हूँ यार। बहुत ठंड है इधर।",
+      "start_time": 8.74,
+      "end_time": 11.505
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बैंगलोर (Bangalore) वालों का हाल मत पूछो भाई। मनाली-वनाली जाने की जरूरत ही नहीं है। पूरा पैसा बच रहा है करके पूरा यहाँ पे यहीं पे मजा मिलेगा करके दो। (2) तीन(3) दिन हो गए करके धूप के तो दर्शन ही नहीं हुए हैं। मतलब ऐसा हाल हो रखा हैं करके भाई पूछो मत। बहुत ज़्यादा ठंड है यहाँ पे इस समय।",
+      "start_time": 12.42,
+      "end_time": 29.046
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Laughter]",
+      "start_time": 20.399,
+      "end_time": 20.987
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बहुत।",
+      "start_time": 30.34,
+      "end_time": 30.675
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "पहले बैंगलोर (Bangalore) का टेम्परेचर (temperature) एकदम अ… [Vocalization] थोड़ा स्टेबल (stable) रहता था। ना ऐसा बहुत ज़्यादा ठंडी, गर्मी बट (but) अ… [Vocalization] कुछ समय से देख रहा हूँ मैं कि थोड़ा गर्मी भी ज्यादा होती है और ठंडी के समय अ… [Vocalization] ठंड भी ज्यादा होती हैं।",
+      "start_time": 30.429,
+      "end_time": 46.291
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "अभी एक्चुअली (actually) पिछले हफ्ते से, वेदर (weather) अलर्ट (alert) है। थोड़ा तो रेनी (rainy) वेदर (Weather) रहेगा पूरा आई (I) गेस (guess), कर्नाटका (Karnataka), आंध्र प्रदेश (Andhra Pradesh)। तो इस वजह से शायद ठंड ज़्यादा है।",
+      "start_time": 47.335,
+      "end_time": 56.663
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं यार मतलब कि हम [Unintelligible]।",
+      "start_time": 47.968,
+      "end_time": 49.086
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म",
+      "start_time": 51.779,
+      "end_time": 52.031
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म... [Vocalization] क्योंकि मेरे भी कुछ जान-पहचान वाले तमिलनाडु (Tamil Nadu) से हैं। तो वहाँ पे पूरा रेड (red) अलर्ट (alert) हो रखा है करके और उनके आफ़िसेस (offices) में भी छुट्टी वगैरह दे दी है अभी।",
+      "start_time": 58.11,
+      "end_time": 65.261
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "राइट (right)।",
+      "start_time": 65.785,
+      "end_time": 66.131
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ऐसा है।",
+      "start_time": 66.126,
+      "end_time": 66.582
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "अ...[Vocalization] फ्लड (flood) सिनारियो (scenario) भी था तमिलनाडु (Tamil Nadu) में तो।",
+      "start_time": 67.229,
+      "end_time": 69.359
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वैसे भी...",
+      "start_time": 67.94,
+      "end_time": 68.299
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म... [Vocalization] वही वही। मैं तो अभी पिछले कुछ अ...[Vocalization] दो (2) वीक (week) पहले की बात है, मैं जापान (Japan) गया हुआ था करके। वहाँ पे ऐसा ठंडा मौसम था मुझे लगा कि वापस जब जाऊँगा करके बैंगलोर (Bangalore) कम से कम थोड़ा सा रिलैक्स (relax) मिलेगा। लेकिन भाई यहाँ तो उससे भी डबल (double) हो रखा हैं।",
+      "start_time": 70.332,
+      "end_time": 82.376
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "जापान (Japan) से ठंडा है यहाँ पे?",
+      "start_time": 83.404,
+      "end_time": 84.43
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ए जब मैं गया था, मतलब कि ये बात है करके दो (2) हफ्ते पहले की। अच्छी-खासी ठंड हो रखी थी। मतलब कि बाहर तो निकल ही नहीं सकते थे तुम बिना स्वेटर (sweater) के या फिर अ... [Vocalization] मफ़लर (Muffler) वगैरह पहन के।",
+      "start_time": 85.892,
+      "end_time": 95.443
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "अरे नाइस (nice)!",
+      "start_time": 96.254,
+      "end_time": 96.923
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तो पूरा प्रॉपर (proper) वहाँ जाना पड़ता था। और ऊपर से पाँच (5) बजे पूरा अंधेरा खत्म मतलब दिन। पाँच (5), छह (6), छह (6), सात (7) बजे के बाद में कोई बाहर दिखेगा ही नहीं। ऐसा सीन (scene) हो जाता था वहाँ।",
+      "start_time": 96.869,
+      "end_time": 105.3
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "हाँ…मैं कुछ टाइम (time) कनाडा (Canada) रहा था। वहाँ पे ऐसे ही होता है। [Unintelligible] आठ (8) बजे दिन होता है और शाम को साढ़े चार (4:30) बजे अंधेरा हो जाता है।",
+      "start_time": 105.307,
+      "end_time": 112.981
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वही सीन (scene) है यार। कम से कम यहाँ पे अभी तक ठीक था करके बट( but) ठीक है कोई ना अ... [Vocalization] अभी आई (I) थिंक (think) एक (1) दो (2) महीने में चेंज (change) हो जाएगा करके क्योंकि सेम (same) नहीं रहने वाला है। लास्ट (last) ईयर (year) भी ऐसा कुछ था नहीं।",
+      "start_time": 114.979,
+      "end_time": 123.209
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "अच्छा! फिर गर्मी आ जाएँगी यहाँ पे?",
+      "start_time": 123.961,
+      "end_time": 126.483
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible] वही",
+      "start_time": 125.519,
+      "end_time": 125.949
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ-हाँ नॉर्मल (normal) रहता है करके वही अ… [Vocalization] ऐसा होने लगता है कि पसीना तक भी निकलेगा करके पहले तो के कम्पैरिसन (comparison) अगर देखोगे तो बहुत ही ज्यादा डिफरेन्स (difference) है अभी तो वैदर (weather) में।",
+      "start_time": 127.994,
+      "end_time": 135.738
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "अरे नाइस (nice)! वैसे ठंडा वेदर(weather)।",
+      "start_time": 136.359,
+      "end_time": 138.088
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बट (but) ठीक है यही यही आई (I) थिंक (think) अ.. [stutters] अच्छा मौसम है करके। बाहर-वाहर घूमने भी किसी को अगर जाना है तो जा सकता है करकेअ आराम से प्लैन (plan) व्लान करके कोई बढ़िया लॉन्ग (long) वीकेंड (weekend) मिल रहा हो अगर किसी को। क्योंकि मैं तो सोच रहा था कि दिसंबर (December) का महीना है और इस समय सबसे अच्छा रहेगा करके तो गोवा (Goa) जाने का प्लैन (plan) कर रहा था।",
+      "start_time": 137.87,
+      "end_time": 153.927
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "हम्म... [Vocalization]",
+      "start_time": 143.115,
+      "end_time": 143.419
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Laughter] यार अपने ऑफिस (office) वाले तो काम कराते हैं बाहर वाले भी करा रहे हैं अब तो।",
+      "start_time": 154.024,
+      "end_time": 157.996
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "[sneeze]",
+      "start_time": 155.346,
+      "end_time": 155.585
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बट (but)।",
+      "start_time": 156.027,
+      "end_time": 156.277
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अरे भाई वो सब तो चलता रहेगा करके इतना ज़्यादा सोचेगा तो फिर हो चुका। ये सब कभी नहीं खत्म होगा। तो ठीक है जहाँ पे जाओ बस अपना लैपटॉप (laptop) साथ में रखो सारी चीजे मैनेज (manage) हो जाती हैं।",
+      "start_time": 158.889,
+      "end_time": 169.0
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Laughter]",
+      "start_time": 164.635,
+      "end_time": 165.315
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "वही वही तो फेंकना है बाहर।",
+      "start_time": 169.068,
+      "end_time": 170.397
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सोच रहे हैं दो (2) हफ्ते के लिए एकदम बढ़िया कहीं ले लिया करके एयर (air) बी-एन-बी (BnB)। बीच (beach) व्यू (view) में पूरा आराम से दिख रहा है करके वहीं लैपटॉप (laptop) लेकर काम कर रहा है बस।",
+      "start_time": 171.204,
+      "end_time": 178.79
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "मतलब एयर (air) बी-एन-बी (BnB) तक ठीक था। जहाँ लैपटॉप (laptop) की बात है न वही मूड (Mood) ख़राब कर दिया तुमने।",
+      "start_time": 179.368,
+      "end_time": 183.188
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अरे तो भाई ए अब समझ रहे हैं ना कि अगर दो (2) हफ्ते के लिए जा रहे हो तो कौन, कौन तुमको छुट्टी देगा? मुझे मेरा मैनेजर (manager) तो नहीं देने वाला छुट्टी। दो (2)हफ्ते की।",
+      "start_time": 184.261,
+      "end_time": 191.845
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Unintelligible]",
+      "start_time": 189.024,
+      "end_time": 189.653
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "नौकरी छोड़ दे फिर।",
+      "start_time": 192.068,
+      "end_time": 193.095
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "[Laughter]",
+      "start_time": 192.81,
+      "end_time": 193.402
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तो फिर या तो यही करो करके कि बोल दो कि भाई किसी बहुत ही एमर्जेंसी (emergency) सिचुएशन (situation) पे हो और दो (2) हफ्ते के लिए लैपटॉप (laptop) ओपन (open) नहीं  कर सकते। [Laughter]",
+      "start_time": 193.82,
+      "end_time": 201.631
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "बस फिर यार [Laughter] बहुत बहुत फैमिली (family) मेंबर (member) बिमार कर लिए इस बार।",
+      "start_time": 202.211,
+      "end_time": 206.345
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वही [Unintelligible]",
+      "start_time": 207.131,
+      "end_time": 208.109
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Laughter]",
+      "start_time": 207.135,
+      "end_time": 208.108
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं नहीं ठीक है मतलब जोक्स (jokes) अपार्ट (apart) वैसे अच्छा-अच्छा टाइम (time) है जाने का क्योंकि अभी दो (2)-तीन (3) दोस्त लोग गए हुए थे। वहाँ पे अ... [Vocalization] क्राउड (crowd) भी अच्छा-खासा आ रखा है इस समय क्योंकि वही ईयर (year) एंड (end) रहता है तो क्रिस्मस (Christmas) वगैरह के चक्कर में काफी ज्यादा पार्टीज़ (parties) वगरह भी रहती हैं और इवेंट (event) वगैरह भी।",
+      "start_time": 208.598,
+      "end_time": 221.794
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Unintelligible]",
+      "start_time": 211.497,
+      "end_time": 211.945
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "हम्म [Vocalization]",
+      "start_time": 218.289,
+      "end_time": 218.513
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Unintelligible]",
+      "start_time": 220.764,
+      "end_time": 221.131
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "नहीं इस बार काफी सुनने में आ रहा है काफी लोग गोवा (Goa) का प्लान (plan) कर रहे हैं इस वीकेंड (weekend) ,नेक्स्ट (next) वीकेंड (weekend)। काफी लोग कर रहे हैं। हम्म.. [Vocalization] ट्रू (true)।",
+      "start_time": 222.637,
+      "end_time": 230.423
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अच्छा |",
+      "start_time": 228.722,
+      "end_time": 229.083
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "क्योंकि बाद में जाने का कोई मतलब नहीं है। बारिश वारिश स्टार्ट (start) हो जाती है करके फिर पूरा खिच-पिच हो जाता है वहाँ पे फिर कुछ मतलब नहीं रहता घूमने का।",
+      "start_time": 230.735,
+      "end_time": 237.1
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "बिल्कुल बिल्कुल सही कह रहे हो।",
+      "start_time": 238.07,
+      "end_time": 239.65
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वैसे अगर गोवा (Goa) जाते हो करके तो कहाँ पर मतलब अ.. [Vocalization] किस एरिया (area) में रहते हो? कैसिनो (casino) वगैरह जाते हो या फिर नॉर्थ (North) गोवा (Goa) सीधा निकल जाते हो?",
+      "start_time": 240.905,
+      "end_time": 246.721
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "यार मुझे बेसिकली (basically) साउथ (South) गोवा (Goa) पसंद है। पीसफुल (peaceful) रहता है वहाँ पे। नॉर्थ (North) गोवा (Goa) बहुत कमर्शियलाइज़्ड (commercialized) है। कैसीनोस (casinos)ठीक है। एक(1) रात के लिए ठीक है। लाइक (like) यू (you) कैन (can) गो (go) पार्टी (party) बट (but) मोस्टली (mostly) साउथ (south) गोवा (Goa)।",
+      "start_time": 247.735,
+      "end_time": 259.709
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बाकी गां.. बाकी गांधी (Gandhi) जी सपोर्ट (support) करें तो दो (2), तीन (3) रातें भी हो ही जाएँगी। क्या दिक्कत है? [Laughter]",
+      "start_time": 259.71,
+      "end_time": 264.942
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Laughter] ख़ै... किस्मत तो नहीं करती गांधी (Gandhi) जी तो कर देंगे।",
+      "start_time": 265.383,
+      "end_time": 269.366
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हाँ भाई मैं तो जितनी बार गया हूँ करके अच्छा-ख़ासा मतलब भर इ [stutters] इस्टार्टिंग (starting)  में क्या होता है कि मतलब मेरा जब भी रहता है कि चार (4),पाँच (5) दिन का तो प्लान (plan) रहता ही है और हर रात में ये रहता है कि दो(2), तीन(3) घंटे के लिए जाएँगे क्योंकि उसी में  पैकेज (package) में इन्वॉल्व (involve) रहता है खाना वगैरह सब उसी में कवर (cover) रहता है। तो खाना-वाना खा के आराम से रात का फिर निकल जाएँगे करके बीच (beach) या फिर किसी क... [stutters] क्लब (club) वगैरह में। तो पहले दो (2) दिन तो हमेशा ये रहता है कि जीत जाता हूँ करके ठीक ठाक। फिर लास्ट (last) दिन कुछ भी ऐसा रहता है हमेशा ऐसा सिस्टम (system) हुआ है कि जो पैसा जीता हूँ ना वो सारा वहीं चला जाता है। कुछ घर लेके नहीं आ पाता हूँ।",
+      "start_time": 270.37,
+      "end_time": 301.27
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "हम्म.. [Vocalization]",
+      "start_time": 281.004,
+      "end_time": 281.364
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "राइट (right)।",
+      "start_time": 288.834,
+      "end_time": 289.188
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Laughter]",
+      "start_time": 298.8,
+      "end_time": 299.307
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Laughter] दोनों का यही हाल है?",
+      "start_time": 301.74,
+      "end_time": 303.463
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अम्म अ.. [Vocalization] गोवा (Goa) पे गोवा (Goa) पे एक अच्छी सी जगह है कॉल्ड (called) दूधसागर (Dudhsagar) फॉल्स (falls)। मतलब कभी गोवा (Goa) जाइएगा तो मैं बहुत पहले गया था। अब मैं [Unintelligible]",
+      "start_time": 305.18,
+      "end_time": 315.041
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Unintelligible]",
+      "start_time": 305.637,
+      "end_time": 306.149
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "भाई वो दूर है बहुत। गोवा (Goa) में एक्ज़ेक्टली (exactly) नहीं है फिर मतलब कि अलग से प्लान (plan) करना पड़ेगा पूरा प्रॉपर (proper) एक (1) दिन का।",
+      "start_time": 314.766,
+      "end_time": 319.715
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ।",
+      "start_time": 320.886,
+      "end_time": 321.311
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सुबह निकलो करके फिर दोपहर रात तक आ पाओगे वापस।",
+      "start_time": 321.25,
+      "end_time": 323.669
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ बट (but) टूर (tour) भी कर सकते।",
+      "start_time": 325.03,
+      "end_time": 326.423
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बट (but) हाँ मैंने सुना है करके अच्छा है करके। वन (one) टाइम (time) विज़िट (visit) तो है एटलीस्ट (atleast)।",
+      "start_time": 325.572,
+      "end_time": 328.713
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ।",
+      "start_time": 329.47,
+      "end_time": 329.836
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "एक (1) बार जाने लायक है जगह।",
+      "start_time": 330.634,
+      "end_time": 332.048
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कोई ना वापस आ जाओ करके अगर सब लोग बैंगलोर (Bangalore) तो एक बार फिर से प्लान (plan) करते हैं।",
+      "start_time": 334.224,
+      "end_time": 337.655
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Unintelligible]",
+      "start_time": 334.248,
+      "end_time": 334.534
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "राइट (right) चेन्नई (Chennai)....चेन्नई (Chennai) एक्सप्रेस (Express) एक (1) मूवी (movie) थी ना ? उसमें भी वही वाटर-फॉल (water fall) थी। दूधसागर (Dudhsagar)।",
+      "start_time": 338.012,
+      "end_time": 344.387
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं तो फिलहाल तो मैं इस बार...",
+      "start_time": 338.517,
+      "end_time": 339.586
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अच्छा अच्छा। उस मूवी (movie) में वही था ?",
+      "start_time": 344.607,
+      "end_time": 346.151
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "हाँ वो रेलवे (railway) स्टेशन (station) के साथ। ट्रेन (train) के साथ एक (1) सीन (scene) था उसमें भी वही सेम (same) वाटर-फॉल (water fall) है।",
+      "start_time": 346.399,
+      "end_time": 351.111
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बढ़िया बढ़िया फिर तो। फिर तो एक (1) बार जाना बनता है।",
+      "start_time": 352.69,
+      "end_time": 355.386
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "जल्दी कवर (cover) करूँगा इस बार। इस बार वाले ट्र...अ... [Vocalization] उसमें तो नहीं है प्लान (plan) में।",
+      "start_time": 356.955,
+      "end_time": 360.546
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नेक्स्ट (next) टाइम (time) फिर कभी अगर जब जाऊँगा तो उस।",
+      "start_time": 361.196,
+      "end_time": 362.856
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अगर खुद की गाड़ी से जाओ तो थोड़ा सा इज़ी (easy) रहेगा करके वहीं बस (bus) वगैरह से जाते हैं करके या फिर फ्लाइट (flight) वगैरह से तो वहाँ से तो फिर बहुत मुश्किल है।",
+      "start_time": 364.046,
+      "end_time": 370.536
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "हाँ मतलब वहाँ फ्लाइट (flight) लेके जाओ और रेंट (rent) पे ले लो कार (car)।",
+      "start_time": 371.29,
+      "end_time": 374.048
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "अगर ऐसा...",
+      "start_time": 375.336,
+      "end_time": 375.721
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म.. वही वो ज्यादा बेस्ट (best) है करके।",
+      "start_time": 375.537,
+      "end_time": 377.062
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "हम्म..बट (but) बैंगलोर (Bangalore) से तो ड्राइव (drive) करके जा सकते है।",
+      "start_time": 377.456,
+      "end_time": 380.306
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "ड्राइव (drive) करके जा सकते हैं लेकिन नौ (9) घंटा लग जाता है छः सौ (600) किलोमीटर (kilometer) है। अब उसके उसके  लिए कम से कम दो (2) से तीन (3) बंदे होने चाहिए साथ में। पिछली बार जब मैं अ... [Vocalization] कॉलेज (college) में था तो साथ में हम लोग जाते थे सिर्फ एक (1) ही बंदा गाड़ी चलाता था बाकी सब सोते थे।",
+      "start_time": 381.81,
+      "end_time": 394.479
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Laughter]",
+      "start_time": 395.129,
+      "end_time": 395.497
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "[Laughter]",
+      "start_time": 396.165,
+      "end_time": 397.478
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तो जो [Laughter] चलाता है करके अगर वो अपने आप में कॉन्फिडेंट (confident) हैं की भाई अगर पूरे कार (car) में सब के सब सो रहे हैं हम चला लेंगे फिर भी नींद नहीं आएगी तब तो ठीक है नहीं तो बहुत ज्यादा रिस्क (risk) रहता है।",
+      "start_time": 396.761,
+      "end_time": 407.158
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अरे मुझे तो गाड़ी में बहुत ज्यादा नींद आती है। बहुत ही ज्यादा। इवन (even) चलाते टाइम (time) तो मैं लॉन्ग (long) ड्राइव (drive) तो कर ही नहीं सकता।",
+      "start_time": 408.509,
+      "end_time": 415.952
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तो फिर साइकिल (cycle) चलाया कर तू।",
+      "start_time": 416.82,
+      "end_time": 418.089
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अ...[Vocalization] हाँ  मैं बाइक (bike) चलाता हूँ बट (but) जैसे बाइक (bike) में भी लॉन्ग (long) लॉन्ग (long) ड्राइव (drive) मुझे नींद आने लगती है।",
+      "start_time": 418.66,
+      "end_time": 424.742
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Laughter]",
+      "start_time": 419.944,
+      "end_time": 422.32
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "भाई बाइक (bike) में कैसे नींद आ सकती है किसी को ?",
+      "start_time": 425.3,
+      "end_time": 427.032
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अ... [Vocalization] मुझे आ जाती है। मतलब अगर ऐसा बहुत चार (4), पाँच (5), छह (6) घंटे लगातार चला रहा हूँ ना तो..अ... [Vocalization] आ जाती है। बेसिकली (basically) अभी हम लोग बनारस गए थे।",
+      "start_time": 427.144,
+      "end_time": 436.499
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म हम्म... [Vocalization]",
+      "start_time": 437.199,
+      "end_time": 437.576
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो अ... [Vocalization] अब बाइक (bike) से गए थे तो अ... [Vocalization] मेरे लिए बहुत तभी मुझे रियलाइज (realize) हुआ कि बाइक (bike) अगर मैं बहुत ज्यादा थक जाता हूँ मतलब वैसे नहीं सोऊंगा तो नींद नहीं आती पूरा दिन जाग सकता हूँ। पर ऐसे ड्राइव (drive) वाइव जब वो मुँह पे ठंडी ठंडी हवा लगती है ना तो बहुत सही नींद आती है। मतलब बीच में पंद्रह (15) ,बीस (20) मिनट (minute) का ब्रेक (break) चाहिए होता है।",
+      "start_time": 437.409,
+      "end_time": 456.72
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "मतलब आगे अगर खुद ड्राइव (drive) कर रहा है तब भी नींद आजा आने लगती है तेरे को?",
+      "start_time": 457.394,
+      "end_time": 460.3
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ खुद ड्राइव (drive) कर रहा हूँ तब भी नींद आ जाती है। थोड़ा थोड़ा आँख वो होने लगती है तो थोड़ा [Unintelligible]",
+      "start_time": 460.284,
+      "end_time": 465.486
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "भाई पहली बार ऐसा केस (case) सुन रहा हूँ करके सही बता रहा हूँ पीछे बैठ के तो समझ सकता हूँ कि हाँ नींद आने लगी है।",
+      "start_time": 464.855,
+      "end_time": 469.037
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "[Laughter]",
+      "start_time": 466.858,
+      "end_time": 467.743
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "[Laughter] गिरा तो नहीं कभी?",
+      "start_time": 469.513,
+      "end_time": 471.097
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "नहीं नहीं गिरा नहीं गिरा कभी नहीं। वरना इतना लम्बा ड्राइव (drive) ही नहीं करा एक्स्प्लोर (explore) ही नहीं करा। पर अभी रिसेंटली (recently) करा था तो मुझे समझ में आया की यार आती है मुझे नींद तो।",
+      "start_time": 472.609,
+      "end_time": 482.979
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Laughter]",
+      "start_time": 474.046,
+      "end_time": 475.526
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "थैंक (thank) गॉड (God)।",
+      "start_time": 483.738,
+      "end_time": 484.073
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "सही है फिर तो फिर तो अपने साथ किसी को लेके जाया कर ताकि अगर कभी भी नींद आए तो उसको बता दे।",
+      "start_time": 484.08,
+      "end_time": 488.883
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ.. तो प्रॉपर (proper) खड़े हो के [Unintelligible]",
+      "start_time": 489.839,
+      "end_time": 492.747
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "जब बनारस (Banaras) में कहाँ पे क... [stutters] बनारस (Banaras) में कहाँ पे गया था?",
+      "start_time": 491.958,
+      "end_time": 494.405
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "अ... [Vocalization] बनारस (Banaras) में बेसिकली (basically) अ...[Vocalization] मेरी मौसी रहती है एक (1)।",
+      "start_time": 495.173,
+      "end_time": 499.452
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो उनके आ गया था। अ... [Vocalization] अनफॉर्च्यूनेटली (unfortunately) कहीं घूम नहीं पाया मैं।",
+      "start_time": 500.032,
+      "end_time": 504.792
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "हम्म हम्म हम्म... [Vocalization]",
+      "start_time": 500.064,
+      "end_time": 500.589
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो मैं अभी तक बनारस नहीं घूम पाया हूँ। बहुत बार मैं बैंगलोर (Bangalore) से बनारस की फ्लाइट (flight) लिया हूँ और फिर अपने होम (home) टाउन (town)। हर बार यही करता हूँ। पर मैं कभी आज तक बनारस घूम नहीं पाया हूँ। तो कभी मैं भी शायद छुट्टी लेके बीच में निकलूँ, घूमने के हिसाब से।",
+      "start_time": 505.232,
+      "end_time": 521.483
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अरे मेरे एक (1)।",
+      "start_time": 505.34,
+      "end_time": 506.058
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "लग रहा है अच्छ.. [stutters] अच्छे कर्म नहीं किए हो इसीलिए भगवान नहीं बुला रहे हैं दर्शन के लिए।",
+      "start_time": 521.474,
+      "end_time": 524.991
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "[Laughter] हो सकता है। हो सकता है। [Laughter]",
+      "start_time": 525.55,
+      "end_time": 529.18
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "[Laughter]",
+      "start_time": 526.505,
+      "end_time": 527.025
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "कहते है ना की काशी में अगर जाना है करके तो उसके लिए करम होने चाहिए अच्छे।",
+      "start_time": 528.769,
+      "end_time": 532.417
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हाँ मतलब [Unintelligible]",
+      "start_time": 533.5,
+      "end_time": 535.109
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "एक (1) [Unintelligible] में तो दो (2), तीन(3) एक (1) बार गया हूँ करके मेरे तो दो (2) दोस्त अच्छे रहते हैं वहाँ पे है। तो उसका पूरा घर वगैरह भी है तो कुछ रहने का भी दिक्कत नहीं होती है। और मॉर्निंग (morning) में दर्शन वगैरह पूरा करा देते हैं चार(4), पाँच (5) बजे के आस-पास।",
+      "start_time": 534.303,
+      "end_time": 544.809
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "अच्छा। अ [Unintelligible] तो हम कभी गए नहीं यार बनारस।",
+      "start_time": 545.06,
+      "end_time": 547.97
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "कभी मौ...",
+      "start_time": 548.757,
+      "end_time": 549.149
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "नहीं नहीं एक (1) बार, एक (1) बार तो कभी मौका मिले तो जाना। काफी पीसफुल (peaceful) है करके। अलग ही टाइप (type) की मतलब की फीलिंग (feeling) आएगी करके।",
+      "start_time": 548.95,
+      "end_time": 555.083
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "बाइक (bike) राइड (ride) बाइक (bike) राइड (ride) पे गया था कितना टाइम (time) लगा था यहाँ से?",
+      "start_time": 555.18,
+      "end_time": 558.614
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "वाइब (vibe) अलग ही है वहाँ पे।",
+      "start_time": 555.516,
+      "end_time": 556.435
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "बाइक (bike) राइड (ride) में यहाँ से?",
+      "start_time": 560.2,
+      "end_time": 561.416
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "हम्म मतलब मैं यहाँ अ... [Vocalization] रीवा में रहता हूँ। और रीवा से लग-भग अ... [Vocalization] तीन सौ (300) किलोमीटर (kilometer) होगा।",
+      "start_time": 561.821,
+      "end_time": 570.261
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "हम्म।",
+      "start_time": 561.825,
+      "end_time": 562.065
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "अच्छा वहां से गया।",
+      "start_time": 570.811,
+      "end_time": 571.9
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "तीन सौ (300) किलोमीटर (kilometer) में चार(4), पाँच (5) बार तो सो चुका होगा तो फिर?",
+      "start_time": 571.678,
+      "end_time": 573.979
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "[gasps] नहीं नहीं। एक (1), एक (1), दो(2), तीन (3) ही वो लिया था। इस टाइम (time) हम लोग बीच में रुक रुक के गए थे ढाबों में खाते रुकते हुए।",
+      "start_time": 574.628,
+      "end_time": 581.831
+    },
+    {
+      "speaker_id": "Speaker 1",
+      "transcript": "अच्छा..अच्छा।",
+      "start_time": 582.424,
+      "end_time": 583.024
+    },
+    {
+      "speaker_id": "Speaker 2",
+      "transcript": "तो अ... [Vocalization] बेसिकली (basically) ऐसे ही हाँ मतलब कुछ दोस्त दोस्त थे , और सबके पास बाइक (bike) थी तो सबने डिसाइड (decide) करा कि चलो बाइक (bike) से चलते है। तो अ... [Vocalization] बेसिकली (basically) अगर कार (car) से जाओ तो तीन (3), साढ़े तीन (3.5),चार(4) घंटे का वो करता है। मतलब अ... [Vocalization] डिस्टेंस (distance) है कुछ वैसे, हाईवे (highway)",
+      "start_time": 582.67,
+      "end_time": 600.255
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "चलो यार ये भी स..",
+      "start_time": 590.809,
+      "end_time": 591.585
+    },
+    {
+      "speaker_id": "Speaker 3",
+      "transcript": "अच्छा।",
+      "start_time": 596.677,
+      "end_time": 596.847
+    }
+  ],
+  "source": "sarvamai/indic-diarbench Hindi test split",
+  "license": "CC BY 4.0"
+}
