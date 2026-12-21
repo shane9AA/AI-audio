@@ -23,18 +23,9 @@ Thumbs.db
 .env.*
 *.token
 
-# Large audio binaries & local model caches
-audio/raw/*
-!audio/raw/.gitkeep
+# Derived audio, local model caches, and temp outputs
 audio/processed/*
 !audio/processed/.gitkeep
 models/
 .cache/
-
-# Generated runtime outputs (keep templates & .gitkeep)
-transcripts/generated/*
-!transcripts/generated/.gitkeep
-transcripts/diarized/*
-!transcripts/diarized/.gitkeep
-reports/*
-!reports/.gitkeep
+*.zip

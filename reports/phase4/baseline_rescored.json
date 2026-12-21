@@ -1,0 +1,50 @@
+{
+  "hindi_062_hindi_ff_012": {
+    "model": "small",
+    "config": "phase3_baseline_vad_on",
+    "wer": 0.9421,
+    "cer": 0.8509,
+    "substitutions": 234,
+    "deletions": 1244,
+    "insertions": 2,
+    "reference_word_count": 1571,
+    "deletion_rate": 0.7919,
+    "gen_words": 329,
+    "timestamp_mae_sec": 6.6775,
+    "timestamp_rmse_sec": 10.0737,
+    "timestamp_max_error_sec": 27.019,
+    "compared_segments": 32
+  },
+  "hindi_063_hindi_ff_013": {
+    "model": "small",
+    "config": "phase3_baseline_vad_on",
+    "wer": 0.8967,
+    "cer": 0.7987,
+    "substitutions": 197,
+    "deletions": 812,
+    "insertions": 7,
+    "reference_word_count": 1133,
+    "deletion_rate": 0.7167,
+    "gen_words": 328,
+    "timestamp_mae_sec": 7.0891,
+    "timestamp_rmse_sec": 9.6254,
+    "timestamp_max_error_sec": 23.442,
+    "compared_segments": 18
+  },
+  "MTG_30830_sc_meetup_0_ch0": {
+    "model": "base",
+    "config": "phase3_baseline_vad_on",
+    "wer": 0.1448,
+    "cer": 0.0874,
+    "substitutions": 82,
+    "deletions": 60,
+    "insertions": 31,
+    "reference_word_count": 1195,
+    "deletion_rate": 0.0502,
+    "gen_words": 1110,
+    "timestamp_mae_sec": 1.3021,
+    "timestamp_rmse_sec": 1.7816,
+    "timestamp_max_error_sec": 5.72,
+    "compared_segments": 100
+  }
+}

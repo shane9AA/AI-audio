@@ -1,0 +1,18 @@
+der_overlap_aware,false_alarm_ratio,missed_speech_ratio,note,recording,speaker_attribution_accuracy,speaker_confusion_ratio,status
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,hindi_058_hindi_ff_008,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,hindi_059_hindi_ff_009,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,hindi_062_hindi_ff_012,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,hindi_063_hindi_ff_013,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,hindi_079_hindi_nf_008,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,hindi_080_hindi_nf_009,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,hindi_081_hindi_nf_010,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,MTG_30830_sc_meetup_0_ch0,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,MTG_30831_sc_meetup_0_ch0,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,MTG_30832_sc_meetup_0_ch0,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,MTG_30833_sc_meetup_0_ch0,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,MTG_30834_sc_meetup_0_ch0,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,MTG_30835_sc_meetup_0_ch0,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,MTG_30836_sc_meetup_0_ch0,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,MTG_30837_sc_meetup_0_ch0,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,MTG_30838_sc_meetup_0_ch0,,,missing_prediction
+,,,No diarized output file present (requires pyannote.audio + HF_TOKEN).,MTG_30839_sc_meetup_0_ch0,,,missing_prediction

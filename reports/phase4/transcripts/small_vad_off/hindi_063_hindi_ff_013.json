@@ -1,0 +1,2395 @@
+{
+  "config_name": "small_vad_off",
+  "model": "small",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "vad_filter": false,
+  "no_speech_threshold": 0.6,
+  "log_prob_threshold": -1.0,
+  "condition_on_previous_text": true,
+  "beam_size": 5,
+  "detected_language": "hi",
+  "language_probability": 1.0,
+  "elapsed_sec": 108.24,
+  "full_text": "तुमिक बल्बता मुझी आसे लग रहे है कि हमें फिर से मगल पुराने ताईंपे आजाना जाँना जाँई है कि हमें तुब़ार से वो पेड लगाना शुरू करना पड़ेगा, यी जब प्लास्टी के इसे भोलना है पड़ेगा हमें, कि यह तो जाता है नहीं है कभईभी � यह जला थो चाहे कुछ भी गरो यह हमेंशा रहता है, उपर से फिर यह जब त्राम्स्पोटा वितने यूच कते है ना, विकल इसे लिए रहां से भाए बाए बुस अच्छार ने मुझला, इन सब चीजों के आने कि आप चलना पिरना चोर दी है, सिर वो बहरो से बेड ग त्राम्स्पोटा दूर जाने गरा में साएकिलिं करनी ची ताके आमारे वो हैल्प के लेए भी अच्छी रहती है, लेकि सब को पास अच्छार है के तुम समच्छों विस से भी होता ना, एक से हमारी बोडी भी हल्दी लेगी, और हम ना जो यह भिजली, भिजली को यतना � वैख क्र नी, वो क्यमारी मिज और mein, bhoi na yaar अच् shore fita e ऑप 10% grupा का पाक च्छक रेता,ależy थोा वै में वट रवत हैं, टैकि लोगéo साँ ज्पा की अप्रा ausa tha kige de wanna यह आँज़ा इसा हो सकता यह अंजो कर रहे हैं पानी फ़िद ग़ी भी लीग के पीटे हैं यह पीटे हैं वाँ यह आप साहस कि मबला लोगषेशऩ भी करिदनी पड़ेगी तो क्या मधला इस जिन्दा के काँ आम ने खुद सब बरभात कर दिया है फमें जो दोई साब तराम्पोर्त्स की प्रणें बहुत तेदें ची। पैरो का यूँस करना जीस से हमारी हैक्त भी अच्ची रही लिए से हमारे जो है क्लामिट के पे भी अपनी पड़े का पोलूँशन भी नहीं होगा हर चीस में जो हर बैनिपिट से जो देका जाए तो गर आमन कुछ अच्ची सीजो को देखेंगे अच्ची चरीके से तो बैन बोत सरी चिज़ को है अमारे लिए अपकतिप रहेगा मिजद को में बोत सरी चिज़ो में जो हमें थी सब बोट मिलेगा के हाए पोलूँशन नहीं होगा या तुम से ही भोड रही हो, पर मेरे इसाब से पते है जो और नाच्ची है जो हमारी सरकार है ना उरबि में साटने के तो भी रहा गगै बास बाते करते जा एएंगे और कुछ नहीं बचेका हमारे पास बारे हादो",
+  "segments": [
+    {
+      "id": 0,
+      "start_sec": 74.32,
+      "end_sec": 89.98,
+      "text": "तुमिक बल्बता मुझी आसे लग रहे है कि हमें फिर से मगल पुराने ताईंपे आजाना जाँना जाँई है कि हमें तुब़ार से वो पेड लगाना शुरू करना पड़ेगा, यी जब प्लास्टी के इसे भोलना है पड़ेगा हमें, कि यह तो जाता है नहीं है कभईभी �",
+      "avg_logprob": -0.4472,
+      "no_speech_prob": 0.7124,
+      "words": [
+        {
+          "word": "तुमिक",
+          "start_sec": 74.32,
+          "end_sec": 74.92,
+          "probability": 0.4946
+        },
+        {
+          "word": "बल्बता",
+          "start_sec": 74.92,
+          "end_sec": 75.32,
+          "probability": 0.5185
+        },
+        {
+          "word": "मुझी",
+          "start_sec": 75.32,
+          "end_sec": 75.72,
+          "probability": 0.6276
+        },
+        {
+          "word": "आसे",
+          "start_sec": 75.72,
+          "end_sec": 75.98,
+          "probability": 0.5969
+        },
+        {
+          "word": "लग",
+          "start_sec": 75.98,
+          "end_sec": 76.18,
+          "probability": 0.9066
+        },
+        {
+          "word": "रहे",
+          "start_sec": 76.18,
+          "end_sec": 76.56,
+          "probability": 0.4052
+        },
+        {
+          "word": "है",
+          "start_sec": 76.56,
+          "end_sec": 76.56,
+          "probability": 0.6539
+        },
+        {
+          "word": "कि",
+          "start_sec": 76.56,
+          "end_sec": 76.94,
+          "probability": 0.5901
+        },
+        {
+          "word": "हमें",
+          "start_sec": 76.94,
+          "end_sec": 77.5,
+          "probability": 0.8192
+        },
+        {
+          "word": "फिर",
+          "start_sec": 77.5,
+          "end_sec": 77.76,
+          "probability": 0.6451
+        },
+        {
+          "word": "से",
+          "start_sec": 77.76,
+          "end_sec": 77.96,
+          "probability": 0.7017
+        },
+        {
+          "word": "मगल",
+          "start_sec": 77.96,
+          "end_sec": 78.18,
+          "probability": 0.6833
+        },
+        {
+          "word": "पुराने",
+          "start_sec": 78.18,
+          "end_sec": 78.9,
+          "probability": 0.7783
+        },
+        {
+          "word": "ताईंपे",
+          "start_sec": 78.9,
+          "end_sec": 79.4,
+          "probability": 0.649
+        },
+        {
+          "word": "आजाना",
+          "start_sec": 79.4,
+          "end_sec": 79.86,
+          "probability": 0.9037
+        },
+        {
+          "word": "जाँना",
+          "start_sec": 79.86,
+          "end_sec": 80.12,
+          "probability": 0.6515
+        },
+        {
+          "word": "जाँई",
+          "start_sec": 80.12,
+          "end_sec": 80.16,
+          "probability": 0.6311
+        },
+        {
+          "word": "है",
+          "start_sec": 80.16,
+          "end_sec": 80.26,
+          "probability": 0.597
+        },
+        {
+          "word": "कि",
+          "start_sec": 80.26,
+          "end_sec": 80.9,
+          "probability": 0.5641
+        },
+        {
+          "word": "हमें",
+          "start_sec": 80.9,
+          "end_sec": 81.42,
+          "probability": 0.9017
+        },
+        {
+          "word": "तुब़ार",
+          "start_sec": 81.42,
+          "end_sec": 81.78,
+          "probability": 0.7434
+        },
+        {
+          "word": "से",
+          "start_sec": 81.78,
+          "end_sec": 82.02,
+          "probability": 0.9014
+        },
+        {
+          "word": "वो",
+          "start_sec": 82.02,
+          "end_sec": 82.24,
+          "probability": 0.7245
+        },
+        {
+          "word": "पेड",
+          "start_sec": 82.24,
+          "end_sec": 82.64,
+          "probability": 0.817
+        },
+        {
+          "word": "लगाना",
+          "start_sec": 82.64,
+          "end_sec": 83.1,
+          "probability": 0.9076
+        },
+        {
+          "word": "शुरू",
+          "start_sec": 83.1,
+          "end_sec": 83.3,
+          "probability": 0.6988
+        },
+        {
+          "word": "करना",
+          "start_sec": 83.3,
+          "end_sec": 83.6,
+          "probability": 0.9257
+        },
+        {
+          "word": "पड़ेगा,",
+          "start_sec": 83.6,
+          "end_sec": 84.16,
+          "probability": 0.7943
+        },
+        {
+          "word": "यी",
+          "start_sec": 84.56,
+          "end_sec": 84.76,
+          "probability": 0.473
+        },
+        {
+          "word": "जब",
+          "start_sec": 84.76,
+          "end_sec": 84.88,
+          "probability": 0.617
+        },
+        {
+          "word": "प्लास्टी",
+          "start_sec": 84.88,
+          "end_sec": 85.38,
+          "probability": 0.7323
+        },
+        {
+          "word": "के",
+          "start_sec": 85.38,
+          "end_sec": 85.52,
+          "probability": 0.6047
+        },
+        {
+          "word": "इसे",
+          "start_sec": 85.52,
+          "end_sec": 85.7,
+          "probability": 0.537
+        },
+        {
+          "word": "भोलना",
+          "start_sec": 85.7,
+          "end_sec": 86.2,
+          "probability": 0.6751
+        },
+        {
+          "word": "है",
+          "start_sec": 86.2,
+          "end_sec": 86.26,
+          "probability": 0.5215
+        },
+        {
+          "word": "पड़ेगा",
+          "start_sec": 86.26,
+          "end_sec": 86.64,
+          "probability": 0.8693
+        },
+        {
+          "word": "हमें,",
+          "start_sec": 86.64,
+          "end_sec": 86.94,
+          "probability": 0.7996
+        },
+        {
+          "word": "कि",
+          "start_sec": 87.0,
+          "end_sec": 87.26,
+          "probability": 0.6421
+        },
+        {
+          "word": "यह",
+          "start_sec": 87.26,
+          "end_sec": 87.46,
+          "probability": 0.6488
+        },
+        {
+          "word": "तो",
+          "start_sec": 87.46,
+          "end_sec": 87.78,
+          "probability": 0.7661
+        },
+        {
+          "word": "जाता",
+          "start_sec": 87.78,
+          "end_sec": 88.66,
+          "probability": 0.9021
+        },
+        {
+          "word": "है",
+          "start_sec": 88.66,
+          "end_sec": 88.74,
+          "probability": 0.5316
+        },
+        {
+          "word": "नहीं",
+          "start_sec": 88.74,
+          "end_sec": 88.88,
+          "probability": 0.6029
+        },
+        {
+          "word": "है",
+          "start_sec": 88.88,
+          "end_sec": 89.0,
+          "probability": 0.6167
+        },
+        {
+          "word": "कभईभी",
+          "start_sec": 89.0,
+          "end_sec": 89.5,
+          "probability": 0.6556
+        },
+        {
+          "word": "�",
+          "start_sec": 89.5,
+          "end_sec": 89.98,
+          "probability": 0.5435
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start_sec": 89.98,
+      "end_sec": 116.52,
+      "text": "यह जला थो चाहे कुछ भी गरो यह हमेंशा रहता है, उपर से फिर यह जब त्राम्स्पोटा वितने यूच कते है ना, विकल इसे लिए रहां से भाए बाए बुस अच्छार ने मुझला, इन सब चीजों के आने कि आप चलना पिरना चोर दी है, सिर वो बहरो से बेड ग",
+      "avg_logprob": -0.5182,
+      "no_speech_prob": 0.2462,
+      "words": [
+        {
+          "word": "यह",
+          "start_sec": 89.98,
+          "end_sec": 90.02,
+          "probability": 0.3856
+        },
+        {
+          "word": "जला",
+          "start_sec": 90.02,
+          "end_sec": 90.5,
+          "probability": 0.6447
+        },
+        {
+          "word": "थो",
+          "start_sec": 90.5,
+          "end_sec": 90.7,
+          "probability": 0.6021
+        },
+        {
+          "word": "चाहे",
+          "start_sec": 90.7,
+          "end_sec": 90.9,
+          "probability": 0.5551
+        },
+        {
+          "word": "कुछ",
+          "start_sec": 90.9,
+          "end_sec": 91.1,
+          "probability": 0.7128
+        },
+        {
+          "word": "भी",
+          "start_sec": 91.1,
+          "end_sec": 91.28,
+          "probability": 0.7223
+        },
+        {
+          "word": "गरो",
+          "start_sec": 91.28,
+          "end_sec": 91.56,
+          "probability": 0.7268
+        },
+        {
+          "word": "यह",
+          "start_sec": 91.56,
+          "end_sec": 91.7,
+          "probability": 0.6923
+        },
+        {
+          "word": "हमेंशा",
+          "start_sec": 91.7,
+          "end_sec": 92.14,
+          "probability": 0.6195
+        },
+        {
+          "word": "रहता",
+          "start_sec": 92.14,
+          "end_sec": 92.48,
+          "probability": 0.7903
+        },
+        {
+          "word": "है,",
+          "start_sec": 92.48,
+          "end_sec": 92.58,
+          "probability": 0.9556
+        },
+        {
+          "word": "उपर",
+          "start_sec": 93.04,
+          "end_sec": 93.32,
+          "probability": 0.8491
+        },
+        {
+          "word": "से",
+          "start_sec": 93.32,
+          "end_sec": 93.44,
+          "probability": 0.7268
+        },
+        {
+          "word": "फिर",
+          "start_sec": 93.44,
+          "end_sec": 93.58,
+          "probability": 0.6705
+        },
+        {
+          "word": "यह",
+          "start_sec": 93.58,
+          "end_sec": 93.7,
+          "probability": 0.8302
+        },
+        {
+          "word": "जब",
+          "start_sec": 93.7,
+          "end_sec": 94.12,
+          "probability": 0.4709
+        },
+        {
+          "word": "त्राम्स्पोटा",
+          "start_sec": 94.12,
+          "end_sec": 94.74,
+          "probability": 0.6015
+        },
+        {
+          "word": "वितने",
+          "start_sec": 94.74,
+          "end_sec": 95.0,
+          "probability": 0.6453
+        },
+        {
+          "word": "यूच",
+          "start_sec": 95.0,
+          "end_sec": 95.22,
+          "probability": 0.4517
+        },
+        {
+          "word": "कते",
+          "start_sec": 95.22,
+          "end_sec": 95.46,
+          "probability": 0.6103
+        },
+        {
+          "word": "है",
+          "start_sec": 95.46,
+          "end_sec": 95.6,
+          "probability": 0.7439
+        },
+        {
+          "word": "ना,",
+          "start_sec": 95.6,
+          "end_sec": 95.8,
+          "probability": 0.4206
+        },
+        {
+          "word": "विकल",
+          "start_sec": 95.96,
+          "end_sec": 96.26,
+          "probability": 0.7523
+        },
+        {
+          "word": "इसे",
+          "start_sec": 96.26,
+          "end_sec": 96.72,
+          "probability": 0.4156
+        },
+        {
+          "word": "लिए",
+          "start_sec": 96.72,
+          "end_sec": 96.82,
+          "probability": 0.6974
+        },
+        {
+          "word": "रहां",
+          "start_sec": 96.82,
+          "end_sec": 97.2,
+          "probability": 0.5296
+        },
+        {
+          "word": "से",
+          "start_sec": 97.2,
+          "end_sec": 97.38,
+          "probability": 0.2568
+        },
+        {
+          "word": "भाए",
+          "start_sec": 97.38,
+          "end_sec": 97.56,
+          "probability": 0.6414
+        },
+        {
+          "word": "बाए",
+          "start_sec": 97.56,
+          "end_sec": 97.96,
+          "probability": 0.6322
+        },
+        {
+          "word": "बुस",
+          "start_sec": 97.96,
+          "end_sec": 98.28,
+          "probability": 0.5059
+        },
+        {
+          "word": "अच्छार",
+          "start_sec": 98.28,
+          "end_sec": 99.38,
+          "probability": 0.4226
+        },
+        {
+          "word": "ने",
+          "start_sec": 99.38,
+          "end_sec": 99.5,
+          "probability": 0.755
+        },
+        {
+          "word": "मुझला,",
+          "start_sec": 99.5,
+          "end_sec": 99.94,
+          "probability": 0.4964
+        },
+        {
+          "word": "इन",
+          "start_sec": 100.28,
+          "end_sec": 100.46,
+          "probability": 0.5195
+        },
+        {
+          "word": "सब",
+          "start_sec": 100.46,
+          "end_sec": 100.64,
+          "probability": 0.8488
+        },
+        {
+          "word": "चीजों",
+          "start_sec": 100.64,
+          "end_sec": 101.0,
+          "probability": 0.6667
+        },
+        {
+          "word": "के",
+          "start_sec": 101.0,
+          "end_sec": 101.0,
+          "probability": 0.463
+        },
+        {
+          "word": "आने",
+          "start_sec": 101.0,
+          "end_sec": 101.16,
+          "probability": 0.8149
+        },
+        {
+          "word": "कि",
+          "start_sec": 101.16,
+          "end_sec": 101.26,
+          "probability": 0.4934
+        },
+        {
+          "word": "आप",
+          "start_sec": 101.26,
+          "end_sec": 101.34,
+          "probability": 0.5145
+        },
+        {
+          "word": "चलना",
+          "start_sec": 101.34,
+          "end_sec": 101.88,
+          "probability": 0.7458
+        },
+        {
+          "word": "पिरना",
+          "start_sec": 101.88,
+          "end_sec": 102.24,
+          "probability": 0.7458
+        },
+        {
+          "word": "चोर",
+          "start_sec": 102.24,
+          "end_sec": 102.54,
+          "probability": 0.7414
+        },
+        {
+          "word": "दी",
+          "start_sec": 102.54,
+          "end_sec": 102.72,
+          "probability": 0.6548
+        },
+        {
+          "word": "है,",
+          "start_sec": 102.72,
+          "end_sec": 102.84,
+          "probability": 0.6543
+        },
+        {
+          "word": "सिर",
+          "start_sec": 103.3,
+          "end_sec": 103.68,
+          "probability": 0.5723
+        },
+        {
+          "word": "वो",
+          "start_sec": 103.68,
+          "end_sec": 104.38,
+          "probability": 0.4574
+        },
+        {
+          "word": "बहरो",
+          "start_sec": 104.38,
+          "end_sec": 104.7,
+          "probability": 0.7972
+        },
+        {
+          "word": "से",
+          "start_sec": 104.7,
+          "end_sec": 104.86,
+          "probability": 0.8579
+        },
+        {
+          "word": "बेड",
+          "start_sec": 104.86,
+          "end_sec": 105.06,
+          "probability": 0.5351
+        },
+        {
+          "word": "ग",
+          "start_sec": 105.06,
+          "end_sec": 116.52,
+          "probability": 0.4263
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start_sec": 116.52,
+      "end_sec": 135.34,
+      "text": "त्राम्स्पोटा दूर जाने गरा में साएकिलिं करनी ची ताके आमारे वो हैल्प के लेए भी अच्छी रहती है, लेकि सब को पास अच्छार है के तुम समच्छों विस से भी होता ना, एक से हमारी बोडी भी हल्दी लेगी, और हम ना जो यह भिजली, भिजली को यतना �",
+      "avg_logprob": -0.4594,
+      "no_speech_prob": 0.3384,
+      "words": [
+        {
+          "word": "त्राम्स्पोटा",
+          "start_sec": 116.52,
+          "end_sec": 117.26,
+          "probability": 0.1764
+        },
+        {
+          "word": "दूर",
+          "start_sec": 117.26,
+          "end_sec": 117.56,
+          "probability": 0.5116
+        },
+        {
+          "word": "जाने",
+          "start_sec": 117.56,
+          "end_sec": 117.88,
+          "probability": 0.6035
+        },
+        {
+          "word": "गरा",
+          "start_sec": 117.88,
+          "end_sec": 118.06,
+          "probability": 0.3975
+        },
+        {
+          "word": "में",
+          "start_sec": 118.06,
+          "end_sec": 118.1,
+          "probability": 0.62
+        },
+        {
+          "word": "साएकिलिं",
+          "start_sec": 118.1,
+          "end_sec": 118.46,
+          "probability": 0.5791
+        },
+        {
+          "word": "करनी",
+          "start_sec": 118.46,
+          "end_sec": 118.74,
+          "probability": 0.6993
+        },
+        {
+          "word": "ची",
+          "start_sec": 118.74,
+          "end_sec": 118.86,
+          "probability": 0.4823
+        },
+        {
+          "word": "ताके",
+          "start_sec": 118.86,
+          "end_sec": 119.14,
+          "probability": 0.4026
+        },
+        {
+          "word": "आमारे",
+          "start_sec": 119.14,
+          "end_sec": 119.42,
+          "probability": 0.6629
+        },
+        {
+          "word": "वो",
+          "start_sec": 119.42,
+          "end_sec": 119.56,
+          "probability": 0.6859
+        },
+        {
+          "word": "हैल्प",
+          "start_sec": 119.56,
+          "end_sec": 119.9,
+          "probability": 0.549
+        },
+        {
+          "word": "के",
+          "start_sec": 119.9,
+          "end_sec": 120.04,
+          "probability": 0.7795
+        },
+        {
+          "word": "लेए",
+          "start_sec": 120.04,
+          "end_sec": 120.18,
+          "probability": 0.7135
+        },
+        {
+          "word": "भी",
+          "start_sec": 120.18,
+          "end_sec": 120.24,
+          "probability": 0.6168
+        },
+        {
+          "word": "अच्छी",
+          "start_sec": 120.24,
+          "end_sec": 120.56,
+          "probability": 0.7841
+        },
+        {
+          "word": "रहती",
+          "start_sec": 120.56,
+          "end_sec": 120.92,
+          "probability": 0.7408
+        },
+        {
+          "word": "है,",
+          "start_sec": 120.92,
+          "end_sec": 121.04,
+          "probability": 0.8977
+        },
+        {
+          "word": "लेकि",
+          "start_sec": 121.34,
+          "end_sec": 121.8,
+          "probability": 0.6678
+        },
+        {
+          "word": "सब",
+          "start_sec": 121.8,
+          "end_sec": 122.02,
+          "probability": 0.5271
+        },
+        {
+          "word": "को",
+          "start_sec": 122.02,
+          "end_sec": 122.18,
+          "probability": 0.8245
+        },
+        {
+          "word": "पास",
+          "start_sec": 122.18,
+          "end_sec": 122.44,
+          "probability": 0.5818
+        },
+        {
+          "word": "अच्छार",
+          "start_sec": 122.44,
+          "end_sec": 122.98,
+          "probability": 0.5308
+        },
+        {
+          "word": "है",
+          "start_sec": 122.98,
+          "end_sec": 123.04,
+          "probability": 0.5742
+        },
+        {
+          "word": "के",
+          "start_sec": 123.04,
+          "end_sec": 123.38,
+          "probability": 0.7568
+        },
+        {
+          "word": "तुम",
+          "start_sec": 123.38,
+          "end_sec": 125.02,
+          "probability": 0.6386
+        },
+        {
+          "word": "समच्छों",
+          "start_sec": 125.02,
+          "end_sec": 125.4,
+          "probability": 0.5865
+        },
+        {
+          "word": "विस",
+          "start_sec": 125.4,
+          "end_sec": 125.86,
+          "probability": 0.4827
+        },
+        {
+          "word": "से",
+          "start_sec": 125.86,
+          "end_sec": 125.98,
+          "probability": 0.5053
+        },
+        {
+          "word": "भी",
+          "start_sec": 125.98,
+          "end_sec": 126.12,
+          "probability": 0.3524
+        },
+        {
+          "word": "होता",
+          "start_sec": 126.12,
+          "end_sec": 126.4,
+          "probability": 0.7232
+        },
+        {
+          "word": "ना,",
+          "start_sec": 126.4,
+          "end_sec": 126.82,
+          "probability": 0.5747
+        },
+        {
+          "word": "एक",
+          "start_sec": 127.08,
+          "end_sec": 127.18,
+          "probability": 0.65
+        },
+        {
+          "word": "से",
+          "start_sec": 127.18,
+          "end_sec": 127.8,
+          "probability": 0.907
+        },
+        {
+          "word": "हमारी",
+          "start_sec": 127.8,
+          "end_sec": 128.26,
+          "probability": 0.7374
+        },
+        {
+          "word": "बोडी",
+          "start_sec": 128.26,
+          "end_sec": 128.58,
+          "probability": 0.688
+        },
+        {
+          "word": "भी",
+          "start_sec": 128.58,
+          "end_sec": 128.72,
+          "probability": 0.896
+        },
+        {
+          "word": "हल्दी",
+          "start_sec": 128.72,
+          "end_sec": 129.02,
+          "probability": 0.7372
+        },
+        {
+          "word": "लेगी,",
+          "start_sec": 129.02,
+          "end_sec": 129.4,
+          "probability": 0.7576
+        },
+        {
+          "word": "और",
+          "start_sec": 129.88,
+          "end_sec": 130.18,
+          "probability": 0.6105
+        },
+        {
+          "word": "हम",
+          "start_sec": 130.18,
+          "end_sec": 130.42,
+          "probability": 0.8604
+        },
+        {
+          "word": "ना",
+          "start_sec": 130.42,
+          "end_sec": 130.68,
+          "probability": 0.8153
+        },
+        {
+          "word": "जो",
+          "start_sec": 130.68,
+          "end_sec": 130.9,
+          "probability": 0.8092
+        },
+        {
+          "word": "यह",
+          "start_sec": 130.9,
+          "end_sec": 131.22,
+          "probability": 0.5324
+        },
+        {
+          "word": "भिजली,",
+          "start_sec": 131.22,
+          "end_sec": 132.06,
+          "probability": 0.7749
+        },
+        {
+          "word": "भिजली",
+          "start_sec": 132.34,
+          "end_sec": 132.98,
+          "probability": 0.9119
+        },
+        {
+          "word": "को",
+          "start_sec": 132.98,
+          "end_sec": 133.18,
+          "probability": 0.9651
+        },
+        {
+          "word": "यतना",
+          "start_sec": 133.18,
+          "end_sec": 133.46,
+          "probability": 0.632
+        },
+        {
+          "word": "�",
+          "start_sec": 133.46,
+          "end_sec": 135.34,
+          "probability": 0.9185
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start_sec": 149.2,
+      "end_sec": 154.16,
+      "text": "वैख क्र नी, वो क्यमारी मिज और mein, bhoi na yaar",
+      "avg_logprob": -2.8427,
+      "no_speech_prob": 0.4587,
+      "words": [
+        {
+          "word": "वैख",
+          "start_sec": 149.2,
+          "end_sec": 150.02,
+          "probability": 0.2267
+        },
+        {
+          "word": "क्र",
+          "start_sec": 150.02,
+          "end_sec": 150.84,
+          "probability": 0.1689
+        },
+        {
+          "word": "नी,",
+          "start_sec": 150.84,
+          "end_sec": 151.12,
+          "probability": 0.0323
+        },
+        {
+          "word": "वो",
+          "start_sec": 151.12,
+          "end_sec": 151.5,
+          "probability": 0.3025
+        },
+        {
+          "word": "क्यमारी",
+          "start_sec": 151.5,
+          "end_sec": 151.68,
+          "probability": 0.1401
+        },
+        {
+          "word": "मिज",
+          "start_sec": 151.68,
+          "end_sec": 152.16,
+          "probability": 0.1232
+        },
+        {
+          "word": "और",
+          "start_sec": 152.16,
+          "end_sec": 152.5,
+          "probability": 0.3272
+        },
+        {
+          "word": "mein,",
+          "start_sec": 152.5,
+          "end_sec": 152.58,
+          "probability": 0.0
+        },
+        {
+          "word": "bhoi",
+          "start_sec": 153.3,
+          "end_sec": 153.52,
+          "probability": 0.0969
+        },
+        {
+          "word": "na",
+          "start_sec": 153.52,
+          "end_sec": 153.72,
+          "probability": 0.3696
+        },
+        {
+          "word": "yaar",
+          "start_sec": 153.72,
+          "end_sec": 154.16,
+          "probability": 0.5948
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start_sec": 156.64,
+      "end_sec": 160.08,
+      "text": "अच् shore fita e",
+      "avg_logprob": -2.8427,
+      "no_speech_prob": 0.4587,
+      "words": [
+        {
+          "word": "अच्",
+          "start_sec": 156.64,
+          "end_sec": 157.46,
+          "probability": 0.3947
+        },
+        {
+          "word": "shore",
+          "start_sec": 157.46,
+          "end_sec": 157.6,
+          "probability": 0.0
+        },
+        {
+          "word": "fita",
+          "start_sec": 157.6,
+          "end_sec": 159.84,
+          "probability": 0.0019
+        },
+        {
+          "word": "e",
+          "start_sec": 159.84,
+          "end_sec": 160.08,
+          "probability": 0.0009
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start_sec": 161.56,
+      "end_sec": 165.32,
+      "text": "ऑप 10% grupा का पाक च्छक रेता,ależy थोा वै में वट रवत हैं, टैकि लोगéo साँ ज्पा की अप्रा ausa tha kige de wanna",
+      "avg_logprob": -2.8427,
+      "no_speech_prob": 0.4587,
+      "words": [
+        {
+          "word": "ऑप",
+          "start_sec": 161.56,
+          "end_sec": 162.38,
+          "probability": 0.1583
+        },
+        {
+          "word": "10",
+          "start_sec": 162.38,
+          "end_sec": 162.98,
+          "probability": 0.0
+        },
+        {
+          "word": "%",
+          "start_sec": 162.98,
+          "end_sec": 163.08,
+          "probability": 0.0244
+        },
+        {
+          "word": "grupा",
+          "start_sec": 163.08,
+          "end_sec": 165.32,
+          "probability": 0.0002
+        },
+        {
+          "word": "का",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.0853
+        },
+        {
+          "word": "पाक",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.172
+        },
+        {
+          "word": "च्छक",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.2094
+        },
+        {
+          "word": "रेता",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.1218
+        },
+        {
+          "word": ",ależy",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.0259
+        },
+        {
+          "word": "थोा",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.1124
+        },
+        {
+          "word": "वै",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.2691
+        },
+        {
+          "word": "में",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.3774
+        },
+        {
+          "word": "वट",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.1402
+        },
+        {
+          "word": "रवत",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.0991
+        },
+        {
+          "word": "हैं,",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.3141
+        },
+        {
+          "word": "टैकि",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.2827
+        },
+        {
+          "word": "लोगéo",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.3714
+        },
+        {
+          "word": "साँ",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.4049
+        },
+        {
+          "word": "ज्पा",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.2214
+        },
+        {
+          "word": "की",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.0499
+        },
+        {
+          "word": "अप्रा",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.3254
+        },
+        {
+          "word": "ausa",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.0802
+        },
+        {
+          "word": "tha",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.0018
+        },
+        {
+          "word": "kige",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.1134
+        },
+        {
+          "word": "de",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.0003
+        },
+        {
+          "word": "wannaव",
+          "start_sec": 165.32,
+          "end_sec": 165.32,
+          "probability": 0.0369
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start_sec": 195.38,
+      "end_sec": 198.28,
+      "text": "यह आँज़ा इसा हो सकता यह अंजो कर रहे हैं",
+      "avg_logprob": -0.8573,
+      "no_speech_prob": 0.4792,
+      "words": [
+        {
+          "word": "यह",
+          "start_sec": 195.38,
+          "end_sec": 195.98,
+          "probability": 0.3952
+        },
+        {
+          "word": "आँज़ा",
+          "start_sec": 195.98,
+          "end_sec": 196.14,
+          "probability": 0.4006
+        },
+        {
+          "word": "इसा",
+          "start_sec": 196.14,
+          "end_sec": 196.14,
+          "probability": 0.2138
+        },
+        {
+          "word": "हो",
+          "start_sec": 196.14,
+          "end_sec": 196.68,
+          "probability": 0.6187
+        },
+        {
+          "word": "सकता",
+          "start_sec": 196.68,
+          "end_sec": 197.1,
+          "probability": 0.7821
+        },
+        {
+          "word": "यह",
+          "start_sec": 197.1,
+          "end_sec": 197.18,
+          "probability": 0.5345
+        },
+        {
+          "word": "अंजो",
+          "start_sec": 197.18,
+          "end_sec": 197.5,
+          "probability": 0.3891
+        },
+        {
+          "word": "कर",
+          "start_sec": 197.5,
+          "end_sec": 197.74,
+          "probability": 0.8162
+        },
+        {
+          "word": "रहे",
+          "start_sec": 197.74,
+          "end_sec": 197.94,
+          "probability": 0.7412
+        },
+        {
+          "word": "हैं",
+          "start_sec": 197.94,
+          "end_sec": 198.28,
+          "probability": 0.7539
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start_sec": 198.28,
+      "end_sec": 200.74,
+      "text": "पानी फ़िद ग़ी भी लीग के पीटे हैं",
+      "avg_logprob": -0.8573,
+      "no_speech_prob": 0.4792,
+      "words": [
+        {
+          "word": "पानी",
+          "start_sec": 198.28,
+          "end_sec": 198.74,
+          "probability": 0.734
+        },
+        {
+          "word": "फ़िद",
+          "start_sec": 198.74,
+          "end_sec": 199.56,
+          "probability": 0.4531
+        },
+        {
+          "word": "ग़ी",
+          "start_sec": 199.56,
+          "end_sec": 199.68,
+          "probability": 0.3203
+        },
+        {
+          "word": "भी",
+          "start_sec": 199.68,
+          "end_sec": 199.68,
+          "probability": 0.4367
+        },
+        {
+          "word": "लीग",
+          "start_sec": 199.68,
+          "end_sec": 199.68,
+          "probability": 0.3676
+        },
+        {
+          "word": "के",
+          "start_sec": 199.68,
+          "end_sec": 199.72,
+          "probability": 0.4027
+        },
+        {
+          "word": "पीटे",
+          "start_sec": 199.72,
+          "end_sec": 200.14,
+          "probability": 0.7968
+        },
+        {
+          "word": "हैं",
+          "start_sec": 200.14,
+          "end_sec": 200.74,
+          "probability": 0.7165
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start_sec": 200.74,
+      "end_sec": 204.86,
+      "text": "यह पीटे हैं वाँ यह आप साहस कि मबला लोगषेशऩ भी करिदनी पड़ेगी",
+      "avg_logprob": -0.8573,
+      "no_speech_prob": 0.4792,
+      "words": [
+        {
+          "word": "यह",
+          "start_sec": 200.74,
+          "end_sec": 200.76,
+          "probability": 0.586
+        },
+        {
+          "word": "पीटे",
+          "start_sec": 200.76,
+          "end_sec": 201.38,
+          "probability": 0.7837
+        },
+        {
+          "word": "हैं",
+          "start_sec": 201.38,
+          "end_sec": 201.66,
+          "probability": 0.8805
+        },
+        {
+          "word": "वाँ",
+          "start_sec": 201.66,
+          "end_sec": 201.66,
+          "probability": 0.4354
+        },
+        {
+          "word": "यह",
+          "start_sec": 201.66,
+          "end_sec": 201.66,
+          "probability": 0.5178
+        },
+        {
+          "word": "आप",
+          "start_sec": 201.66,
+          "end_sec": 201.82,
+          "probability": 0.5958
+        },
+        {
+          "word": "साहस",
+          "start_sec": 201.82,
+          "end_sec": 202.4,
+          "probability": 0.5433
+        },
+        {
+          "word": "कि",
+          "start_sec": 202.4,
+          "end_sec": 202.56,
+          "probability": 0.2662
+        },
+        {
+          "word": "मबला",
+          "start_sec": 202.56,
+          "end_sec": 202.9,
+          "probability": 0.2889
+        },
+        {
+          "word": "लोगषेशऩ",
+          "start_sec": 202.9,
+          "end_sec": 203.98,
+          "probability": 0.3102
+        },
+        {
+          "word": "भी",
+          "start_sec": 203.98,
+          "end_sec": 204.06,
+          "probability": 0.7525
+        },
+        {
+          "word": "करिदनी",
+          "start_sec": 204.06,
+          "end_sec": 204.46,
+          "probability": 0.5636
+        },
+        {
+          "word": "पड़ेगी",
+          "start_sec": 204.46,
+          "end_sec": 204.86,
+          "probability": 0.7691
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start_sec": 204.86,
+      "end_sec": 208.8,
+      "text": "तो क्या मधला इस जिन्दा के काँ आम ने खुद सब बरभात कर दिया है",
+      "avg_logprob": -0.8573,
+      "no_speech_prob": 0.4792,
+      "words": [
+        {
+          "word": "तो",
+          "start_sec": 204.86,
+          "end_sec": 205.02,
+          "probability": 0.7524
+        },
+        {
+          "word": "क्या",
+          "start_sec": 205.02,
+          "end_sec": 205.32,
+          "probability": 0.8253
+        },
+        {
+          "word": "मधला",
+          "start_sec": 205.32,
+          "end_sec": 205.82,
+          "probability": 0.4714
+        },
+        {
+          "word": "इस",
+          "start_sec": 205.82,
+          "end_sec": 206.38,
+          "probability": 0.7892
+        },
+        {
+          "word": "जिन्दा",
+          "start_sec": 206.38,
+          "end_sec": 206.72,
+          "probability": 0.7291
+        },
+        {
+          "word": "के",
+          "start_sec": 206.72,
+          "end_sec": 206.84,
+          "probability": 0.4659
+        },
+        {
+          "word": "काँ",
+          "start_sec": 206.84,
+          "end_sec": 207.14,
+          "probability": 0.6066
+        },
+        {
+          "word": "आम",
+          "start_sec": 207.14,
+          "end_sec": 207.18,
+          "probability": 0.2583
+        },
+        {
+          "word": "ने",
+          "start_sec": 207.18,
+          "end_sec": 207.34,
+          "probability": 0.7401
+        },
+        {
+          "word": "खुद",
+          "start_sec": 207.34,
+          "end_sec": 207.54,
+          "probability": 0.6631
+        },
+        {
+          "word": "सब",
+          "start_sec": 207.54,
+          "end_sec": 207.72,
+          "probability": 0.889
+        },
+        {
+          "word": "बरभात",
+          "start_sec": 207.72,
+          "end_sec": 208.16,
+          "probability": 0.6679
+        },
+        {
+          "word": "कर",
+          "start_sec": 208.16,
+          "end_sec": 208.36,
+          "probability": 0.9211
+        },
+        {
+          "word": "दिया",
+          "start_sec": 208.36,
+          "end_sec": 208.66,
+          "probability": 0.7877
+        },
+        {
+          "word": "है",
+          "start_sec": 208.66,
+          "end_sec": 208.8,
+          "probability": 0.9053
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start_sec": 208.8,
+      "end_sec": 219.12,
+      "text": "फमें जो दोई साब तराम्पोर्त्स की प्रणें बहुत तेदें ची।",
+      "avg_logprob": -1.7244,
+      "no_speech_prob": 0.1481,
+      "words": [
+        {
+          "word": "फमें",
+          "start_sec": 208.8,
+          "end_sec": 209.12,
+          "probability": 0.3216
+        },
+        {
+          "word": "जो",
+          "start_sec": 209.12,
+          "end_sec": 209.2,
+          "probability": 0.5933
+        },
+        {
+          "word": "दोई",
+          "start_sec": 209.2,
+          "end_sec": 209.32,
+          "probability": 0.2943
+        },
+        {
+          "word": "साब",
+          "start_sec": 209.32,
+          "end_sec": 209.5,
+          "probability": 0.4711
+        },
+        {
+          "word": "तराम्पोर्त्स",
+          "start_sec": 209.5,
+          "end_sec": 210.48,
+          "probability": 0.3864
+        },
+        {
+          "word": "की",
+          "start_sec": 210.48,
+          "end_sec": 210.64,
+          "probability": 0.4233
+        },
+        {
+          "word": "प्रणें",
+          "start_sec": 210.64,
+          "end_sec": 211.32,
+          "probability": 0.2592
+        },
+        {
+          "word": "बहुत",
+          "start_sec": 211.32,
+          "end_sec": 212.18,
+          "probability": 0.3964
+        },
+        {
+          "word": "तेदें",
+          "start_sec": 212.18,
+          "end_sec": 218.74,
+          "probability": 0.1474
+        },
+        {
+          "word": "ची।",
+          "start_sec": 218.74,
+          "end_sec": 219.12,
+          "probability": 0.3078
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start_sec": 219.12,
+      "end_sec": 249.1,
+      "text": "पैरो का यूँस करना जीस से हमारी हैक्त भी अच्ची रही लिए से हमारे जो है क्लामिट के पे भी अपनी पड़े का पोलूँशन भी नहीं होगा हर चीस में जो हर बैनिपिट से जो देका जाए तो गर आमन कुछ अच्ची सीजो को देखेंगे अच्ची चरीके से तो बैन",
+      "avg_logprob": -0.4456,
+      "no_speech_prob": 0.8242,
+      "words": [
+        {
+          "word": "पैरो",
+          "start_sec": 219.12,
+          "end_sec": 219.52,
+          "probability": 0.4993
+        },
+        {
+          "word": "का",
+          "start_sec": 219.52,
+          "end_sec": 219.66,
+          "probability": 0.4001
+        },
+        {
+          "word": "यूँस",
+          "start_sec": 219.66,
+          "end_sec": 219.92,
+          "probability": 0.573
+        },
+        {
+          "word": "करना",
+          "start_sec": 219.92,
+          "end_sec": 220.22,
+          "probability": 0.8464
+        },
+        {
+          "word": "जीस",
+          "start_sec": 220.22,
+          "end_sec": 220.44,
+          "probability": 0.5754
+        },
+        {
+          "word": "से",
+          "start_sec": 220.44,
+          "end_sec": 220.54,
+          "probability": 0.4258
+        },
+        {
+          "word": "हमारी",
+          "start_sec": 220.54,
+          "end_sec": 220.78,
+          "probability": 0.5768
+        },
+        {
+          "word": "हैक्त",
+          "start_sec": 220.78,
+          "end_sec": 221.08,
+          "probability": 0.5915
+        },
+        {
+          "word": "भी",
+          "start_sec": 221.08,
+          "end_sec": 221.2,
+          "probability": 0.813
+        },
+        {
+          "word": "अच्ची",
+          "start_sec": 221.2,
+          "end_sec": 221.5,
+          "probability": 0.7365
+        },
+        {
+          "word": "रही",
+          "start_sec": 221.5,
+          "end_sec": 221.7,
+          "probability": 0.861
+        },
+        {
+          "word": "लिए",
+          "start_sec": 221.7,
+          "end_sec": 221.8,
+          "probability": 0.5969
+        },
+        {
+          "word": "से",
+          "start_sec": 221.8,
+          "end_sec": 222.08,
+          "probability": 0.5521
+        },
+        {
+          "word": "हमारे",
+          "start_sec": 222.08,
+          "end_sec": 222.38,
+          "probability": 0.8818
+        },
+        {
+          "word": "जो",
+          "start_sec": 222.38,
+          "end_sec": 222.9,
+          "probability": 0.5146
+        },
+        {
+          "word": "है",
+          "start_sec": 222.9,
+          "end_sec": 223.0,
+          "probability": 0.5756
+        },
+        {
+          "word": "क्लामिट",
+          "start_sec": 223.0,
+          "end_sec": 223.46,
+          "probability": 0.5457
+        },
+        {
+          "word": "के",
+          "start_sec": 223.46,
+          "end_sec": 223.64,
+          "probability": 0.7092
+        },
+        {
+          "word": "पे",
+          "start_sec": 223.64,
+          "end_sec": 223.86,
+          "probability": 0.8055
+        },
+        {
+          "word": "भी",
+          "start_sec": 223.86,
+          "end_sec": 224.02,
+          "probability": 0.568
+        },
+        {
+          "word": "अपनी",
+          "start_sec": 224.02,
+          "end_sec": 224.38,
+          "probability": 0.5655
+        },
+        {
+          "word": "पड़े",
+          "start_sec": 224.38,
+          "end_sec": 224.58,
+          "probability": 0.6784
+        },
+        {
+          "word": "का",
+          "start_sec": 224.58,
+          "end_sec": 224.7,
+          "probability": 0.5953
+        },
+        {
+          "word": "पोलूँशन",
+          "start_sec": 224.7,
+          "end_sec": 225.3,
+          "probability": 0.6409
+        },
+        {
+          "word": "भी",
+          "start_sec": 225.3,
+          "end_sec": 225.44,
+          "probability": 0.8747
+        },
+        {
+          "word": "नहीं",
+          "start_sec": 225.44,
+          "end_sec": 225.72,
+          "probability": 0.9469
+        },
+        {
+          "word": "होगा",
+          "start_sec": 225.72,
+          "end_sec": 225.96,
+          "probability": 0.8525
+        },
+        {
+          "word": "हर",
+          "start_sec": 225.96,
+          "end_sec": 226.22,
+          "probability": 0.5665
+        },
+        {
+          "word": "चीस",
+          "start_sec": 226.22,
+          "end_sec": 226.46,
+          "probability": 0.7238
+        },
+        {
+          "word": "में",
+          "start_sec": 226.46,
+          "end_sec": 226.58,
+          "probability": 0.8301
+        },
+        {
+          "word": "जो",
+          "start_sec": 226.58,
+          "end_sec": 226.72,
+          "probability": 0.7248
+        },
+        {
+          "word": "हर",
+          "start_sec": 226.72,
+          "end_sec": 226.84,
+          "probability": 0.7144
+        },
+        {
+          "word": "बैनिपिट",
+          "start_sec": 226.84,
+          "end_sec": 227.38,
+          "probability": 0.6528
+        },
+        {
+          "word": "से",
+          "start_sec": 227.38,
+          "end_sec": 227.54,
+          "probability": 0.772
+        },
+        {
+          "word": "जो",
+          "start_sec": 227.54,
+          "end_sec": 227.66,
+          "probability": 0.7362
+        },
+        {
+          "word": "देका",
+          "start_sec": 227.66,
+          "end_sec": 227.98,
+          "probability": 0.7976
+        },
+        {
+          "word": "जाए",
+          "start_sec": 227.98,
+          "end_sec": 228.14,
+          "probability": 0.658
+        },
+        {
+          "word": "तो",
+          "start_sec": 228.14,
+          "end_sec": 228.26,
+          "probability": 0.8455
+        },
+        {
+          "word": "गर",
+          "start_sec": 228.26,
+          "end_sec": 228.4,
+          "probability": 0.7928
+        },
+        {
+          "word": "आमन",
+          "start_sec": 228.4,
+          "end_sec": 228.6,
+          "probability": 0.4868
+        },
+        {
+          "word": "कुछ",
+          "start_sec": 228.6,
+          "end_sec": 229.04,
+          "probability": 0.6999
+        },
+        {
+          "word": "अच्ची",
+          "start_sec": 229.04,
+          "end_sec": 229.42,
+          "probability": 0.821
+        },
+        {
+          "word": "सीजो",
+          "start_sec": 229.42,
+          "end_sec": 229.68,
+          "probability": 0.6407
+        },
+        {
+          "word": "को",
+          "start_sec": 229.68,
+          "end_sec": 229.88,
+          "probability": 0.856
+        },
+        {
+          "word": "देखेंगे",
+          "start_sec": 229.88,
+          "end_sec": 230.7,
+          "probability": 0.7283
+        },
+        {
+          "word": "अच्ची",
+          "start_sec": 230.7,
+          "end_sec": 231.04,
+          "probability": 0.8511
+        },
+        {
+          "word": "चरीके",
+          "start_sec": 231.04,
+          "end_sec": 231.56,
+          "probability": 0.5813
+        },
+        {
+          "word": "से",
+          "start_sec": 231.56,
+          "end_sec": 231.66,
+          "probability": 0.9504
+        },
+        {
+          "word": "तो",
+          "start_sec": 231.66,
+          "end_sec": 231.86,
+          "probability": 0.7347
+        },
+        {
+          "word": "बैन",
+          "start_sec": 231.86,
+          "end_sec": 249.1,
+          "probability": 0.9091
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start_sec": 249.1,
+      "end_sec": 251.72,
+      "text": "बोत सरी चिज़ को है अमारे लिए अपकतिप रहेगा",
+      "avg_logprob": -0.6798,
+      "no_speech_prob": 0.0673,
+      "words": [
+        {
+          "word": "बोत",
+          "start_sec": 249.1,
+          "end_sec": 249.24,
+          "probability": 0.2207
+        },
+        {
+          "word": "सरी",
+          "start_sec": 249.24,
+          "end_sec": 249.5,
+          "probability": 0.5688
+        },
+        {
+          "word": "चिज़",
+          "start_sec": 249.5,
+          "end_sec": 249.74,
+          "probability": 0.6111
+        },
+        {
+          "word": "को",
+          "start_sec": 249.74,
+          "end_sec": 250.0,
+          "probability": 0.1452
+        },
+        {
+          "word": "है",
+          "start_sec": 250.0,
+          "end_sec": 250.1,
+          "probability": 0.2222
+        },
+        {
+          "word": "अमारे",
+          "start_sec": 250.1,
+          "end_sec": 250.48,
+          "probability": 0.3106
+        },
+        {
+          "word": "लिए",
+          "start_sec": 250.48,
+          "end_sec": 250.64,
+          "probability": 0.8055
+        },
+        {
+          "word": "अपकतिप",
+          "start_sec": 250.64,
+          "end_sec": 251.32,
+          "probability": 0.4624
+        },
+        {
+          "word": "रहेगा",
+          "start_sec": 251.32,
+          "end_sec": 251.72,
+          "probability": 0.8781
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start_sec": 251.72,
+      "end_sec": 254.36,
+      "text": "मिजद को में बोत सरी चिज़ो में जो हमें थी",
+      "avg_logprob": -0.6798,
+      "no_speech_prob": 0.0673,
+      "words": [
+        {
+          "word": "मिजद",
+          "start_sec": 251.72,
+          "end_sec": 251.92,
+          "probability": 0.1856
+        },
+        {
+          "word": "को",
+          "start_sec": 251.92,
+          "end_sec": 252.62,
+          "probability": 0.3433
+        },
+        {
+          "word": "में",
+          "start_sec": 252.62,
+          "end_sec": 252.7,
+          "probability": 0.448
+        },
+        {
+          "word": "बोत",
+          "start_sec": 252.7,
+          "end_sec": 252.98,
+          "probability": 0.741
+        },
+        {
+          "word": "सरी",
+          "start_sec": 252.98,
+          "end_sec": 253.22,
+          "probability": 0.9588
+        },
+        {
+          "word": "चिज़ो",
+          "start_sec": 253.22,
+          "end_sec": 253.52,
+          "probability": 0.8415
+        },
+        {
+          "word": "में",
+          "start_sec": 253.52,
+          "end_sec": 253.64,
+          "probability": 0.7814
+        },
+        {
+          "word": "जो",
+          "start_sec": 253.64,
+          "end_sec": 253.74,
+          "probability": 0.6243
+        },
+        {
+          "word": "हमें",
+          "start_sec": 253.74,
+          "end_sec": 254.24,
+          "probability": 0.7474
+        },
+        {
+          "word": "थी",
+          "start_sec": 254.24,
+          "end_sec": 254.36,
+          "probability": 0.0871
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start_sec": 254.36,
+      "end_sec": 256.74,
+      "text": "सब बोट मिलेगा के हाए पोलूँशन नहीं होगा",
+      "avg_logprob": -0.6798,
+      "no_speech_prob": 0.0673,
+      "words": [
+        {
+          "word": "सब",
+          "start_sec": 254.36,
+          "end_sec": 254.52,
+          "probability": 0.725
+        },
+        {
+          "word": "बोट",
+          "start_sec": 254.52,
+          "end_sec": 254.68,
+          "probability": 0.3686
+        },
+        {
+          "word": "मिलेगा",
+          "start_sec": 254.68,
+          "end_sec": 255.08,
+          "probability": 0.8873
+        },
+        {
+          "word": "के",
+          "start_sec": 255.08,
+          "end_sec": 255.24,
+          "probability": 0.4491
+        },
+        {
+          "word": "हाए",
+          "start_sec": 255.24,
+          "end_sec": 255.42,
+          "probability": 0.469
+        },
+        {
+          "word": "पोलूँशन",
+          "start_sec": 255.42,
+          "end_sec": 256.04,
+          "probability": 0.5829
+        },
+        {
+          "word": "नहीं",
+          "start_sec": 256.04,
+          "end_sec": 256.44,
+          "probability": 0.9319
+        },
+        {
+          "word": "होगा",
+          "start_sec": 256.44,
+          "end_sec": 256.74,
+          "probability": 0.9065
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start_sec": 256.74,
+      "end_sec": 260.12,
+      "text": "या तुम से ही भोड रही हो, पर मेरे इसाब से पते है जो और नाच्ची है",
+      "avg_logprob": -0.6798,
+      "no_speech_prob": 0.0673,
+      "words": [
+        {
+          "word": "या",
+          "start_sec": 256.74,
+          "end_sec": 256.94,
+          "probability": 0.6764
+        },
+        {
+          "word": "तुम",
+          "start_sec": 256.94,
+          "end_sec": 257.26,
+          "probability": 0.7688
+        },
+        {
+          "word": "से",
+          "start_sec": 257.26,
+          "end_sec": 257.48,
+          "probability": 0.5485
+        },
+        {
+          "word": "ही",
+          "start_sec": 257.48,
+          "end_sec": 257.54,
+          "probability": 0.2621
+        },
+        {
+          "word": "भोड",
+          "start_sec": 257.54,
+          "end_sec": 257.82,
+          "probability": 0.4682
+        },
+        {
+          "word": "रही",
+          "start_sec": 257.82,
+          "end_sec": 257.94,
+          "probability": 0.4351
+        },
+        {
+          "word": "हो,",
+          "start_sec": 257.94,
+          "end_sec": 257.94,
+          "probability": 0.7102
+        },
+        {
+          "word": "पर",
+          "start_sec": 258.04,
+          "end_sec": 258.18,
+          "probability": 0.8833
+        },
+        {
+          "word": "मेरे",
+          "start_sec": 258.18,
+          "end_sec": 258.56,
+          "probability": 0.9213
+        },
+        {
+          "word": "इसाब",
+          "start_sec": 258.56,
+          "end_sec": 258.88,
+          "probability": 0.6394
+        },
+        {
+          "word": "से",
+          "start_sec": 258.88,
+          "end_sec": 259.0,
+          "probability": 0.7756
+        },
+        {
+          "word": "पते",
+          "start_sec": 259.0,
+          "end_sec": 259.18,
+          "probability": 0.7747
+        },
+        {
+          "word": "है",
+          "start_sec": 259.18,
+          "end_sec": 259.28,
+          "probability": 0.7905
+        },
+        {
+          "word": "जो",
+          "start_sec": 259.28,
+          "end_sec": 259.46,
+          "probability": 0.1027
+        },
+        {
+          "word": "और",
+          "start_sec": 259.46,
+          "end_sec": 259.62,
+          "probability": 0.3027
+        },
+        {
+          "word": "नाच्ची",
+          "start_sec": 259.62,
+          "end_sec": 259.96,
+          "probability": 0.3882
+        },
+        {
+          "word": "है",
+          "start_sec": 259.96,
+          "end_sec": 260.12,
+          "probability": 0.6832
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start_sec": 260.12,
+      "end_sec": 261.96,
+      "text": "जो हमारी सरकार है ना",
+      "avg_logprob": -0.6798,
+      "no_speech_prob": 0.0673,
+      "words": [
+        {
+          "word": "जो",
+          "start_sec": 260.12,
+          "end_sec": 260.72,
+          "probability": 0.3546
+        },
+        {
+          "word": "हमारी",
+          "start_sec": 260.72,
+          "end_sec": 261.12,
+          "probability": 0.6774
+        },
+        {
+          "word": "सरकार",
+          "start_sec": 261.12,
+          "end_sec": 261.68,
+          "probability": 0.9005
+        },
+        {
+          "word": "है",
+          "start_sec": 261.68,
+          "end_sec": 261.82,
+          "probability": 0.7271
+        },
+        {
+          "word": "ना",
+          "start_sec": 261.82,
+          "end_sec": 261.96,
+          "probability": 0.7808
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start_sec": 291.98,
+      "end_sec": 294.62,
+      "text": "उरबि में साटने के तो भी रहा गगै",
+      "avg_logprob": -0.8318,
+      "no_speech_prob": 0.7144,
+      "words": [
+        {
+          "word": "उरबि",
+          "start_sec": 291.98,
+          "end_sec": 292.7,
+          "probability": 0.221
+        },
+        {
+          "word": "में",
+          "start_sec": 292.7,
+          "end_sec": 292.78,
+          "probability": 0.4224
+        },
+        {
+          "word": "साटने",
+          "start_sec": 292.78,
+          "end_sec": 293.36,
+          "probability": 0.4903
+        },
+        {
+          "word": "के",
+          "start_sec": 293.36,
+          "end_sec": 293.52,
+          "probability": 0.5991
+        },
+        {
+          "word": "तो",
+          "start_sec": 293.52,
+          "end_sec": 293.68,
+          "probability": 0.6623
+        },
+        {
+          "word": "भी",
+          "start_sec": 293.68,
+          "end_sec": 293.9,
+          "probability": 0.331
+        },
+        {
+          "word": "रहा",
+          "start_sec": 293.9,
+          "end_sec": 294.26,
+          "probability": 0.3976
+        },
+        {
+          "word": "गगै",
+          "start_sec": 294.26,
+          "end_sec": 294.62,
+          "probability": 0.1396
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start_sec": 294.62,
+      "end_sec": 297.08,
+      "text": "बास बाते करते जा एएंगे",
+      "avg_logprob": -0.8318,
+      "no_speech_prob": 0.7144,
+      "words": [
+        {
+          "word": "बास",
+          "start_sec": 294.62,
+          "end_sec": 295.06,
+          "probability": 0.2134
+        },
+        {
+          "word": "बाते",
+          "start_sec": 295.06,
+          "end_sec": 295.9,
+          "probability": 0.5824
+        },
+        {
+          "word": "करते",
+          "start_sec": 295.9,
+          "end_sec": 296.26,
+          "probability": 0.7234
+        },
+        {
+          "word": "जा",
+          "start_sec": 296.26,
+          "end_sec": 296.64,
+          "probability": 0.7375
+        },
+        {
+          "word": "एएंगे",
+          "start_sec": 296.64,
+          "end_sec": 297.08,
+          "probability": 0.49
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start_sec": 297.08,
+      "end_sec": 300.02,
+      "text": "और कुछ नहीं बचेका हमारे पास बारे हादो",
+      "avg_logprob": -0.8318,
+      "no_speech_prob": 0.7144,
+      "words": [
+        {
+          "word": "और",
+          "start_sec": 297.08,
+          "end_sec": 297.34,
+          "probability": 0.5739
+        },
+        {
+          "word": "कुछ",
+          "start_sec": 297.34,
+          "end_sec": 297.66,
+          "probability": 0.7988
+        },
+        {
+          "word": "नहीं",
+          "start_sec": 297.66,
+          "end_sec": 298.16,
+          "probability": 0.9424
+        },
+        {
+          "word": "बचेका",
+          "start_sec": 298.16,
+          "end_sec": 298.6,
+          "probability": 0.6962
+        },
+        {
+          "word": "हमारे",
+          "start_sec": 298.6,
+          "end_sec": 299.02,
+          "probability": 0.782
+        },
+        {
+          "word": "पास",
+          "start_sec": 299.02,
+          "end_sec": 299.34,
+          "probability": 0.8374
+        },
+        {
+          "word": "बारे",
+          "start_sec": 299.34,
+          "end_sec": 299.64,
+          "probability": 0.6243
+        },
+        {
+          "word": "हादो",
+          "start_sec": 299.64,
+          "end_sec": 300.02,
+          "probability": 0.7212
+        }
+      ]
+    }
+  ]
+}

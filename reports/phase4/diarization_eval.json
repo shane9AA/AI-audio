@@ -1,0 +1,172 @@
+[
+  {
+    "recording": "hindi_058_hindi_ff_008",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "hindi_059_hindi_ff_009",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "hindi_062_hindi_ff_012",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "hindi_063_hindi_ff_013",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "hindi_079_hindi_nf_008",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "hindi_080_hindi_nf_009",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "hindi_081_hindi_nf_010",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "MTG_30830_sc_meetup_0_ch0",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "MTG_30831_sc_meetup_0_ch0",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "MTG_30832_sc_meetup_0_ch0",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "MTG_30833_sc_meetup_0_ch0",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "MTG_30834_sc_meetup_0_ch0",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "MTG_30835_sc_meetup_0_ch0",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "MTG_30836_sc_meetup_0_ch0",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "MTG_30837_sc_meetup_0_ch0",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "MTG_30838_sc_meetup_0_ch0",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  },
+  {
+    "recording": "MTG_30839_sc_meetup_0_ch0",
+    "status": "missing_prediction",
+    "der_overlap_aware": null,
+    "missed_speech_ratio": null,
+    "false_alarm_ratio": null,
+    "speaker_confusion_ratio": null,
+    "speaker_attribution_accuracy": null,
+    "note": "No diarized output file present (requires pyannote.audio + HF_TOKEN)."
+  }
+]
