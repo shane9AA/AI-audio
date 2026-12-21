@@ -355,3 +355,28 @@ pilot needs.
   rate and transcript availability per split.
 - Internal policy: ShareAlike (CC BY-SA) position on trained model weights and
   on redistributing cleaned/merged datasets.
+
+## Acquisition evidence (2026-12-21)
+
+Actual audio was acquired for the initial 2-hour sample. Per-recording evidence, URLs, durations, hashes and rights are in `metadata/acquisition_manifest.csv`; attribution and caveats are in `audio/README.md`.
+
+### Downloaded into `audio/raw/` (17 recordings, 121.85 minutes)
+
+- **Indic DiarBench Hindi near/far-field** — 7 recordings, 60.03 minutes, 2–3 speakers each, 16 kHz 16-bit mono WAV, human-corrected speaker-attributed segment transcripts. Source: https://huggingface.co/datasets/sarvamai/indic-diarbench (Hindi `test-00000-of-00001.parquet`, 1,217,269,358 bytes, downloaded in full; WAV bytes extracted unchanged). Licence evidence: dataset card `license: cc-by-4.0`. Commercial training and redistribution are permitted by CC BY 4.0 with attribution. Holds: benchmark/test-split origin (training contaminates held-out evaluation), consent documentation not published on the card, speaker IDs local to each recording. In-the-wild YouTube-sourced subset was excluded.
+- **NOTSOFAR-1 recorded meetings (train set)** — 10 recordings (MTG_30830–MTG_30839, sc_meetup_0 ch0), 61.81 minutes, 4 speakers, 16 kHz 16-bit mono WAV, ground-truth transcripts with speaker_id, segment and word timings. Source: https://huggingface.co/datasets/microsoft/NOTSOFAR. Licence evidence: `LICENSE.txt` in the dataset repository is the CC BY 4.0 legal code (copy saved at `metadata/transcripts/notsofar-1/LICENSE-CC-BY-4.0.txt`). Commercial training and redistribution permitted with attribution. Holds: same 4-speaker group across selected meetings, consent documentation not published.
+
+### Evaluation-only, kept out of the commercial sample
+
+- **SpeechData.ai Hindi excerpt** — 52-second, 48 kHz mono MP3 downloaded from https://www.speechdata.ai/samples/hindi-sample-excerpt.mp3 and verified locally. The Hindi page (https://www.speechdata.ai/datasets/hindi) states the sample is not a dataset for sale, the full 10-minute 48 kHz/24-bit WAV sample is sent on company-email request, Hindi is recorded to order, and pricing starts at USD 65 per audio hour. No commercial training or redistribution rights are granted for the excerpt. It was not committed to `audio/raw/`.
+
+### Not acquired — exact blockers
+
+- **Appen ENI_ASR003** (143 h Indian English, mono 48 kHz WAV, transcribed/time-stamped): https://www.appen.com/data-catalog/audio-catalogue/eni-asr003 — no direct download or sample; quote required. Speaker IDs, consent summary and redistribution terms unpublished.
+- **DataCatalyst**: https://www.datacatalyst.in/ — free conversational sample by request only. The Hugging Face sample (DataCatalystAI/DataCatalyst_Multilingual_TTS_Sample) is single-speaker TTS utterances under an evaluation licence, not conversational commercial audio.
+- **AI Data Services Hinglish**: https://aidataservices.in/buy/hinglish-conversational-speech-dataset — built to specification; free 30-minute sample at https://aidataservices.in/free-sample/hinglish is recorded to spec and licensed for evaluation only. Full commercial rights require paid delivery/pilot and contract verification.
+- **AMI Meeting Corpus**: annotations archive returned HTTP 200, but the audio mirror (e.g. ES2002a.Mix-Headset.wav) returned HTTP 503 Service Unavailable on 2026-12-21. NOTSOFAR-1 supplied the English hour instead.
+- **CHiME-6**: dev archive is 11,252,817,556 bytes at https://huggingface.co/datasets/chimechallenge/chime6/resolve/main/data/CHiME6_dev.tar.gz; not downloaded for the initial sample. Licence discrepancy (CC BY 4.0 on CHiME release vs CC BY-SA 4.0 on OpenSLR) still applies to whichever copy is used.
+
+### Remaining gap
+
+Duration gap to 2 hours: none (121.85 minutes acquired). Specification gaps remain: native 48 kHz, Hinglish/Indian-English, documented speaker consent, and a Hindi training set that is not a benchmark test split. Closing those requires a vendor pilot/quote (SpeechData.ai, Appen, DataCatalyst or AI Data Services) with contract terms covering commercial AI training, redistribution/sublicensing, consent warranty and annotation format.
