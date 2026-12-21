@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import math
 import re
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
@@ -21,17 +22,21 @@ except ImportError:  # pragma: no cover
     jiwer = None
 
 
-_PUNCT_RE = re.compile(r"[^\w\s]", flags=re.UNICODE)
 _SPACE_RE = re.compile(r"\s+")
 
 
 def normalize_text(text: str, cfg: EvaluationConfig) -> str:
-    """Normalize text consistently before WER/CER calculation."""
-    out = text or ""
+    """Normalize text consistently before WER/CER calculation.
+
+    Uses Unicode general categories to strip punctuation (P*) and symbols (S*)
+    while preserving combining marks/matras (M*) required for Indic scripts
+    such as Devanagari (Hindi).
+    """
+    out = unicodedata.normalize("NFC", text or "")
     if cfg.lowercase:
         out = out.lower()
     if cfg.strip_punctuation:
-        out = _PUNCT_RE.sub(" ", out)
+        out = "".join(" " if unicodedata.category(ch)[0] in ("P", "S") else ch for ch in out)
     if cfg.collapse_whitespace:
         out = _SPACE_RE.sub(" ", out).strip()
     return out

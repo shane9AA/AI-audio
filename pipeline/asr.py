@@ -135,6 +135,9 @@ def transcribe_audio(
             beam_size=cfg.beam_size,
             vad_filter=cfg.vad_filter,
             word_timestamps=cfg.word_timestamps,
+            no_speech_threshold=cfg.no_speech_threshold,
+            log_prob_threshold=cfg.log_prob_threshold,
+            condition_on_previous_text=cfg.condition_on_previous_text,
         )
         segments: list[TranscriptSegment] = []
         detected_lang = getattr(info, "language", None)

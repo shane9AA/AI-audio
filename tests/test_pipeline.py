@@ -308,6 +308,11 @@ def test_evaluation_wer_speaker_mapping_timestamps_and_missing_ref(tmp_path: Pat
     assert m["deletions"] == 0
     assert m["insertions"] == 0
 
+    # Ensure Devanagari matras/combining marks are preserved (not shredded into fragments)
+    m_hi = compute_wer_and_cer("खेती-बाड़ी करनी है।", "खेती बाड़ी करनी है", cfg)
+    assert m_hi["wer"] == 0.0
+    assert m_hi["reference_word_count"] == 4
+
     # Permutation-invariant speaker mapping: A->SPEAKER_1, B->SPEAKER_0
     ref_spk = [SpeakerSegment("A", 0.0, 2.0, 2.0), SpeakerSegment("B", 2.0, 4.0, 2.0)]
     hyp_spk = [SpeakerSegment("SPEAKER_1", 0.0, 2.0, 2.0), SpeakerSegment("SPEAKER_0", 2.0, 4.0, 2.0)]

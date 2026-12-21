@@ -87,6 +87,9 @@ class ASRConfig:
     vad_filter: bool = True
     word_timestamps: bool = True
     local_files_only: bool = False
+    no_speech_threshold: float | None = 0.6
+    log_prob_threshold: float | None = -1.0
+    condition_on_previous_text: bool = True
     export_srt: bool = True
     export_txt: bool = True
 
